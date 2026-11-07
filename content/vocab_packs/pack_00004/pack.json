@@ -1,7 +1,7 @@
 {
   "id": "pack_00004",
   "topicId": "topic_00001",
-  "version": 1,
+  "version": 2,
   "title": "Bakery & Desserts",
   "description": "Bakery & Desserts vocabulary for Food & Drinks practice.",
   "coverImage": "images/bread.webp",
@@ -33,7 +33,7 @@
         "en": "bread"
       },
       "imagePath": "images/bread.webp",
-      "audioPath": null,
+      "audioPath": "audio/bread.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "cake"
       },
       "imagePath": "images/cake.webp",
-      "audioPath": null,
+      "audioPath": "audio/cake.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "cookie"
       },
       "imagePath": "images/cookie.webp",
-      "audioPath": null,
+      "audioPath": "audio/cookie.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "donut"
       },
       "imagePath": "images/donut.webp",
-      "audioPath": null,
+      "audioPath": "audio/donut.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "muffin"
       },
       "imagePath": "images/muffin.webp",
-      "audioPath": null,
+      "audioPath": "audio/muffin.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "croissant"
       },
       "imagePath": "images/croissant.webp",
-      "audioPath": null,
+      "audioPath": "audio/croissant.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "pie"
       },
       "imagePath": "images/pie.webp",
-      "audioPath": null,
+      "audioPath": "audio/pie.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "pancake"
       },
       "imagePath": "images/pancake.webp",
-      "audioPath": null,
+      "audioPath": "audio/pancake.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "waffle"
       },
       "imagePath": "images/waffle.webp",
-      "audioPath": null,
+      "audioPath": "audio/waffle.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "cupcake"
       },
       "imagePath": "images/cupcake.webp",
-      "audioPath": null,
+      "audioPath": "audio/cupcake.mp3",
       "tags": []
     }
   ]

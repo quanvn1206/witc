@@ -1,7 +1,7 @@
 {
   "id": "pack_00076",
   "topicId": "topic_00024",
-  "version": 1,
+  "version": 2,
   "title": "Places in a City",
   "description": "Places in a City vocabulary for Travel & Places practice.",
   "coverImage": "images/hotel.webp",
@@ -33,7 +33,7 @@
         "en": "hotel"
       },
       "imagePath": "images/hotel.webp",
-      "audioPath": null,
+      "audioPath": "audio/hotel.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "restaurant"
       },
       "imagePath": "images/restaurant.webp",
-      "audioPath": null,
+      "audioPath": "audio/restaurant.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "airport"
       },
       "imagePath": "images/airport.webp",
-      "audioPath": null,
+      "audioPath": "audio/airport.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "station"
       },
       "imagePath": "images/station.webp",
-      "audioPath": null,
+      "audioPath": "audio/station.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "hospital"
       },
       "imagePath": "images/hospital.webp",
-      "audioPath": null,
+      "audioPath": "audio/hospital.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "bank"
       },
       "imagePath": "images/bank.webp",
-      "audioPath": null,
+      "audioPath": "audio/bank.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "supermarket"
       },
       "imagePath": "images/supermarket.webp",
-      "audioPath": null,
+      "audioPath": "audio/supermarket.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "park"
       },
       "imagePath": "images/park.webp",
-      "audioPath": null,
+      "audioPath": "audio/park.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "museum"
       },
       "imagePath": "images/museum.webp",
-      "audioPath": null,
+      "audioPath": "audio/museum.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "beach"
       },
       "imagePath": "images/beach.webp",
-      "audioPath": null,
+      "audioPath": "audio/beach.mp3",
       "tags": []
     }
   ]

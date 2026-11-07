@@ -1,7 +1,7 @@
 {
   "id": "pack_00086",
   "topicId": "topic_00016",
-  "version": 1,
+  "version": 2,
   "title": "Common Hobbies",
   "description": "Common Hobbies vocabulary for Hobbies & Games practice.",
   "coverImage": "images/reading.webp",
@@ -33,7 +33,7 @@
         "en": "reading"
       },
       "imagePath": "images/reading.webp",
-      "audioPath": null,
+      "audioPath": "audio/reading.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "drawing"
       },
       "imagePath": "images/drawing.webp",
-      "audioPath": null,
+      "audioPath": "audio/drawing.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "cooking"
       },
       "imagePath": "images/cooking.webp",
-      "audioPath": null,
+      "audioPath": "audio/cooking.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "dancing"
       },
       "imagePath": "images/dancing.webp",
-      "audioPath": null,
+      "audioPath": "audio/dancing.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "singing"
       },
       "imagePath": "images/singing.webp",
-      "audioPath": null,
+      "audioPath": "audio/singing.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "fishing"
       },
       "imagePath": "images/fishing.webp",
-      "audioPath": null,
+      "audioPath": "audio/fishing.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "gardening"
       },
       "imagePath": "images/gardening.webp",
-      "audioPath": null,
+      "audioPath": "audio/gardening.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "painting"
       },
       "imagePath": "images/painting.webp",
-      "audioPath": null,
+      "audioPath": "audio/painting.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "knitting"
       },
       "imagePath": "images/knitting.webp",
-      "audioPath": null,
+      "audioPath": "audio/knitting.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "baking"
       },
       "imagePath": "images/baking.webp",
-      "audioPath": null,
+      "audioPath": "audio/baking.mp3",
       "tags": []
     }
   ]

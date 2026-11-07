@@ -1,7 +1,7 @@
 {
   "id": "pack_00144",
   "topicId": "topic_00027",
-  "version": 1,
+  "version": 2,
   "title": "Building Site",
   "description": "Building Site vocabulary for Construction & Tools practice.",
   "coverImage": "images/blueprint.webp",
@@ -33,7 +33,7 @@
         "en": "blueprint"
       },
       "imagePath": "images/blueprint.webp",
-      "audioPath": null,
+      "audioPath": "audio/blueprint.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "scaffold"
       },
       "imagePath": "images/scaffold.webp",
-      "audioPath": null,
+      "audioPath": "audio/scaffold.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "foundation"
       },
       "imagePath": "images/foundation.webp",
-      "audioPath": null,
+      "audioPath": "audio/foundation.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "roof"
       },
       "imagePath": "images/roof.webp",
-      "audioPath": null,
+      "audioPath": "audio/roof.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "beam"
       },
       "imagePath": "images/beam.webp",
-      "audioPath": null,
+      "audioPath": "audio/beam.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "column"
       },
       "imagePath": "images/column.webp",
-      "audioPath": null,
+      "audioPath": "audio/column.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "electrician"
       },
       "imagePath": "images/electrician.webp",
-      "audioPath": null,
+      "audioPath": "audio/electrician.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "plumber"
       },
       "imagePath": "images/plumber.webp",
-      "audioPath": null,
+      "audioPath": "audio/plumber.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "carpenter"
       },
       "imagePath": "images/carpenter.webp",
-      "audioPath": null,
+      "audioPath": "audio/carpenter.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "contractor"
       },
       "imagePath": "images/contractor.webp",
-      "audioPath": null,
+      "audioPath": "audio/contractor.mp3",
       "tags": []
     }
   ]

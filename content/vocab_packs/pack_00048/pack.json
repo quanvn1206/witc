@@ -1,7 +1,7 @@
 {
   "id": "pack_00048",
   "topicId": "topic_00009",
-  "version": 1,
+  "version": 2,
   "title": "Relationships",
   "description": "Relationships vocabulary for Family & People practice.",
   "coverImage": "images/colleague.webp",
@@ -33,7 +33,7 @@
         "en": "colleague"
       },
       "imagePath": "images/colleague.webp",
-      "audioPath": null,
+      "audioPath": "audio/colleague.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "roommate"
       },
       "imagePath": "images/roommate.webp",
-      "audioPath": null,
+      "audioPath": "audio/roommate.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "relative"
       },
       "imagePath": "images/relative.webp",
-      "audioPath": null,
+      "audioPath": "audio/relative.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "couple"
       },
       "imagePath": "images/couple.webp",
-      "audioPath": null,
+      "audioPath": "audio/couple.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "stranger"
       },
       "imagePath": "images/stranger.webp",
-      "audioPath": null,
+      "audioPath": "audio/stranger.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "guest"
       },
       "imagePath": "images/guest.webp",
-      "audioPath": null,
+      "audioPath": "audio/guest.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "host"
       },
       "imagePath": "images/host.webp",
-      "audioPath": null,
+      "audioPath": "audio/host.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "teammate"
       },
       "imagePath": "images/teammate.webp",
-      "audioPath": null,
+      "audioPath": "audio/teammate.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "leader"
       },
       "imagePath": "images/leader.webp",
-      "audioPath": null,
+      "audioPath": "audio/leader.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "follower"
       },
       "imagePath": "images/follower.webp",
-      "audioPath": null,
+      "audioPath": "audio/follower.mp3",
       "tags": []
     }
   ]

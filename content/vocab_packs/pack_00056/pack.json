@@ -1,7 +1,7 @@
 {
   "id": "pack_00056",
   "topicId": "topic_00011",
-  "version": 1,
+  "version": 2,
   "title": "Roads & Traffic",
   "description": "Roads & Traffic vocabulary for Transportation practice.",
   "coverImage": "images/traffic_light.webp",
@@ -33,7 +33,7 @@
         "en": "traffic light"
       },
       "imagePath": "images/traffic_light.webp",
-      "audioPath": null,
+      "audioPath": "audio/traffic_light.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "crossroads"
       },
       "imagePath": "images/crossroads.webp",
-      "audioPath": null,
+      "audioPath": "audio/crossroads.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "bridge"
       },
       "imagePath": "images/bridge.webp",
-      "audioPath": null,
+      "audioPath": "audio/bridge.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "tunnel"
       },
       "imagePath": "images/tunnel.webp",
-      "audioPath": null,
+      "audioPath": "audio/tunnel.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "highway"
       },
       "imagePath": "images/highway.webp",
-      "audioPath": null,
+      "audioPath": "audio/highway.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "sidewalk"
       },
       "imagePath": "images/sidewalk.webp",
-      "audioPath": null,
+      "audioPath": "audio/sidewalk.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "parking lot"
       },
       "imagePath": "images/parking_lot.webp",
-      "audioPath": null,
+      "audioPath": "audio/parking_lot.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "speed limit"
       },
       "imagePath": "images/speed_limit.webp",
-      "audioPath": null,
+      "audioPath": "audio/speed_limit.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "traffic jam"
       },
       "imagePath": "images/traffic_jam.webp",
-      "audioPath": null,
+      "audioPath": "audio/traffic_jam.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "roundabout"
       },
       "imagePath": "images/roundabout.webp",
-      "audioPath": null,
+      "audioPath": "audio/roundabout.mp3",
       "tags": []
     }
   ]

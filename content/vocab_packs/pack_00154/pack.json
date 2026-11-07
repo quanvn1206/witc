@@ -1,7 +1,7 @@
 {
   "id": "pack_00154",
   "topicId": "topic_00030",
-  "version": 1,
+  "version": 2,
   "title": "Restaurant Service",
   "description": "Restaurant Service vocabulary for Restaurant & Kitchen practice.",
   "coverImage": "images/menu.webp",
@@ -33,7 +33,7 @@
         "en": "menu"
       },
       "imagePath": "images/menu.webp",
-      "audioPath": null,
+      "audioPath": "audio/menu.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "reservation"
       },
       "imagePath": "images/reservation.webp",
-      "audioPath": null,
+      "audioPath": "audio/reservation.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "waiter"
       },
       "imagePath": "images/waiter.webp",
-      "audioPath": null,
+      "audioPath": "audio/waiter.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "waitress"
       },
       "imagePath": "images/waitress.webp",
-      "audioPath": null,
+      "audioPath": "audio/waitress.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "chef"
       },
       "imagePath": "images/chef.webp",
-      "audioPath": null,
+      "audioPath": "audio/chef.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "appetizer"
       },
       "imagePath": "images/appetizer.webp",
-      "audioPath": null,
+      "audioPath": "audio/appetizer.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "main course"
       },
       "imagePath": "images/main_course.webp",
-      "audioPath": null,
+      "audioPath": "audio/main_course.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "dessert"
       },
       "imagePath": "images/dessert.webp",
-      "audioPath": null,
+      "audioPath": "audio/dessert.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "tip"
       },
       "imagePath": "images/tip.webp",
-      "audioPath": null,
+      "audioPath": "audio/tip.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "buffet"
       },
       "imagePath": "images/buffet.webp",
-      "audioPath": null,
+      "audioPath": "audio/buffet.mp3",
       "tags": []
     }
   ]

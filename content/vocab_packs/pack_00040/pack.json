@@ -1,7 +1,7 @@
 {
   "id": "pack_00040",
   "topicId": "topic_00008",
-  "version": 1,
+  "version": 2,
   "title": "Accessories",
   "description": "Accessories vocabulary for Clothes & Fashion practice.",
   "coverImage": "images/hat.webp",
@@ -33,7 +33,7 @@
         "en": "hat"
       },
       "imagePath": "images/hat.webp",
-      "audioPath": null,
+      "audioPath": "audio/hat.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "cap"
       },
       "imagePath": "images/cap.webp",
-      "audioPath": null,
+      "audioPath": "audio/cap.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "belt"
       },
       "imagePath": "images/belt.webp",
-      "audioPath": null,
+      "audioPath": "audio/belt.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "scarf"
       },
       "imagePath": "images/scarf.webp",
-      "audioPath": null,
+      "audioPath": "audio/scarf.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "gloves"
       },
       "imagePath": "images/gloves.webp",
-      "audioPath": null,
+      "audioPath": "audio/gloves.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "necklace"
       },
       "imagePath": "images/necklace.webp",
-      "audioPath": null,
+      "audioPath": "audio/necklace.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "ring"
       },
       "imagePath": "images/ring.webp",
-      "audioPath": null,
+      "audioPath": "audio/ring.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "watch"
       },
       "imagePath": "images/watch.webp",
-      "audioPath": null,
+      "audioPath": "audio/watch.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "backpack"
       },
       "imagePath": "images/backpack.webp",
-      "audioPath": null,
+      "audioPath": "audio/backpack.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "wallet"
       },
       "imagePath": "images/wallet.webp",
-      "audioPath": null,
+      "audioPath": "audio/wallet.mp3",
       "tags": []
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "pack_00124",
   "topicId": "topic_00023",
-  "version": 1,
+  "version": 2,
   "title": "Professional Beauty",
   "description": "Professional Beauty vocabulary for Beauty & Salon practice.",
   "coverImage": "images/stylist.webp",
@@ -33,7 +33,7 @@
         "en": "stylist"
       },
       "imagePath": "images/stylist.webp",
-      "audioPath": null,
+      "audioPath": "audio/stylist.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "beautician"
       },
       "imagePath": "images/beautician.webp",
-      "audioPath": null,
+      "audioPath": "audio/beautician.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "treatment"
       },
       "imagePath": "images/treatment.webp",
-      "audioPath": null,
+      "audioPath": "audio/treatment.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "appointment"
       },
       "imagePath": "images/appointment.webp",
-      "audioPath": null,
+      "audioPath": "audio/appointment.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "cosmetics"
       },
       "imagePath": "images/cosmetics.webp",
-      "audioPath": null,
+      "audioPath": "audio/cosmetics.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "eyebrow shaping"
       },
       "imagePath": "images/eyebrow_shaping.webp",
-      "audioPath": null,
+      "audioPath": "audio/eyebrow_shaping.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "hair coloring"
       },
       "imagePath": "images/hair_coloring.webp",
-      "audioPath": null,
+      "audioPath": "audio/hair_coloring.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "waxing"
       },
       "imagePath": "images/waxing.webp",
-      "audioPath": null,
+      "audioPath": "audio/waxing.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "skincare routine"
       },
       "imagePath": "images/skincare_routine.webp",
-      "audioPath": null,
+      "audioPath": "audio/skincare_routine.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "blow-dry"
       },
       "imagePath": "images/blow_dry.webp",
-      "audioPath": null,
+      "audioPath": "audio/blow_dry.mp3",
       "tags": []
     }
   ]

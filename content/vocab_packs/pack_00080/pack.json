@@ -1,7 +1,7 @@
 {
   "id": "pack_00080",
   "topicId": "topic_00024",
-  "version": 1,
+  "version": 2,
   "title": "Travel Experiences",
   "description": "Travel Experiences vocabulary for Travel & Places practice.",
   "coverImage": "images/adventure.webp",
@@ -33,7 +33,7 @@
         "en": "adventure"
       },
       "imagePath": "images/adventure.webp",
-      "audioPath": null,
+      "audioPath": "audio/adventure.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "expedition"
       },
       "imagePath": "images/expedition.webp",
-      "audioPath": null,
+      "audioPath": "audio/expedition.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "destination"
       },
       "imagePath": "images/destination.webp",
-      "audioPath": null,
+      "audioPath": "audio/destination.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "cultural heritage"
       },
       "imagePath": "images/cultural_heritage.webp",
-      "audioPath": null,
+      "audioPath": "audio/cultural_heritage.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "eco-tourism"
       },
       "imagePath": "images/eco_tourism.webp",
-      "audioPath": null,
+      "audioPath": "audio/eco_tourism.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "backpacking"
       },
       "imagePath": "images/backpacking.webp",
-      "audioPath": null,
+      "audioPath": "audio/backpacking.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "hospitality"
       },
       "imagePath": "images/hospitality.webp",
-      "audioPath": null,
+      "audioPath": "audio/hospitality.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "local cuisine"
       },
       "imagePath": "images/local_cuisine.webp",
-      "audioPath": null,
+      "audioPath": "audio/local_cuisine.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "travel agency"
       },
       "imagePath": "images/travel_agency.webp",
-      "audioPath": null,
+      "audioPath": "audio/travel_agency.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "sustainable tourism"
       },
       "imagePath": "images/sustainable_tourism.webp",
-      "audioPath": null,
+      "audioPath": "audio/sustainable_tourism.mp3",
       "tags": []
     }
   ]

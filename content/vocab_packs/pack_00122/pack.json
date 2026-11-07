@@ -1,7 +1,7 @@
 {
   "id": "pack_00122",
   "topicId": "topic_00023",
-  "version": 1,
+  "version": 2,
   "title": "Salon Services",
   "description": "Salon Services vocabulary for Beauty & Salon practice.",
   "coverImage": "images/haircut.webp",
@@ -33,7 +33,7 @@
         "en": "haircut"
       },
       "imagePath": "images/haircut.webp",
-      "audioPath": null,
+      "audioPath": "audio/haircut.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "hairstyle"
       },
       "imagePath": "images/hairstyle.webp",
-      "audioPath": null,
+      "audioPath": "audio/hairstyle.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "haircut appointment"
       },
       "imagePath": "images/haircut_appointment.webp",
-      "audioPath": null,
+      "audioPath": "audio/haircut_appointment.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "manicure"
       },
       "imagePath": "images/manicure.webp",
-      "audioPath": null,
+      "audioPath": "audio/manicure.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "pedicure"
       },
       "imagePath": "images/pedicure.webp",
-      "audioPath": null,
+      "audioPath": "audio/pedicure.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "makeup"
       },
       "imagePath": "images/makeup.webp",
-      "audioPath": null,
+      "audioPath": "audio/makeup.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "haircut scissors"
       },
       "imagePath": "images/haircut_scissors.webp",
-      "audioPath": null,
+      "audioPath": "audio/haircut_scissors.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "hair dryer"
       },
       "imagePath": "images/hair_dryer.webp",
-      "audioPath": null,
+      "audioPath": "audio/hair_dryer.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "nail polish"
       },
       "imagePath": "images/nail_polish.webp",
-      "audioPath": null,
+      "audioPath": "audio/nail_polish.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "massage"
       },
       "imagePath": "images/massage.webp",
-      "audioPath": null,
+      "audioPath": "audio/massage.mp3",
       "tags": []
     }
   ]

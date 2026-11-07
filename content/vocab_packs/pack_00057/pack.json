@@ -1,7 +1,7 @@
 {
   "id": "pack_00057",
   "topicId": "topic_00011",
-  "version": 1,
+  "version": 2,
   "title": "Driving & Travel",
   "description": "Driving & Travel vocabulary for Transportation practice.",
   "coverImage": "images/steering_wheel.webp",
@@ -33,7 +33,7 @@
         "en": "steering wheel"
       },
       "imagePath": "images/steering_wheel.webp",
-      "audioPath": null,
+      "audioPath": "audio/steering_wheel.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "seat belt"
       },
       "imagePath": "images/seat_belt.webp",
-      "audioPath": null,
+      "audioPath": "audio/seat_belt.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "engine"
       },
       "imagePath": "images/engine.webp",
-      "audioPath": null,
+      "audioPath": "audio/engine.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "fuel"
       },
       "imagePath": "images/fuel.webp",
-      "audioPath": null,
+      "audioPath": "audio/fuel.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "brake"
       },
       "imagePath": "images/brake.webp",
-      "audioPath": null,
+      "audioPath": "audio/brake.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "accelerator"
       },
       "imagePath": "images/accelerator.webp",
-      "audioPath": null,
+      "audioPath": "audio/accelerator.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "license"
       },
       "imagePath": "images/license.webp",
-      "audioPath": null,
+      "audioPath": "audio/license.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "overtake"
       },
       "imagePath": "images/overtake.webp",
-      "audioPath": null,
+      "audioPath": "audio/overtake.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "intersection"
       },
       "imagePath": "images/intersection.webp",
-      "audioPath": null,
+      "audioPath": "audio/intersection.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "navigation"
       },
       "imagePath": "images/navigation.webp",
-      "audioPath": null,
+      "audioPath": "audio/navigation.mp3",
       "tags": []
     }
   ]

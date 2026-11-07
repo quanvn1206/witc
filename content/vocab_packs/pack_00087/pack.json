@@ -1,7 +1,7 @@
 {
   "id": "pack_00087",
   "topicId": "topic_00016",
-  "version": 1,
+  "version": 2,
   "title": "Board Games",
   "description": "Board Games vocabulary for Hobbies & Games practice.",
   "coverImage": "images/chess.webp",
@@ -33,7 +33,7 @@
         "en": "chess"
       },
       "imagePath": "images/chess.webp",
-      "audioPath": null,
+      "audioPath": "audio/chess.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "cards"
       },
       "imagePath": "images/cards.webp",
-      "audioPath": null,
+      "audioPath": "audio/cards.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "puzzle"
       },
       "imagePath": "images/puzzle.webp",
-      "audioPath": null,
+      "audioPath": "audio/puzzle.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "dice"
       },
       "imagePath": "images/dice.webp",
-      "audioPath": null,
+      "audioPath": "audio/dice.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "dominoes"
       },
       "imagePath": "images/dominoes.webp",
-      "audioPath": null,
+      "audioPath": "audio/dominoes.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "checkerboard"
       },
       "imagePath": "images/checkerboard.webp",
-      "audioPath": null,
+      "audioPath": "audio/checkerboard.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "token"
       },
       "imagePath": "images/token.webp",
-      "audioPath": null,
+      "audioPath": "audio/token.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "turn"
       },
       "imagePath": "images/turn.webp",
-      "audioPath": null,
+      "audioPath": "audio/turn.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "winner"
       },
       "imagePath": "images/winner.webp",
-      "audioPath": null,
+      "audioPath": "audio/winner.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "loser"
       },
       "imagePath": "images/loser.webp",
-      "audioPath": null,
+      "audioPath": "audio/loser.mp3",
       "tags": []
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "pack_00114",
   "topicId": "topic_00021",
-  "version": 1,
+  "version": 2,
   "title": "Architecture",
   "description": "Architecture vocabulary for World Landmarks practice.",
   "coverImage": "images/landmark.webp",
@@ -33,7 +33,7 @@
         "en": "landmark"
       },
       "imagePath": "images/landmark.webp",
-      "audioPath": null,
+      "audioPath": "audio/landmark.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "architecture"
       },
       "imagePath": "images/architecture.webp",
-      "audioPath": null,
+      "audioPath": "audio/architecture.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "restoration"
       },
       "imagePath": "images/restoration.webp",
-      "audioPath": null,
+      "audioPath": "audio/restoration.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "ancient city"
       },
       "imagePath": "images/ancient_city.webp",
-      "audioPath": null,
+      "audioPath": "audio/ancient_city.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "fortress"
       },
       "imagePath": "images/fortress.webp",
-      "audioPath": null,
+      "audioPath": "audio/fortress.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "dynasty"
       },
       "imagePath": "images/dynasty.webp",
-      "audioPath": null,
+      "audioPath": "audio/dynasty.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "empire"
       },
       "imagePath": "images/empire.webp",
-      "audioPath": null,
+      "audioPath": "audio/empire.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "archaeological site"
       },
       "imagePath": "images/archaeological_site.webp",
-      "audioPath": null,
+      "audioPath": "audio/archaeological_site.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "sculpture"
       },
       "imagePath": "images/sculpture.webp",
-      "audioPath": null,
+      "audioPath": "audio/sculpture.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "attraction"
       },
       "imagePath": "images/attraction.webp",
-      "audioPath": null,
+      "audioPath": "audio/attraction.mp3",
       "tags": []
     }
   ]

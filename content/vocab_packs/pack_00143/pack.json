@@ -1,7 +1,7 @@
 {
   "id": "pack_00143",
   "topicId": "topic_00027",
-  "version": 1,
+  "version": 2,
   "title": "Construction Work",
   "description": "Construction Work vocabulary for Construction & Tools practice.",
   "coverImage": "images/build.webp",
@@ -33,7 +33,7 @@
         "en": "build"
       },
       "imagePath": "images/build.webp",
-      "audioPath": null,
+      "audioPath": "audio/build.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "repair"
       },
       "imagePath": "images/repair.webp",
-      "audioPath": null,
+      "audioPath": "audio/repair.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "install"
       },
       "imagePath": "images/install.webp",
-      "audioPath": null,
+      "audioPath": "audio/install.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "measure"
       },
       "imagePath": "images/measure.webp",
-      "audioPath": null,
+      "audioPath": "audio/measure.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "dig"
       },
       "imagePath": "images/dig.webp",
-      "audioPath": null,
+      "audioPath": "audio/dig.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "pour"
       },
       "imagePath": "images/pour.webp",
-      "audioPath": null,
+      "audioPath": "audio/pour.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "lift"
       },
       "imagePath": "images/lift.webp",
-      "audioPath": null,
+      "audioPath": "audio/lift.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "fix"
       },
       "imagePath": "images/fix.webp",
-      "audioPath": null,
+      "audioPath": "audio/fix.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "paint"
       },
       "imagePath": "images/paint.webp",
-      "audioPath": null,
+      "audioPath": "audio/paint.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "renovate"
       },
       "imagePath": "images/renovate.webp",
-      "audioPath": null,
+      "audioPath": "audio/renovate.mp3",
       "tags": []
     }
   ]

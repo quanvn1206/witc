@@ -1,7 +1,7 @@
 {
   "id": "pack_00015",
   "topicId": "topic_00003",
-  "version": 1,
+  "version": 2,
   "title": "Negative Feelings",
   "description": "Negative Feelings vocabulary for Emotions & Feelings practice.",
   "coverImage": "images/jealous.webp",
@@ -33,7 +33,7 @@
         "en": "jealous"
       },
       "imagePath": "images/jealous.webp",
-      "audioPath": null,
+      "audioPath": "audio/jealous.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "embarrassed"
       },
       "imagePath": "images/embarrassed.webp",
-      "audioPath": null,
+      "audioPath": "audio/embarrassed.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "frustrated"
       },
       "imagePath": "images/frustrated.webp",
-      "audioPath": null,
+      "audioPath": "audio/frustrated.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "disappointed"
       },
       "imagePath": "images/disappointed.webp",
-      "audioPath": null,
+      "audioPath": "audio/disappointed.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "lonely"
       },
       "imagePath": "images/lonely.webp",
-      "audioPath": null,
+      "audioPath": "audio/lonely.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "ashamed"
       },
       "imagePath": "images/ashamed.webp",
-      "audioPath": null,
+      "audioPath": "audio/ashamed.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "annoyed"
       },
       "imagePath": "images/annoyed.webp",
-      "audioPath": null,
+      "audioPath": "audio/annoyed.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "upset"
       },
       "imagePath": "images/upset.webp",
-      "audioPath": null,
+      "audioPath": "audio/upset.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "confused"
       },
       "imagePath": "images/confused.webp",
-      "audioPath": null,
+      "audioPath": "audio/confused.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "disgusted"
       },
       "imagePath": "images/disgusted.webp",
-      "audioPath": null,
+      "audioPath": "audio/disgusted.mp3",
       "tags": []
     }
   ]

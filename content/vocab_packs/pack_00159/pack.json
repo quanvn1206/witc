@@ -1,7 +1,7 @@
 {
   "id": "pack_00159",
   "topicId": "topic_00031",
-  "version": 1,
+  "version": 2,
   "title": "Agriculture",
   "description": "Agriculture vocabulary for Farming & Agriculture practice.",
   "coverImage": "images/greenhouse.webp",
@@ -33,7 +33,7 @@
         "en": "greenhouse"
       },
       "imagePath": "images/greenhouse.webp",
-      "audioPath": null,
+      "audioPath": "audio/greenhouse.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "irrigation"
       },
       "imagePath": "images/irrigation.webp",
-      "audioPath": null,
+      "audioPath": "audio/irrigation.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "livestock"
       },
       "imagePath": "images/livestock.webp",
-      "audioPath": null,
+      "audioPath": "audio/livestock.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "poultry"
       },
       "imagePath": "images/poultry.webp",
-      "audioPath": null,
+      "audioPath": "audio/poultry.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "pesticide"
       },
       "imagePath": "images/pesticide.webp",
-      "audioPath": null,
+      "audioPath": "audio/pesticide.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "fertilizer"
       },
       "imagePath": "images/fertilizer.webp",
-      "audioPath": null,
+      "audioPath": "audio/fertilizer.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "tractor"
       },
       "imagePath": "images/tractor.webp",
-      "audioPath": null,
+      "audioPath": "audio/tractor.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "crop rotation"
       },
       "imagePath": "images/crop_rotation.webp",
-      "audioPath": null,
+      "audioPath": "audio/crop_rotation.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "soil"
       },
       "imagePath": "images/soil.webp",
-      "audioPath": null,
+      "audioPath": "audio/soil.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "orchard"
       },
       "imagePath": "images/orchard.webp",
-      "audioPath": null,
+      "audioPath": "audio/orchard.mp3",
       "tags": []
     }
   ]

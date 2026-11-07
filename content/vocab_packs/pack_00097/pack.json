@@ -1,7 +1,7 @@
 {
   "id": "pack_00097",
   "topicId": "topic_00018",
-  "version": 1,
+  "version": 2,
   "title": "Movies",
   "description": "Movies vocabulary for Music & Movies practice.",
   "coverImage": "images/movie.webp",
@@ -33,7 +33,7 @@
         "en": "movie"
       },
       "imagePath": "images/movie.webp",
-      "audioPath": null,
+      "audioPath": "audio/movie.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "actor"
       },
       "imagePath": "images/actor.webp",
-      "audioPath": null,
+      "audioPath": "audio/actor.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "actress"
       },
       "imagePath": "images/actress.webp",
-      "audioPath": null,
+      "audioPath": "audio/actress.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "cinema"
       },
       "imagePath": "images/cinema.webp",
-      "audioPath": null,
+      "audioPath": "audio/cinema.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "ticket"
       },
       "imagePath": "images/ticket.webp",
-      "audioPath": null,
+      "audioPath": "audio/ticket.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "screen"
       },
       "imagePath": "images/screen.webp",
-      "audioPath": null,
+      "audioPath": "audio/screen.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "comedy"
       },
       "imagePath": "images/comedy.webp",
-      "audioPath": null,
+      "audioPath": "audio/comedy.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "cartoon"
       },
       "imagePath": "images/cartoon.webp",
-      "audioPath": null,
+      "audioPath": "audio/cartoon.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "hero"
       },
       "imagePath": "images/hero.webp",
-      "audioPath": null,
+      "audioPath": "audio/hero.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "scene"
       },
       "imagePath": "images/scene.webp",
-      "audioPath": null,
+      "audioPath": "audio/scene.mp3",
       "tags": []
     }
   ]

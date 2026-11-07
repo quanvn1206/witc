@@ -1,7 +1,7 @@
 {
   "id": "pack_00164",
   "topicId": "topic_00032",
-  "version": 1,
+  "version": 2,
   "title": "Ending \"-ake\"",
   "description": "Ending \"-ake\" vocabulary for Word Completion practice.",
   "coverImage": "images/cake.webp",
@@ -33,7 +33,7 @@
         "en": "cake"
       },
       "imagePath": "images/cake.webp",
-      "audioPath": null,
+      "audioPath": "audio/cake.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "make"
       },
       "imagePath": "images/make.webp",
-      "audioPath": null,
+      "audioPath": "audio/make.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "take"
       },
       "imagePath": "images/take.webp",
-      "audioPath": null,
+      "audioPath": "audio/take.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "bake"
       },
       "imagePath": "images/bake.webp",
-      "audioPath": null,
+      "audioPath": "audio/bake.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "wake"
       },
       "imagePath": "images/wake.webp",
-      "audioPath": null,
+      "audioPath": "audio/wake.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "shake"
       },
       "imagePath": "images/shake.webp",
-      "audioPath": null,
+      "audioPath": "audio/shake.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "snake"
       },
       "imagePath": "images/snake.webp",
-      "audioPath": null,
+      "audioPath": "audio/snake.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "brake"
       },
       "imagePath": "images/brake.webp",
-      "audioPath": null,
+      "audioPath": "audio/brake.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "mistake"
       },
       "imagePath": "images/mistake.webp",
-      "audioPath": null,
+      "audioPath": "audio/mistake.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "earthquake"
       },
       "imagePath": "images/earthquake.webp",
-      "audioPath": null,
+      "audioPath": "audio/earthquake.mp3",
       "tags": []
     }
   ]

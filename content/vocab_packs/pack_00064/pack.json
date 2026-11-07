@@ -1,7 +1,7 @@
 {
   "id": "pack_00064",
   "topicId": "topic_00013",
-  "version": 1,
+  "version": 2,
   "title": "Red & White Flags",
   "description": "Red & White Flags vocabulary for Countries & Flags practice.",
   "coverImage": "images/indonesia.webp",
@@ -33,7 +33,7 @@
         "en": "Indonesia"
       },
       "imagePath": "images/indonesia.webp",
-      "audioPath": null,
+      "audioPath": "audio/indonesia.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "Monaco"
       },
       "imagePath": "images/monaco.webp",
-      "audioPath": null,
+      "audioPath": "audio/monaco.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "Poland"
       },
       "imagePath": "images/poland.webp",
-      "audioPath": null,
+      "audioPath": "audio/poland.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "Austria"
       },
       "imagePath": "images/austria.webp",
-      "audioPath": null,
+      "audioPath": "audio/austria.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "Latvia"
       },
       "imagePath": "images/latvia.webp",
-      "audioPath": null,
+      "audioPath": "audio/latvia.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "Bahrain"
       },
       "imagePath": "images/bahrain.webp",
-      "audioPath": null,
+      "audioPath": "audio/bahrain.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "Singapore"
       },
       "imagePath": "images/singapore.webp",
-      "audioPath": null,
+      "audioPath": "audio/singapore.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "Canada"
       },
       "imagePath": "images/canada.webp",
-      "audioPath": null,
+      "audioPath": "audio/canada.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "Denmark"
       },
       "imagePath": "images/denmark.webp",
-      "audioPath": null,
+      "audioPath": "audio/denmark.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "Switzerland"
       },
       "imagePath": "images/switzerland.webp",
-      "audioPath": null,
+      "audioPath": "audio/switzerland.mp3",
       "tags": []
     }
   ]

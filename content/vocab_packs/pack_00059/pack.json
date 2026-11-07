@@ -1,7 +1,7 @@
 {
   "id": "pack_00059",
   "topicId": "topic_00012",
-  "version": 1,
+  "version": 2,
   "title": "Classroom Objects",
   "description": "Classroom Objects vocabulary for School & Study practice.",
   "coverImage": "images/book.webp",
@@ -33,7 +33,7 @@
         "en": "book"
       },
       "imagePath": "images/book.webp",
-      "audioPath": null,
+      "audioPath": "audio/book.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "notebook"
       },
       "imagePath": "images/notebook.webp",
-      "audioPath": null,
+      "audioPath": "audio/notebook.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "pen"
       },
       "imagePath": "images/pen.webp",
-      "audioPath": null,
+      "audioPath": "audio/pen.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "pencil"
       },
       "imagePath": "images/pencil.webp",
-      "audioPath": null,
+      "audioPath": "audio/pencil.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "eraser"
       },
       "imagePath": "images/eraser.webp",
-      "audioPath": null,
+      "audioPath": "audio/eraser.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "ruler"
       },
       "imagePath": "images/ruler.webp",
-      "audioPath": null,
+      "audioPath": "audio/ruler.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "backpack"
       },
       "imagePath": "images/backpack.webp",
-      "audioPath": null,
+      "audioPath": "audio/backpack.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "desk"
       },
       "imagePath": "images/desk.webp",
-      "audioPath": null,
+      "audioPath": "audio/desk.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "chair"
       },
       "imagePath": "images/chair.webp",
-      "audioPath": null,
+      "audioPath": "audio/chair.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "board"
       },
       "imagePath": "images/board.webp",
-      "audioPath": null,
+      "audioPath": "audio/board.mp3",
       "tags": []
     }
   ]

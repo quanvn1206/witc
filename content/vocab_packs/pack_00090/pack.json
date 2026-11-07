@@ -1,7 +1,7 @@
 {
   "id": "pack_00090",
   "topicId": "topic_00016",
-  "version": 1,
+  "version": 2,
   "title": "Leisure Skills",
   "description": "Leisure Skills vocabulary for Hobbies & Games practice.",
   "coverImage": "images/creativity.webp",
@@ -33,7 +33,7 @@
         "en": "creativity"
       },
       "imagePath": "images/creativity.webp",
-      "audioPath": null,
+      "audioPath": "audio/creativity.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "concentration"
       },
       "imagePath": "images/concentration.webp",
-      "audioPath": null,
+      "audioPath": "audio/concentration.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "imagination"
       },
       "imagePath": "images/imagination.webp",
-      "audioPath": null,
+      "audioPath": "audio/imagination.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "challenge"
       },
       "imagePath": "images/challenge.webp",
-      "audioPath": null,
+      "audioPath": "audio/challenge.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "cooperation"
       },
       "imagePath": "images/cooperation.webp",
-      "audioPath": null,
+      "audioPath": "audio/cooperation.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "competition"
       },
       "imagePath": "images/competition.webp",
-      "audioPath": null,
+      "audioPath": "audio/competition.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "storytelling"
       },
       "imagePath": "images/storytelling.webp",
-      "audioPath": null,
+      "audioPath": "audio/storytelling.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "customization"
       },
       "imagePath": "images/customization.webp",
-      "audioPath": null,
+      "audioPath": "audio/customization.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "exploration"
       },
       "imagePath": "images/exploration.webp",
-      "audioPath": null,
+      "audioPath": "audio/exploration.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "simulation"
       },
       "imagePath": "images/simulation.webp",
-      "audioPath": null,
+      "audioPath": "audio/simulation.mp3",
       "tags": []
     }
   ]

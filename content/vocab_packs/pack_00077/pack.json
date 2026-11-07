@@ -1,7 +1,7 @@
 {
   "id": "pack_00077",
   "topicId": "topic_00024",
-  "version": 1,
+  "version": 2,
   "title": "Travel Essentials",
   "description": "Travel Essentials vocabulary for Travel & Places practice.",
   "coverImage": "images/suitcase.webp",
@@ -33,7 +33,7 @@
         "en": "suitcase"
       },
       "imagePath": "images/suitcase.webp",
-      "audioPath": null,
+      "audioPath": "audio/suitcase.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "ticket"
       },
       "imagePath": "images/ticket.webp",
-      "audioPath": null,
+      "audioPath": "audio/ticket.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "passport"
       },
       "imagePath": "images/passport.webp",
-      "audioPath": null,
+      "audioPath": "audio/passport.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "map"
       },
       "imagePath": "images/map.webp",
-      "audioPath": null,
+      "audioPath": "audio/map.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "camera"
       },
       "imagePath": "images/camera.webp",
-      "audioPath": null,
+      "audioPath": "audio/camera.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "wallet"
       },
       "imagePath": "images/wallet.webp",
-      "audioPath": null,
+      "audioPath": "audio/wallet.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "luggage"
       },
       "imagePath": "images/luggage.webp",
-      "audioPath": null,
+      "audioPath": "audio/luggage.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "guidebook"
       },
       "imagePath": "images/guidebook.webp",
-      "audioPath": null,
+      "audioPath": "audio/guidebook.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "reservation"
       },
       "imagePath": "images/reservation.webp",
-      "audioPath": null,
+      "audioPath": "audio/reservation.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "backpack"
       },
       "imagePath": "images/backpack.webp",
-      "audioPath": null,
+      "audioPath": "audio/backpack.mp3",
       "tags": []
     }
   ]

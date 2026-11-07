@@ -1,7 +1,7 @@
 {
   "id": "pack_00123",
   "topicId": "topic_00023",
-  "version": 1,
+  "version": 2,
   "title": "Hair & Skin Care",
   "description": "Hair & Skin Care vocabulary for Beauty & Salon practice.",
   "coverImage": "images/conditioner.webp",
@@ -33,7 +33,7 @@
         "en": "conditioner"
       },
       "imagePath": "images/conditioner.webp",
-      "audioPath": null,
+      "audioPath": "audio/conditioner.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "moisturizer"
       },
       "imagePath": "images/moisturizer.webp",
-      "audioPath": null,
+      "audioPath": "audio/moisturizer.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "cleanser"
       },
       "imagePath": "images/cleanser.webp",
-      "audioPath": null,
+      "audioPath": "audio/cleanser.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "sunscreen"
       },
       "imagePath": "images/sunscreen.webp",
-      "audioPath": null,
+      "audioPath": "audio/sunscreen.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "facial"
       },
       "imagePath": "images/facial.webp",
-      "audioPath": null,
+      "audioPath": "audio/facial.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "hairstyle"
       },
       "imagePath": "images/hairstyle.webp",
-      "audioPath": null,
+      "audioPath": "audio/hairstyle.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "trim"
       },
       "imagePath": "images/trim.webp",
-      "audioPath": null,
+      "audioPath": "audio/trim.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "curl"
       },
       "imagePath": "images/curl.webp",
-      "audioPath": null,
+      "audioPath": "audio/curl.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "shave"
       },
       "imagePath": "images/shave.webp",
-      "audioPath": null,
+      "audioPath": "audio/shave.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "skincare"
       },
       "imagePath": "images/skincare.webp",
-      "audioPath": null,
+      "audioPath": "audio/skincare.mp3",
       "tags": []
     }
   ]

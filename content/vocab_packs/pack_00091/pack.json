@@ -1,7 +1,7 @@
 {
   "id": "pack_00091",
   "topicId": "topic_00017",
-  "version": 1,
+  "version": 2,
   "title": "Office Items",
   "description": "Office Items vocabulary for Office & Business practice.",
   "coverImage": "images/desk.webp",
@@ -33,7 +33,7 @@
         "en": "desk"
       },
       "imagePath": "images/desk.webp",
-      "audioPath": null,
+      "audioPath": "audio/desk.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "computer"
       },
       "imagePath": "images/computer.webp",
-      "audioPath": null,
+      "audioPath": "audio/computer.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "printer"
       },
       "imagePath": "images/printer.webp",
-      "audioPath": null,
+      "audioPath": "audio/printer.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "paper"
       },
       "imagePath": "images/paper.webp",
-      "audioPath": null,
+      "audioPath": "audio/paper.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "folder"
       },
       "imagePath": "images/folder.webp",
-      "audioPath": null,
+      "audioPath": "audio/folder.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "stapler"
       },
       "imagePath": "images/stapler.webp",
-      "audioPath": null,
+      "audioPath": "audio/stapler.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "notebook"
       },
       "imagePath": "images/notebook.webp",
-      "audioPath": null,
+      "audioPath": "audio/notebook.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "calendar"
       },
       "imagePath": "images/calendar.webp",
-      "audioPath": null,
+      "audioPath": "audio/calendar.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "chair"
       },
       "imagePath": "images/chair.webp",
-      "audioPath": null,
+      "audioPath": "audio/chair.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "pen"
       },
       "imagePath": "images/pen.webp",
-      "audioPath": null,
+      "audioPath": "audio/pen.mp3",
       "tags": []
     }
   ]

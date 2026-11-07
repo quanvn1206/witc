@@ -1,7 +1,7 @@
 {
   "id": "pack_00094",
   "topicId": "topic_00017",
-  "version": 1,
+  "version": 2,
   "title": "Business Operations",
   "description": "Business Operations vocabulary for Office & Business practice.",
   "coverImage": "images/budget.webp",
@@ -33,7 +33,7 @@
         "en": "budget"
       },
       "imagePath": "images/budget.webp",
-      "audioPath": null,
+      "audioPath": "audio/budget.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "contract"
       },
       "imagePath": "images/contract.webp",
-      "audioPath": null,
+      "audioPath": "audio/contract.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "negotiation"
       },
       "imagePath": "images/negotiation.webp",
-      "audioPath": null,
+      "audioPath": "audio/negotiation.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "invoice"
       },
       "imagePath": "images/invoice.webp",
-      "audioPath": null,
+      "audioPath": "audio/invoice.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "marketing"
       },
       "imagePath": "images/marketing.webp",
-      "audioPath": null,
+      "audioPath": "audio/marketing.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "department"
       },
       "imagePath": "images/department.webp",
-      "audioPath": null,
+      "audioPath": "audio/department.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "recruitment"
       },
       "imagePath": "images/recruitment.webp",
-      "audioPath": null,
+      "audioPath": "audio/recruitment.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "profit"
       },
       "imagePath": "images/profit.webp",
-      "audioPath": null,
+      "audioPath": "audio/profit.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "expense"
       },
       "imagePath": "images/expense.webp",
-      "audioPath": null,
+      "audioPath": "audio/expense.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "productivity"
       },
       "imagePath": "images/productivity.webp",
-      "audioPath": null,
+      "audioPath": "audio/productivity.mp3",
       "tags": []
     }
   ]

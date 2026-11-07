@@ -1,7 +1,7 @@
 {
   "id": "pack_00031",
   "topicId": "topic_00005",
-  "version": 1,
+  "version": 2,
   "title": "Hand Tools",
   "description": "Hand Tools vocabulary for Household Tools practice.",
   "coverImage": "images/hammer.webp",
@@ -33,7 +33,7 @@
         "en": "hammer"
       },
       "imagePath": "images/hammer.webp",
-      "audioPath": null,
+      "audioPath": "audio/hammer.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "screwdriver"
       },
       "imagePath": "images/screwdriver.webp",
-      "audioPath": null,
+      "audioPath": "audio/screwdriver.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "wrench"
       },
       "imagePath": "images/wrench.webp",
-      "audioPath": null,
+      "audioPath": "audio/wrench.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "pliers"
       },
       "imagePath": "images/pliers.webp",
-      "audioPath": null,
+      "audioPath": "audio/pliers.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "drill"
       },
       "imagePath": "images/drill.webp",
-      "audioPath": null,
+      "audioPath": "audio/drill.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "saw"
       },
       "imagePath": "images/saw.webp",
-      "audioPath": null,
+      "audioPath": "audio/saw.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "nail"
       },
       "imagePath": "images/nail.webp",
-      "audioPath": null,
+      "audioPath": "audio/nail.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "screw"
       },
       "imagePath": "images/screw.webp",
-      "audioPath": null,
+      "audioPath": "audio/screw.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "toolbox"
       },
       "imagePath": "images/toolbox.webp",
-      "audioPath": null,
+      "audioPath": "audio/toolbox.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "tape measure"
       },
       "imagePath": "images/tape_measure.webp",
-      "audioPath": null,
+      "audioPath": "audio/tape_measure.mp3",
       "tags": []
     }
   ]

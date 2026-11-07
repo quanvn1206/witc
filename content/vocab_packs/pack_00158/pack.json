@@ -1,7 +1,7 @@
 {
   "id": "pack_00158",
   "topicId": "topic_00031",
-  "version": 1,
+  "version": 2,
   "title": "Farm Work",
   "description": "Farm Work vocabulary for Farming & Agriculture practice.",
   "coverImage": "images/plant.webp",
@@ -33,7 +33,7 @@
         "en": "plant"
       },
       "imagePath": "images/plant.webp",
-      "audioPath": null,
+      "audioPath": "audio/plant.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "harvest"
       },
       "imagePath": "images/harvest.webp",
-      "audioPath": null,
+      "audioPath": "audio/harvest.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "water"
       },
       "imagePath": "images/water.webp",
-      "audioPath": null,
+      "audioPath": "audio/water.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "feed"
       },
       "imagePath": "images/feed.webp",
-      "audioPath": null,
+      "audioPath": "audio/feed.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "grow"
       },
       "imagePath": "images/grow.webp",
-      "audioPath": null,
+      "audioPath": "audio/grow.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "dig"
       },
       "imagePath": "images/dig.webp",
-      "audioPath": null,
+      "audioPath": "audio/dig.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "pick"
       },
       "imagePath": "images/pick.webp",
-      "audioPath": null,
+      "audioPath": "audio/pick.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "fertilize"
       },
       "imagePath": "images/fertilize.webp",
-      "audioPath": null,
+      "audioPath": "audio/fertilize.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "spray"
       },
       "imagePath": "images/spray.webp",
-      "audioPath": null,
+      "audioPath": "audio/spray.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "grass"
       },
       "imagePath": "images/grass.webp",
-      "audioPath": null,
+      "audioPath": "audio/grass.mp3",
       "tags": []
     }
   ]

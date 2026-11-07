@@ -1,7 +1,7 @@
 {
   "id": "pack_00161",
   "topicId": "topic_00032",
-  "version": 1,
+  "version": 2,
   "title": "Ending \"-ay\"",
   "description": "Ending \"-ay\" vocabulary for Word Completion practice.",
   "coverImage": "images/say.webp",
@@ -33,7 +33,7 @@
         "en": "say"
       },
       "imagePath": "images/say.webp",
-      "audioPath": null,
+      "audioPath": "audio/say.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "bay"
       },
       "imagePath": "images/bay.webp",
-      "audioPath": null,
+      "audioPath": "audio/bay.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "day"
       },
       "imagePath": "images/day.webp",
-      "audioPath": null,
+      "audioPath": "audio/day.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "pay"
       },
       "imagePath": "images/pay.webp",
-      "audioPath": null,
+      "audioPath": "audio/pay.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "way"
       },
       "imagePath": "images/way.webp",
-      "audioPath": null,
+      "audioPath": "audio/way.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "lay"
       },
       "imagePath": "images/lay.webp",
-      "audioPath": null,
+      "audioPath": "audio/lay.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "hay"
       },
       "imagePath": "images/hay.webp",
-      "audioPath": null,
+      "audioPath": "audio/hay.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "ray"
       },
       "imagePath": "images/ray.webp",
-      "audioPath": null,
+      "audioPath": "audio/ray.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "play"
       },
       "imagePath": "images/play.webp",
-      "audioPath": null,
+      "audioPath": "audio/play.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "pray"
       },
       "imagePath": "images/pray.webp",
-      "audioPath": null,
+      "audioPath": "audio/pray.mp3",
       "tags": []
     }
   ]

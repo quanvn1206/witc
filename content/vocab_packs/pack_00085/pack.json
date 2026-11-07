@@ -1,7 +1,7 @@
 {
   "id": "pack_00085",
   "topicId": "topic_00015",
-  "version": 1,
+  "version": 2,
   "title": "Advanced Fitness",
   "description": "Advanced Fitness vocabulary for Sports & Fitness practice.",
   "coverImage": "images/stamina.webp",
@@ -33,7 +33,7 @@
         "en": "stamina"
       },
       "imagePath": "images/stamina.webp",
-      "audioPath": null,
+      "audioPath": "audio/stamina.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "discipline"
       },
       "imagePath": "images/discipline.webp",
-      "audioPath": null,
+      "audioPath": "audio/discipline.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "rehabilitation"
       },
       "imagePath": "images/rehabilitation.webp",
-      "audioPath": null,
+      "audioPath": "audio/rehabilitation.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "nutrition"
       },
       "imagePath": "images/nutrition.webp",
-      "audioPath": null,
+      "audioPath": "audio/nutrition.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "strategy"
       },
       "imagePath": "images/strategy.webp",
-      "audioPath": null,
+      "audioPath": "audio/strategy.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "coordination"
       },
       "imagePath": "images/coordination.webp",
-      "audioPath": null,
+      "audioPath": "audio/coordination.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "resilience"
       },
       "imagePath": "images/resilience.webp",
-      "audioPath": null,
+      "audioPath": "audio/resilience.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "intensity"
       },
       "imagePath": "images/intensity.webp",
-      "audioPath": null,
+      "audioPath": "audio/intensity.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "qualification"
       },
       "imagePath": "images/qualification.webp",
-      "audioPath": null,
+      "audioPath": "audio/qualification.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "championship"
       },
       "imagePath": "images/championship.webp",
-      "audioPath": null,
+      "audioPath": "audio/championship.mp3",
       "tags": []
     }
   ]

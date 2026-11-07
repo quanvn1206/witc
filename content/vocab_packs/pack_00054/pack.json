@@ -1,7 +1,7 @@
 {
   "id": "pack_00054",
   "topicId": "topic_00011",
-  "version": 1,
+  "version": 2,
   "title": "Basic Vehicles",
   "description": "Basic Vehicles vocabulary for Transportation practice.",
   "coverImage": "images/car.webp",
@@ -33,7 +33,7 @@
         "en": "car"
       },
       "imagePath": "images/car.webp",
-      "audioPath": null,
+      "audioPath": "audio/car.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "bus"
       },
       "imagePath": "images/bus.webp",
-      "audioPath": null,
+      "audioPath": "audio/bus.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "train"
       },
       "imagePath": "images/train.webp",
-      "audioPath": null,
+      "audioPath": "audio/train.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "bicycle"
       },
       "imagePath": "images/bicycle.webp",
-      "audioPath": null,
+      "audioPath": "audio/bicycle.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "motorcycle"
       },
       "imagePath": "images/motorcycle.webp",
-      "audioPath": null,
+      "audioPath": "audio/motorcycle.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "taxi"
       },
       "imagePath": "images/taxi.webp",
-      "audioPath": null,
+      "audioPath": "audio/taxi.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "truck"
       },
       "imagePath": "images/truck.webp",
-      "audioPath": null,
+      "audioPath": "audio/truck.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "van"
       },
       "imagePath": "images/van.webp",
-      "audioPath": null,
+      "audioPath": "audio/van.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "boat"
       },
       "imagePath": "images/boat.webp",
-      "audioPath": null,
+      "audioPath": "audio/boat.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "airplane"
       },
       "imagePath": "images/airplane.webp",
-      "audioPath": null,
+      "audioPath": "audio/airplane.mp3",
       "tags": []
     }
   ]

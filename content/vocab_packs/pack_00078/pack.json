@@ -1,7 +1,7 @@
 {
   "id": "pack_00078",
   "topicId": "topic_00024",
-  "version": 1,
+  "version": 2,
   "title": "Holidays",
   "description": "Holidays vocabulary for Travel & Places practice.",
   "coverImage": "images/vacation.webp",
@@ -33,7 +33,7 @@
         "en": "vacation"
       },
       "imagePath": "images/vacation.webp",
-      "audioPath": null,
+      "audioPath": "audio/vacation.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "tourist"
       },
       "imagePath": "images/tourist.webp",
-      "audioPath": null,
+      "audioPath": "audio/tourist.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "sightseeing"
       },
       "imagePath": "images/sightseeing.webp",
-      "audioPath": null,
+      "audioPath": "audio/sightseeing.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "souvenir"
       },
       "imagePath": "images/souvenir.webp",
-      "audioPath": null,
+      "audioPath": "audio/souvenir.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "campsite"
       },
       "imagePath": "images/campsite.webp",
-      "audioPath": null,
+      "audioPath": "audio/campsite.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "hostel"
       },
       "imagePath": "images/hostel.webp",
-      "audioPath": null,
+      "audioPath": "audio/hostel.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "resort"
       },
       "imagePath": "images/resort.webp",
-      "audioPath": null,
+      "audioPath": "audio/resort.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "tour"
       },
       "imagePath": "images/tour.webp",
-      "audioPath": null,
+      "audioPath": "audio/tour.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "itinerary"
       },
       "imagePath": "images/itinerary.webp",
-      "audioPath": null,
+      "audioPath": "audio/itinerary.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "landmark"
       },
       "imagePath": "images/landmark.webp",
-      "audioPath": null,
+      "audioPath": "audio/landmark.mp3",
       "tags": []
     }
   ]

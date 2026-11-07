@@ -1,7 +1,7 @@
 {
   "id": "pack_00134",
   "topicId": "topic_00025",
-  "version": 1,
+  "version": 2,
   "title": "Medical Treatment",
   "description": "Medical Treatment vocabulary for Medical & Healthcare practice.",
   "coverImage": "images/surgery.webp",
@@ -33,7 +33,7 @@
         "en": "surgery"
       },
       "imagePath": "images/surgery.webp",
-      "audioPath": null,
+      "audioPath": "audio/surgery.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "diagnosis"
       },
       "imagePath": "images/diagnosis.webp",
-      "audioPath": null,
+      "audioPath": "audio/diagnosis.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "symptom"
       },
       "imagePath": "images/symptom.webp",
-      "audioPath": null,
+      "audioPath": "audio/symptom.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "examine"
       },
       "imagePath": "images/examine.webp",
-      "audioPath": null,
+      "audioPath": "audio/examine.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "vaccination"
       },
       "imagePath": "images/vaccination.webp",
-      "audioPath": null,
+      "audioPath": "audio/vaccination.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "emergency"
       },
       "imagePath": "images/emergency.webp",
-      "audioPath": null,
+      "audioPath": "audio/emergency.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "operation"
       },
       "imagePath": "images/operation.webp",
-      "audioPath": null,
+      "audioPath": "audio/operation.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "specialist"
       },
       "imagePath": "images/specialist.webp",
-      "audioPath": null,
+      "audioPath": "audio/specialist.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "blood pressure"
       },
       "imagePath": "images/blood_pressure.webp",
-      "audioPath": null,
+      "audioPath": "audio/blood_pressure.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "X-ray"
       },
       "imagePath": "images/x_ray.webp",
-      "audioPath": null,
+      "audioPath": "audio/x_ray.mp3",
       "tags": []
     }
   ]

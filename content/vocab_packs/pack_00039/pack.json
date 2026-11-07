@@ -1,7 +1,7 @@
 {
   "id": "pack_00039",
   "topicId": "topic_00008",
-  "version": 1,
+  "version": 2,
   "title": "Basic Clothes",
   "description": "Basic Clothes vocabulary for Clothes & Fashion practice.",
   "coverImage": "images/shirt.webp",
@@ -33,7 +33,7 @@
         "en": "shirt"
       },
       "imagePath": "images/shirt.webp",
-      "audioPath": null,
+      "audioPath": "audio/shirt.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "T-shirt"
       },
       "imagePath": "images/t_shirt.webp",
-      "audioPath": null,
+      "audioPath": "audio/t_shirt.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "pants"
       },
       "imagePath": "images/pants.webp",
-      "audioPath": null,
+      "audioPath": "audio/pants.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "shorts"
       },
       "imagePath": "images/shorts.webp",
-      "audioPath": null,
+      "audioPath": "audio/shorts.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "skirt"
       },
       "imagePath": "images/skirt.webp",
-      "audioPath": null,
+      "audioPath": "audio/skirt.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "dress"
       },
       "imagePath": "images/dress.webp",
-      "audioPath": null,
+      "audioPath": "audio/dress.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "jacket"
       },
       "imagePath": "images/jacket.webp",
-      "audioPath": null,
+      "audioPath": "audio/jacket.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "coat"
       },
       "imagePath": "images/coat.webp",
-      "audioPath": null,
+      "audioPath": "audio/coat.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "socks"
       },
       "imagePath": "images/socks.webp",
-      "audioPath": null,
+      "audioPath": "audio/socks.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "shoes"
       },
       "imagePath": "images/shoes.webp",
-      "audioPath": null,
+      "audioPath": "audio/shoes.mp3",
       "tags": []
     }
   ]

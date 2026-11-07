@@ -1,7 +1,7 @@
 {
   "id": "pack_00106",
   "topicId": "topic_00019",
-  "version": 1,
+  "version": 2,
   "title": "Common Holidays",
   "description": "Common Holidays vocabulary for Holidays & Festivals practice.",
   "coverImage": "images/holiday.webp",
@@ -33,7 +33,7 @@
         "en": "holiday"
       },
       "imagePath": "images/holiday.webp",
-      "audioPath": null,
+      "audioPath": "audio/holiday.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "festival"
       },
       "imagePath": "images/festival.webp",
-      "audioPath": null,
+      "audioPath": "audio/festival.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "birthday"
       },
       "imagePath": "images/birthday.webp",
-      "audioPath": null,
+      "audioPath": "audio/birthday.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "Christmas"
       },
       "imagePath": "images/christmas.webp",
-      "audioPath": null,
+      "audioPath": "audio/christmas.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "Easter"
       },
       "imagePath": "images/easter.webp",
-      "audioPath": null,
+      "audioPath": "audio/easter.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "New Year"
       },
       "imagePath": "images/new_year.webp",
-      "audioPath": null,
+      "audioPath": "audio/new_year.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "party"
       },
       "imagePath": "images/party.webp",
-      "audioPath": null,
+      "audioPath": "audio/party.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "gift"
       },
       "imagePath": "images/gift.webp",
-      "audioPath": null,
+      "audioPath": "audio/gift.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "cake"
       },
       "imagePath": "images/cake.webp",
-      "audioPath": null,
+      "audioPath": "audio/cake.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "candle"
       },
       "imagePath": "images/candle.webp",
-      "audioPath": null,
+      "audioPath": "audio/candle.mp3",
       "tags": []
     }
   ]

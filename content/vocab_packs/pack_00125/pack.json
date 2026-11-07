@@ -1,7 +1,7 @@
 {
   "id": "pack_00125",
   "topicId": "topic_00023",
-  "version": 1,
+  "version": 2,
   "title": "Beauty Industry",
   "description": "Beauty Industry vocabulary for Beauty & Salon practice.",
   "coverImage": "images/consultation.webp",
@@ -33,7 +33,7 @@
         "en": "consultation"
       },
       "imagePath": "images/consultation.webp",
-      "audioPath": null,
+      "audioPath": "audio/consultation.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "rejuvenation"
       },
       "imagePath": "images/rejuvenation.webp",
-      "audioPath": null,
+      "audioPath": "audio/rejuvenation.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "exfoliation"
       },
       "imagePath": "images/exfoliation.webp",
-      "audioPath": null,
+      "audioPath": "audio/exfoliation.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "complexion"
       },
       "imagePath": "images/complexion.webp",
-      "audioPath": null,
+      "audioPath": "audio/complexion.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "dermatologist"
       },
       "imagePath": "images/dermatologist.webp",
-      "audioPath": null,
+      "audioPath": "audio/dermatologist.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "hygiene standard"
       },
       "imagePath": "images/hygiene_standard.webp",
-      "audioPath": null,
+      "audioPath": "audio/hygiene_standard.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "aesthetic"
       },
       "imagePath": "images/aesthetic.webp",
-      "audioPath": null,
+      "audioPath": "audio/aesthetic.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "certification"
       },
       "imagePath": "images/certification.webp",
-      "audioPath": null,
+      "audioPath": "audio/certification.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "premium service"
       },
       "imagePath": "images/premium_service.webp",
-      "audioPath": null,
+      "audioPath": "audio/premium_service.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "customer satisfaction"
       },
       "imagePath": "images/customer_satisfaction.webp",
-      "audioPath": null,
+      "audioPath": "audio/customer_satisfaction.mp3",
       "tags": []
     }
   ]

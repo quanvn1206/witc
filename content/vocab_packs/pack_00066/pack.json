@@ -1,7 +1,7 @@
 {
   "id": "pack_00066",
   "topicId": "topic_00013",
-  "version": 1,
+  "version": 2,
   "title": "Red Circle Flags",
   "description": "Red Circle Flags vocabulary for Countries & Flags practice.",
   "coverImage": "images/japan.webp",
@@ -33,7 +33,7 @@
         "en": "Japan"
       },
       "imagePath": "images/japan.webp",
-      "audioPath": null,
+      "audioPath": "audio/japan.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "Bangladesh"
       },
       "imagePath": "images/bangladesh.webp",
-      "audioPath": null,
+      "audioPath": "audio/bangladesh.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "Palau"
       },
       "imagePath": "images/palau.webp",
-      "audioPath": null,
+      "audioPath": "audio/palau.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "Greenland"
       },
       "imagePath": "images/greenland.webp",
-      "audioPath": null,
+      "audioPath": "audio/greenland.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "Laos"
       },
       "imagePath": "images/laos.webp",
-      "audioPath": null,
+      "audioPath": "audio/laos.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "China"
       },
       "imagePath": "images/china.webp",
-      "audioPath": null,
+      "audioPath": "audio/china.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "South Korea"
       },
       "imagePath": "images/south_korea.webp",
-      "audioPath": null,
+      "audioPath": "audio/south_korea.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "North Korea"
       },
       "imagePath": "images/north_korea.webp",
-      "audioPath": null,
+      "audioPath": "audio/north_korea.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "Taiwan"
       },
       "imagePath": "images/taiwan.webp",
-      "audioPath": null,
+      "audioPath": "audio/taiwan.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "Vietnam"
       },
       "imagePath": "images/vietnam.webp",
-      "audioPath": null,
+      "audioPath": "audio/vietnam.mp3",
       "tags": []
     }
   ]

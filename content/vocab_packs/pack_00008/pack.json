@@ -1,7 +1,7 @@
 {
   "id": "pack_00008",
   "topicId": "topic_00002",
-  "version": 1,
+  "version": 2,
   "title": "Sea Animals",
   "description": "Sea Animals vocabulary for Animals & Pets practice.",
   "coverImage": "images/fish.webp",
@@ -33,7 +33,7 @@
         "en": "fish"
       },
       "imagePath": "images/fish.webp",
-      "audioPath": null,
+      "audioPath": "audio/fish.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "shark"
       },
       "imagePath": "images/shark.webp",
-      "audioPath": null,
+      "audioPath": "audio/shark.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "whale"
       },
       "imagePath": "images/whale.webp",
-      "audioPath": null,
+      "audioPath": "audio/whale.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "dolphin"
       },
       "imagePath": "images/dolphin.webp",
-      "audioPath": null,
+      "audioPath": "audio/dolphin.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "octopus"
       },
       "imagePath": "images/octopus.webp",
-      "audioPath": null,
+      "audioPath": "audio/octopus.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "crab"
       },
       "imagePath": "images/crab.webp",
-      "audioPath": null,
+      "audioPath": "audio/crab.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "starfish"
       },
       "imagePath": "images/starfish.webp",
-      "audioPath": null,
+      "audioPath": "audio/starfish.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "jellyfish"
       },
       "imagePath": "images/jellyfish.webp",
-      "audioPath": null,
+      "audioPath": "audio/jellyfish.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "seahorse"
       },
       "imagePath": "images/seahorse.webp",
-      "audioPath": null,
+      "audioPath": "audio/seahorse.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "turtle"
       },
       "imagePath": "images/turtle.webp",
-      "audioPath": null,
+      "audioPath": "audio/turtle.mp3",
       "tags": []
     }
   ]

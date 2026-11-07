@@ -1,7 +1,7 @@
 {
   "id": "pack_00049",
   "topicId": "topic_00010",
-  "version": 1,
+  "version": 2,
   "title": "Weather",
   "description": "Weather vocabulary for Weather & Seasons practice.",
   "coverImage": "images/sunny.webp",
@@ -33,7 +33,7 @@
         "en": "sunny"
       },
       "imagePath": "images/sunny.webp",
-      "audioPath": null,
+      "audioPath": "audio/sunny.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "rainy"
       },
       "imagePath": "images/rainy.webp",
-      "audioPath": null,
+      "audioPath": "audio/rainy.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "windy"
       },
       "imagePath": "images/windy.webp",
-      "audioPath": null,
+      "audioPath": "audio/windy.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "cloudy"
       },
       "imagePath": "images/cloudy.webp",
-      "audioPath": null,
+      "audioPath": "audio/cloudy.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "snowy"
       },
       "imagePath": "images/snowy.webp",
-      "audioPath": null,
+      "audioPath": "audio/snowy.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "stormy"
       },
       "imagePath": "images/stormy.webp",
-      "audioPath": null,
+      "audioPath": "audio/stormy.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "foggy"
       },
       "imagePath": "images/foggy.webp",
-      "audioPath": null,
+      "audioPath": "audio/foggy.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "hot"
       },
       "imagePath": "images/hot.webp",
-      "audioPath": null,
+      "audioPath": "audio/hot.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "cold"
       },
       "imagePath": "images/cold.webp",
-      "audioPath": null,
+      "audioPath": "audio/cold.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "warm"
       },
       "imagePath": "images/warm.webp",
-      "audioPath": null,
+      "audioPath": "audio/warm.mp3",
       "tags": []
     }
   ]

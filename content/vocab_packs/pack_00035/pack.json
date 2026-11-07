@@ -1,7 +1,7 @@
 {
   "id": "pack_00035",
   "topicId": "topic_00007",
-  "version": 1,
+  "version": 2,
   "title": "Face Parts",
   "description": "Face Parts vocabulary for Body Parts & Health practice.",
   "coverImage": "images/hair.webp",
@@ -33,7 +33,7 @@
         "en": "hair"
       },
       "imagePath": "images/hair.webp",
-      "audioPath": null,
+      "audioPath": "audio/hair.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "forehead"
       },
       "imagePath": "images/forehead.webp",
-      "audioPath": null,
+      "audioPath": "audio/forehead.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "eyebrow"
       },
       "imagePath": "images/eyebrow.webp",
-      "audioPath": null,
+      "audioPath": "audio/eyebrow.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "eyelash"
       },
       "imagePath": "images/eyelash.webp",
-      "audioPath": null,
+      "audioPath": "audio/eyelash.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "cheek"
       },
       "imagePath": "images/cheek.webp",
-      "audioPath": null,
+      "audioPath": "audio/cheek.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "chin"
       },
       "imagePath": "images/chin.webp",
-      "audioPath": null,
+      "audioPath": "audio/chin.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "lips"
       },
       "imagePath": "images/lips.webp",
-      "audioPath": null,
+      "audioPath": "audio/lips.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "teeth"
       },
       "imagePath": "images/teeth.webp",
-      "audioPath": null,
+      "audioPath": "audio/teeth.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "tongue"
       },
       "imagePath": "images/tongue.webp",
-      "audioPath": null,
+      "audioPath": "audio/tongue.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "neck"
       },
       "imagePath": "images/neck.webp",
-      "audioPath": null,
+      "audioPath": "audio/neck.mp3",
       "tags": []
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "pack_00111",
   "topicId": "topic_00021",
-  "version": 1,
+  "version": 2,
   "title": "Famous Landmarks",
   "description": "Famous Landmarks vocabulary for World Landmarks practice.",
   "coverImage": "images/eiffel_tower.webp",
@@ -33,7 +33,7 @@
         "en": "Eiffel Tower"
       },
       "imagePath": "images/eiffel_tower.webp",
-      "audioPath": null,
+      "audioPath": "audio/eiffel_tower.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "Big Ben"
       },
       "imagePath": "images/big_ben.webp",
-      "audioPath": null,
+      "audioPath": "audio/big_ben.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "Great Wall"
       },
       "imagePath": "images/great_wall.webp",
-      "audioPath": null,
+      "audioPath": "audio/great_wall.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "Colosseum"
       },
       "imagePath": "images/colosseum.webp",
-      "audioPath": null,
+      "audioPath": "audio/colosseum.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "pyramid"
       },
       "imagePath": "images/pyramid.webp",
-      "audioPath": null,
+      "audioPath": "audio/pyramid.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "Taj Mahal"
       },
       "imagePath": "images/taj_mahal.webp",
-      "audioPath": null,
+      "audioPath": "audio/taj_mahal.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "lighthouse"
       },
       "imagePath": "images/lighthouse.webp",
-      "audioPath": null,
+      "audioPath": "audio/lighthouse.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "castle"
       },
       "imagePath": "images/castle.webp",
-      "audioPath": null,
+      "audioPath": "audio/castle.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "bridge"
       },
       "imagePath": "images/bridge.webp",
-      "audioPath": null,
+      "audioPath": "audio/bridge.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "statue"
       },
       "imagePath": "images/statue.webp",
-      "audioPath": null,
+      "audioPath": "audio/statue.mp3",
       "tags": []
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "pack_00083",
   "topicId": "topic_00015",
-  "version": 1,
+  "version": 2,
   "title": "Fitness Equipment",
   "description": "Fitness Equipment vocabulary for Sports & Fitness practice.",
   "coverImage": "images/treadmill.webp",
@@ -33,7 +33,7 @@
         "en": "treadmill"
       },
       "imagePath": "images/treadmill.webp",
-      "audioPath": null,
+      "audioPath": "audio/treadmill.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "dumbbell"
       },
       "imagePath": "images/dumbbell.webp",
-      "audioPath": null,
+      "audioPath": "audio/dumbbell.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "yoga mat"
       },
       "imagePath": "images/yoga_mat.webp",
-      "audioPath": null,
+      "audioPath": "audio/yoga_mat.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "helmet"
       },
       "imagePath": "images/helmet.webp",
-      "audioPath": null,
+      "audioPath": "audio/helmet.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "racket"
       },
       "imagePath": "images/racket.webp",
-      "audioPath": null,
+      "audioPath": "audio/racket.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "gloves"
       },
       "imagePath": "images/gloves.webp",
-      "audioPath": null,
+      "audioPath": "audio/gloves.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "whistle"
       },
       "imagePath": "images/whistle.webp",
-      "audioPath": null,
+      "audioPath": "audio/whistle.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "goalpost"
       },
       "imagePath": "images/goalpost.webp",
-      "audioPath": null,
+      "audioPath": "audio/goalpost.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "stopwatch"
       },
       "imagePath": "images/stopwatch.webp",
-      "audioPath": null,
+      "audioPath": "audio/stopwatch.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "trainer"
       },
       "imagePath": "images/trainer.webp",
-      "audioPath": null,
+      "audioPath": "audio/trainer.mp3",
       "tags": []
     }
   ]

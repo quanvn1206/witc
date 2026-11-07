@@ -1,7 +1,7 @@
 {
   "id": "pack_00067",
   "topicId": "topic_00013",
-  "version": 1,
+  "version": 2,
   "title": "Blue-White-Red Flags",
   "description": "Blue-White-Red Flags vocabulary for Countries & Flags practice.",
   "coverImage": "images/netherlands.webp",
@@ -33,7 +33,7 @@
         "en": "Netherlands"
       },
       "imagePath": "images/netherlands.webp",
-      "audioPath": null,
+      "audioPath": "audio/netherlands.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "Luxembourg"
       },
       "imagePath": "images/luxembourg.webp",
-      "audioPath": null,
+      "audioPath": "audio/luxembourg.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "Russia"
       },
       "imagePath": "images/russia.webp",
-      "audioPath": null,
+      "audioPath": "audio/russia.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "Slovakia"
       },
       "imagePath": "images/slovakia.webp",
-      "audioPath": null,
+      "audioPath": "audio/slovakia.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "Slovenia"
       },
       "imagePath": "images/slovenia.webp",
-      "audioPath": null,
+      "audioPath": "audio/slovenia.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "Croatia"
       },
       "imagePath": "images/croatia.webp",
-      "audioPath": null,
+      "audioPath": "audio/croatia.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "Serbia"
       },
       "imagePath": "images/serbia.webp",
-      "audioPath": null,
+      "audioPath": "audio/serbia.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "Czech Republic"
       },
       "imagePath": "images/czech_republic.webp",
-      "audioPath": null,
+      "audioPath": "audio/czech_republic.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "Paraguay"
       },
       "imagePath": "images/paraguay.webp",
-      "audioPath": null,
+      "audioPath": "audio/paraguay.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "Thailand"
       },
       "imagePath": "images/thailand.webp",
-      "audioPath": null,
+      "audioPath": "audio/thailand.mp3",
       "tags": []
     }
   ]

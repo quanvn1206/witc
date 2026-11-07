@@ -1,7 +1,7 @@
 {
   "id": "pack_00062",
   "topicId": "topic_00012",
-  "version": 1,
+  "version": 2,
   "title": "Exams & Education",
   "description": "Exams & Education vocabulary for School & Study practice.",
   "coverImage": "images/exam.webp",
@@ -33,7 +33,7 @@
         "en": "exam"
       },
       "imagePath": "images/exam.webp",
-      "audioPath": null,
+      "audioPath": "audio/exam.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "grade"
       },
       "imagePath": "images/grade.webp",
-      "audioPath": null,
+      "audioPath": "audio/grade.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "assignment"
       },
       "imagePath": "images/assignment.webp",
-      "audioPath": null,
+      "audioPath": "audio/assignment.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "project"
       },
       "imagePath": "images/project.webp",
-      "audioPath": null,
+      "audioPath": "audio/project.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "presentation"
       },
       "imagePath": "images/presentation.webp",
-      "audioPath": null,
+      "audioPath": "audio/presentation.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "deadline"
       },
       "imagePath": "images/deadline.webp",
-      "audioPath": null,
+      "audioPath": "audio/deadline.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "certificate"
       },
       "imagePath": "images/certificate.webp",
-      "audioPath": null,
+      "audioPath": "audio/certificate.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "semester"
       },
       "imagePath": "images/semester.webp",
-      "audioPath": null,
+      "audioPath": "audio/semester.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "curriculum"
       },
       "imagePath": "images/curriculum.webp",
-      "audioPath": null,
+      "audioPath": "audio/curriculum.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "scholarship"
       },
       "imagePath": "images/scholarship.webp",
-      "audioPath": null,
+      "audioPath": "audio/scholarship.mp3",
       "tags": []
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "pack_00092",
   "topicId": "topic_00017",
-  "version": 1,
+  "version": 2,
   "title": "Workplace People",
   "description": "Workplace People vocabulary for Office & Business practice.",
   "coverImage": "images/manager.webp",
@@ -33,7 +33,7 @@
         "en": "manager"
       },
       "imagePath": "images/manager.webp",
-      "audioPath": null,
+      "audioPath": "audio/manager.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "employee"
       },
       "imagePath": "images/employee.webp",
-      "audioPath": null,
+      "audioPath": "audio/employee.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "customer"
       },
       "imagePath": "images/customer.webp",
-      "audioPath": null,
+      "audioPath": "audio/customer.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "colleague"
       },
       "imagePath": "images/colleague.webp",
-      "audioPath": null,
+      "audioPath": "audio/colleague.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "receptionist"
       },
       "imagePath": "images/receptionist.webp",
-      "audioPath": null,
+      "audioPath": "audio/receptionist.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "boss"
       },
       "imagePath": "images/boss.webp",
-      "audioPath": null,
+      "audioPath": "audio/boss.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "assistant"
       },
       "imagePath": "images/assistant.webp",
-      "audioPath": null,
+      "audioPath": "audio/assistant.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "visitor"
       },
       "imagePath": "images/visitor.webp",
-      "audioPath": null,
+      "audioPath": "audio/visitor.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "client"
       },
       "imagePath": "images/client.webp",
-      "audioPath": null,
+      "audioPath": "audio/client.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "team"
       },
       "imagePath": "images/team.webp",
-      "audioPath": null,
+      "audioPath": "audio/team.mp3",
       "tags": []
     }
   ]

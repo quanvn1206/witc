@@ -1,7 +1,7 @@
 {
   "id": "pack_00142",
   "topicId": "topic_00027",
-  "version": 1,
+  "version": 2,
   "title": "Building Materials",
   "description": "Building Materials vocabulary for Construction & Tools practice.",
   "coverImage": "images/brick.webp",
@@ -33,7 +33,7 @@
         "en": "brick"
       },
       "imagePath": "images/brick.webp",
-      "audioPath": null,
+      "audioPath": "audio/brick.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "cement"
       },
       "imagePath": "images/cement.webp",
-      "audioPath": null,
+      "audioPath": "audio/cement.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "concrete"
       },
       "imagePath": "images/concrete.webp",
-      "audioPath": null,
+      "audioPath": "audio/concrete.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "wood"
       },
       "imagePath": "images/wood.webp",
-      "audioPath": null,
+      "audioPath": "audio/wood.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "glass"
       },
       "imagePath": "images/glass.webp",
-      "audioPath": null,
+      "audioPath": "audio/glass.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "steel"
       },
       "imagePath": "images/steel.webp",
-      "audioPath": null,
+      "audioPath": "audio/steel.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "sand"
       },
       "imagePath": "images/sand.webp",
-      "audioPath": null,
+      "audioPath": "audio/sand.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "stone"
       },
       "imagePath": "images/stone.webp",
-      "audioPath": null,
+      "audioPath": "audio/stone.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "paint"
       },
       "imagePath": "images/paint.webp",
-      "audioPath": null,
+      "audioPath": "audio/paint.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "tile"
       },
       "imagePath": "images/tile.webp",
-      "audioPath": null,
+      "audioPath": "audio/tile.mp3",
       "tags": []
     }
   ]

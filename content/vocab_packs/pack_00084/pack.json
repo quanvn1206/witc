@@ -1,7 +1,7 @@
 {
   "id": "pack_00084",
   "topicId": "topic_00015",
-  "version": 1,
+  "version": 2,
   "title": "Training",
   "description": "Training vocabulary for Sports & Fitness practice.",
   "coverImage": "images/endurance.webp",
@@ -33,7 +33,7 @@
         "en": "endurance"
       },
       "imagePath": "images/endurance.webp",
-      "audioPath": null,
+      "audioPath": "audio/endurance.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "strength"
       },
       "imagePath": "images/strength.webp",
-      "audioPath": null,
+      "audioPath": "audio/strength.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "flexibility"
       },
       "imagePath": "images/flexibility.webp",
-      "audioPath": null,
+      "audioPath": "audio/flexibility.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "coach"
       },
       "imagePath": "images/coach.webp",
-      "audioPath": null,
+      "audioPath": "audio/coach.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "competition"
       },
       "imagePath": "images/competition.webp",
-      "audioPath": null,
+      "audioPath": "audio/competition.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "tournament"
       },
       "imagePath": "images/tournament.webp",
-      "audioPath": null,
+      "audioPath": "audio/tournament.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "athlete"
       },
       "imagePath": "images/athlete.webp",
-      "audioPath": null,
+      "audioPath": "audio/athlete.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "referee"
       },
       "imagePath": "images/referee.webp",
-      "audioPath": null,
+      "audioPath": "audio/referee.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "performance"
       },
       "imagePath": "images/performance.webp",
-      "audioPath": null,
+      "audioPath": "audio/performance.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "teamwork"
       },
       "imagePath": "images/teamwork.webp",
-      "audioPath": null,
+      "audioPath": "audio/teamwork.mp3",
       "tags": []
     }
   ]

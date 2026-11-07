@@ -1,7 +1,7 @@
 {
   "id": "pack_00005",
   "topicId": "topic_00001",
-  "version": 1,
+  "version": 2,
   "title": "Fast Food",
   "description": "Fast Food vocabulary for Food & Drinks practice.",
   "coverImage": "images/hamburger.webp",
@@ -33,7 +33,7 @@
         "en": "hamburger"
       },
       "imagePath": "images/hamburger.webp",
-      "audioPath": null,
+      "audioPath": "audio/hamburger.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "pizza"
       },
       "imagePath": "images/pizza.webp",
-      "audioPath": null,
+      "audioPath": "audio/pizza.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "fries"
       },
       "imagePath": "images/fries.webp",
-      "audioPath": null,
+      "audioPath": "audio/fries.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "hot dog"
       },
       "imagePath": "images/hot_dog.webp",
-      "audioPath": null,
+      "audioPath": "audio/hot_dog.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "sandwich"
       },
       "imagePath": "images/sandwich.webp",
-      "audioPath": null,
+      "audioPath": "audio/sandwich.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "taco"
       },
       "imagePath": "images/taco.webp",
-      "audioPath": null,
+      "audioPath": "audio/taco.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "fried chicken"
       },
       "imagePath": "images/fried_chicken.webp",
-      "audioPath": null,
+      "audioPath": "audio/fried_chicken.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "nachos"
       },
       "imagePath": "images/nachos.webp",
-      "audioPath": null,
+      "audioPath": "audio/nachos.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "popcorn"
       },
       "imagePath": "images/popcorn.webp",
-      "audioPath": null,
+      "audioPath": "audio/popcorn.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "sushi"
       },
       "imagePath": "images/sushi.webp",
-      "audioPath": null,
+      "audioPath": "audio/sushi.mp3",
       "tags": []
     }
   ]

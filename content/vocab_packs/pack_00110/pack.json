@@ -1,7 +1,7 @@
 {
   "id": "pack_00110",
   "topicId": "topic_00019",
-  "version": 1,
+  "version": 2,
   "title": "Global Traditions",
   "description": "Global Traditions vocabulary for Holidays & Festivals practice.",
   "coverImage": "images/heritage.webp",
@@ -33,7 +33,7 @@
         "en": "heritage"
       },
       "imagePath": "images/heritage.webp",
-      "audioPath": null,
+      "audioPath": "audio/heritage.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "observance"
       },
       "imagePath": "images/observance.webp",
-      "audioPath": null,
+      "audioPath": "audio/observance.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "symbolism"
       },
       "imagePath": "images/symbolism.webp",
-      "audioPath": null,
+      "audioPath": "audio/symbolism.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "multicultural"
       },
       "imagePath": "images/multicultural.webp",
-      "audioPath": null,
+      "audioPath": "audio/multicultural.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "celebration"
       },
       "imagePath": "images/celebration.webp",
-      "audioPath": null,
+      "audioPath": "audio/celebration.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "custom"
       },
       "imagePath": "images/custom.webp",
-      "audioPath": null,
+      "audioPath": "audio/custom.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "festive spirit"
       },
       "imagePath": "images/festive_spirit.webp",
-      "audioPath": null,
+      "audioPath": "audio/festive_spirit.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "preservation"
       },
       "imagePath": "images/preservation.webp",
-      "audioPath": null,
+      "audioPath": "audio/preservation.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "diversity"
       },
       "imagePath": "images/diversity.webp",
-      "audioPath": null,
+      "audioPath": "audio/diversity.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "commemoration"
       },
       "imagePath": "images/commemoration.webp",
-      "audioPath": null,
+      "audioPath": "audio/commemoration.mp3",
       "tags": []
     }
   ]

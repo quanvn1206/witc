@@ -1,7 +1,7 @@
 {
   "id": "pack_00088",
   "topicId": "topic_00016",
-  "version": 1,
+  "version": 2,
   "title": "Creative Activities",
   "description": "Creative Activities vocabulary for Hobbies & Games practice.",
   "coverImage": "images/photography.webp",
@@ -33,7 +33,7 @@
         "en": "photography"
       },
       "imagePath": "images/photography.webp",
-      "audioPath": null,
+      "audioPath": "audio/photography.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "crafting"
       },
       "imagePath": "images/crafting.webp",
-      "audioPath": null,
+      "audioPath": "audio/crafting.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "collecting"
       },
       "imagePath": "images/collecting.webp",
-      "audioPath": null,
+      "audioPath": "audio/collecting.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "blogging"
       },
       "imagePath": "images/blogging.webp",
-      "audioPath": null,
+      "audioPath": "audio/blogging.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "journaling"
       },
       "imagePath": "images/journaling.webp",
-      "audioPath": null,
+      "audioPath": "audio/journaling.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "origami"
       },
       "imagePath": "images/origami.webp",
-      "audioPath": null,
+      "audioPath": "audio/origami.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "pottery"
       },
       "imagePath": "images/pottery.webp",
-      "audioPath": null,
+      "audioPath": "audio/pottery.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "embroidery"
       },
       "imagePath": "images/embroidery.webp",
-      "audioPath": null,
+      "audioPath": "audio/embroidery.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "sketching"
       },
       "imagePath": "images/sketching.webp",
-      "audioPath": null,
+      "audioPath": "audio/sketching.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "editing"
       },
       "imagePath": "images/editing.webp",
-      "audioPath": null,
+      "audioPath": "audio/editing.mp3",
       "tags": []
     }
   ]

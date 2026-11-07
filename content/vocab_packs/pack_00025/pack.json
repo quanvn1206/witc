@@ -1,7 +1,7 @@
 {
   "id": "pack_00025",
   "topicId": "topic_00006",
-  "version": 1,
+  "version": 2,
   "title": "Bedroom Furniture",
   "description": "Bedroom Furniture vocabulary for Home & Furniture practice.",
   "coverImage": "images/bed.webp",
@@ -33,7 +33,7 @@
         "en": "bed"
       },
       "imagePath": "images/bed.webp",
-      "audioPath": null,
+      "audioPath": "audio/bed.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "pillow"
       },
       "imagePath": "images/pillow.webp",
-      "audioPath": null,
+      "audioPath": "audio/pillow.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "blanket"
       },
       "imagePath": "images/blanket.webp",
-      "audioPath": null,
+      "audioPath": "audio/blanket.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "wardrobe"
       },
       "imagePath": "images/wardrobe.webp",
-      "audioPath": null,
+      "audioPath": "audio/wardrobe.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "nightstand"
       },
       "imagePath": "images/nightstand.webp",
-      "audioPath": null,
+      "audioPath": "audio/nightstand.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "dresser"
       },
       "imagePath": "images/dresser.webp",
-      "audioPath": null,
+      "audioPath": "audio/dresser.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "mirror"
       },
       "imagePath": "images/mirror.webp",
-      "audioPath": null,
+      "audioPath": "audio/mirror.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "alarm clock"
       },
       "imagePath": "images/alarm_clock.webp",
-      "audioPath": null,
+      "audioPath": "audio/alarm_clock.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "hanger"
       },
       "imagePath": "images/hanger.webp",
-      "audioPath": null,
+      "audioPath": "audio/hanger.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "mattress"
       },
       "imagePath": "images/mattress.webp",
-      "audioPath": null,
+      "audioPath": "audio/mattress.mp3",
       "tags": []
     }
   ]

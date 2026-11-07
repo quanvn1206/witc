@@ -1,7 +1,7 @@
 {
   "id": "pack_00082",
   "topicId": "topic_00015",
-  "version": 1,
+  "version": 2,
   "title": "Exercise",
   "description": "Exercise vocabulary for Sports & Fitness practice.",
   "coverImage": "images/jump.webp",
@@ -33,7 +33,7 @@
         "en": "jump"
       },
       "imagePath": "images/jump.webp",
-      "audioPath": null,
+      "audioPath": "audio/jump.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "stretch"
       },
       "imagePath": "images/stretch.webp",
-      "audioPath": null,
+      "audioPath": "audio/stretch.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "exercise"
       },
       "imagePath": "images/exercise.webp",
-      "audioPath": null,
+      "audioPath": "audio/exercise.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "warm up"
       },
       "imagePath": "images/warm_up.webp",
-      "audioPath": null,
+      "audioPath": "audio/warm_up.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "cool down"
       },
       "imagePath": "images/cool_down.webp",
-      "audioPath": null,
+      "audioPath": "audio/cool_down.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "push-up"
       },
       "imagePath": "images/push_up.webp",
-      "audioPath": null,
+      "audioPath": "audio/push_up.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "sit-up"
       },
       "imagePath": "images/sit_up.webp",
-      "audioPath": null,
+      "audioPath": "audio/sit_up.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "walk"
       },
       "imagePath": "images/walk.webp",
-      "audioPath": null,
+      "audioPath": "audio/walk.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "jog"
       },
       "imagePath": "images/jog.webp",
-      "audioPath": null,
+      "audioPath": "audio/jog.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "rest"
       },
       "imagePath": "images/rest.webp",
-      "audioPath": null,
+      "audioPath": "audio/rest.mp3",
       "tags": []
     }
   ]

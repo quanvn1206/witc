@@ -1,7 +1,7 @@
 {
   "id": "pack_00157",
   "topicId": "topic_00031",
-  "version": 1,
+  "version": 2,
   "title": "Crops & Plants",
   "description": "Crops & Plants vocabulary for Farming & Agriculture practice.",
   "coverImage": "images/rice.webp",
@@ -33,7 +33,7 @@
         "en": "rice"
       },
       "imagePath": "images/rice.webp",
-      "audioPath": null,
+      "audioPath": "audio/rice.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "corn"
       },
       "imagePath": "images/corn.webp",
-      "audioPath": null,
+      "audioPath": "audio/corn.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "wheat"
       },
       "imagePath": "images/wheat.webp",
-      "audioPath": null,
+      "audioPath": "audio/wheat.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "bean"
       },
       "imagePath": "images/bean.webp",
-      "audioPath": null,
+      "audioPath": "audio/bean.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "potato"
       },
       "imagePath": "images/potato.webp",
-      "audioPath": null,
+      "audioPath": "audio/potato.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "tomato"
       },
       "imagePath": "images/tomato.webp",
-      "audioPath": null,
+      "audioPath": "audio/tomato.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "carrot"
       },
       "imagePath": "images/carrot.webp",
-      "audioPath": null,
+      "audioPath": "audio/carrot.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "cabbage"
       },
       "imagePath": "images/cabbage.webp",
-      "audioPath": null,
+      "audioPath": "audio/cabbage.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "lettuce"
       },
       "imagePath": "images/lettuce.webp",
-      "audioPath": null,
+      "audioPath": "audio/lettuce.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "onion"
       },
       "imagePath": "images/onion.webp",
-      "audioPath": null,
+      "audioPath": "audio/onion.mp3",
       "tags": []
     }
   ]

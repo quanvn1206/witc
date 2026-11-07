@@ -1,7 +1,7 @@
 {
   "id": "pack_00032",
   "topicId": "topic_00005",
-  "version": 1,
+  "version": 2,
   "title": "Laundry Items",
   "description": "Laundry Items vocabulary for Household Tools practice.",
   "coverImage": "images/washing_machine.webp",
@@ -33,7 +33,7 @@
         "en": "washing machine"
       },
       "imagePath": "images/washing_machine.webp",
-      "audioPath": null,
+      "audioPath": "audio/washing_machine.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "laundry basket"
       },
       "imagePath": "images/laundry_basket.webp",
-      "audioPath": null,
+      "audioPath": "audio/laundry_basket.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "detergent"
       },
       "imagePath": "images/detergent.webp",
-      "audioPath": null,
+      "audioPath": "audio/detergent.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "clothespin"
       },
       "imagePath": "images/clothespin.webp",
-      "audioPath": null,
+      "audioPath": "audio/clothespin.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "iron"
       },
       "imagePath": "images/iron.webp",
-      "audioPath": null,
+      "audioPath": "audio/iron.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "ironing board"
       },
       "imagePath": "images/ironing_board.webp",
-      "audioPath": null,
+      "audioPath": "audio/ironing_board.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "hanger"
       },
       "imagePath": "images/hanger.webp",
-      "audioPath": null,
+      "audioPath": "audio/hanger.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "fabric softener"
       },
       "imagePath": "images/fabric_softener.webp",
-      "audioPath": null,
+      "audioPath": "audio/fabric_softener.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "dryer"
       },
       "imagePath": "images/dryer.webp",
-      "audioPath": null,
+      "audioPath": "audio/dryer.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "laundry bag"
       },
       "imagePath": "images/laundry_bag.webp",
-      "audioPath": null,
+      "audioPath": "audio/laundry_bag.mp3",
       "tags": []
     }
   ]

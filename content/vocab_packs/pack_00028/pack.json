@@ -1,7 +1,7 @@
 {
   "id": "pack_00028",
   "topicId": "topic_00006",
-  "version": 1,
+  "version": 2,
   "title": "Outdoor & Garden",
   "description": "Outdoor & Garden vocabulary for Home & Furniture practice.",
   "coverImage": "images/garden_chair.webp",
@@ -33,7 +33,7 @@
         "en": "garden chair"
       },
       "imagePath": "images/garden_chair.webp",
-      "audioPath": null,
+      "audioPath": "audio/garden_chair.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "umbrella"
       },
       "imagePath": "images/umbrella.webp",
-      "audioPath": null,
+      "audioPath": "audio/umbrella.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "flower pot"
       },
       "imagePath": "images/flower_pot.webp",
-      "audioPath": null,
+      "audioPath": "audio/flower_pot.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "watering can"
       },
       "imagePath": "images/watering_can.webp",
-      "audioPath": null,
+      "audioPath": "audio/watering_can.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "hammock"
       },
       "imagePath": "images/hammock.webp",
-      "audioPath": null,
+      "audioPath": "audio/hammock.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "fence"
       },
       "imagePath": "images/fence.webp",
-      "audioPath": null,
+      "audioPath": "audio/fence.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "mailbox"
       },
       "imagePath": "images/mailbox.webp",
-      "audioPath": null,
+      "audioPath": "audio/mailbox.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "doormat"
       },
       "imagePath": "images/doormat.webp",
-      "audioPath": null,
+      "audioPath": "audio/doormat.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "patio table"
       },
       "imagePath": "images/patio_table.webp",
-      "audioPath": null,
+      "audioPath": "audio/patio_table.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "birdhouse"
       },
       "imagePath": "images/birdhouse.webp",
-      "audioPath": null,
+      "audioPath": "audio/birdhouse.mp3",
       "tags": []
     }
   ]

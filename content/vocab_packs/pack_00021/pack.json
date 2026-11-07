@@ -1,7 +1,7 @@
 {
   "id": "pack_00021",
   "topicId": "topic_00004",
-  "version": 1,
+  "version": 2,
   "title": "Carrying & Holding Actions",
   "description": "Carrying & Holding Actions vocabulary for Tricky Words practice.",
   "coverImage": "images/carry.webp",
@@ -33,7 +33,7 @@
         "en": "carry"
       },
       "imagePath": "images/carry.webp",
-      "audioPath": null,
+      "audioPath": "audio/carry.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "hold"
       },
       "imagePath": "images/hold.webp",
-      "audioPath": null,
+      "audioPath": "audio/hold.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "hug"
       },
       "imagePath": "images/hug.webp",
-      "audioPath": null,
+      "audioPath": "audio/hug.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "grab"
       },
       "imagePath": "images/grab.webp",
-      "audioPath": null,
+      "audioPath": "audio/grab.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "lift"
       },
       "imagePath": "images/lift.webp",
-      "audioPath": null,
+      "audioPath": "audio/lift.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "push"
       },
       "imagePath": "images/push.webp",
-      "audioPath": null,
+      "audioPath": "audio/push.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "pull"
       },
       "imagePath": "images/pull.webp",
-      "audioPath": null,
+      "audioPath": "audio/pull.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "drag"
       },
       "imagePath": "images/drag.webp",
-      "audioPath": null,
+      "audioPath": "audio/drag.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "throw"
       },
       "imagePath": "images/throw.webp",
-      "audioPath": null,
+      "audioPath": "audio/throw.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "catch"
       },
       "imagePath": "images/catch.webp",
-      "audioPath": null,
+      "audioPath": "audio/catch.mp3",
       "tags": []
     }
   ]

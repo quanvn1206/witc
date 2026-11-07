@@ -1,7 +1,7 @@
 {
   "id": "pack_00042",
   "topicId": "topic_00008",
-  "version": 1,
+  "version": 2,
   "title": "Patterns & Materials",
   "description": "Patterns & Materials vocabulary for Clothes & Fashion practice.",
   "coverImage": "images/cotton.webp",
@@ -33,7 +33,7 @@
         "en": "cotton"
       },
       "imagePath": "images/cotton.webp",
-      "audioPath": null,
+      "audioPath": "audio/cotton.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "leather"
       },
       "imagePath": "images/leather.webp",
-      "audioPath": null,
+      "audioPath": "audio/leather.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "silk"
       },
       "imagePath": "images/silk.webp",
-      "audioPath": null,
+      "audioPath": "audio/silk.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "wool"
       },
       "imagePath": "images/wool.webp",
-      "audioPath": null,
+      "audioPath": "audio/wool.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "denim"
       },
       "imagePath": "images/denim.webp",
-      "audioPath": null,
+      "audioPath": "audio/denim.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "striped"
       },
       "imagePath": "images/striped.webp",
-      "audioPath": null,
+      "audioPath": "audio/striped.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "checked"
       },
       "imagePath": "images/checked.webp",
-      "audioPath": null,
+      "audioPath": "audio/checked.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "plain"
       },
       "imagePath": "images/plain.webp",
-      "audioPath": null,
+      "audioPath": "audio/plain.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "floral"
       },
       "imagePath": "images/floral.webp",
-      "audioPath": null,
+      "audioPath": "audio/floral.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "pocket"
       },
       "imagePath": "images/pocket.webp",
-      "audioPath": null,
+      "audioPath": "audio/pocket.mp3",
       "tags": []
     }
   ]

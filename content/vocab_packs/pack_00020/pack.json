@@ -1,7 +1,7 @@
 {
   "id": "pack_00020",
   "topicId": "topic_00004",
-  "version": 1,
+  "version": 2,
   "title": "Speaking Actions",
   "description": "Speaking Actions vocabulary for Tricky Words practice.",
   "coverImage": "images/talk.webp",
@@ -33,7 +33,7 @@
         "en": "talk"
       },
       "imagePath": "images/talk.webp",
-      "audioPath": null,
+      "audioPath": "audio/talk.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "whisper"
       },
       "imagePath": "images/whisper.webp",
-      "audioPath": null,
+      "audioPath": "audio/whisper.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "shout"
       },
       "imagePath": "images/shout.webp",
-      "audioPath": null,
+      "audioPath": "audio/shout.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "yell"
       },
       "imagePath": "images/yell.webp",
-      "audioPath": null,
+      "audioPath": "audio/yell.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "chat"
       },
       "imagePath": "images/chat.webp",
-      "audioPath": null,
+      "audioPath": "audio/chat.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "argue"
       },
       "imagePath": "images/argue.webp",
-      "audioPath": null,
+      "audioPath": "audio/argue.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "sing"
       },
       "imagePath": "images/sing.webp",
-      "audioPath": null,
+      "audioPath": "audio/sing.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "mumble"
       },
       "imagePath": "images/mumble.webp",
-      "audioPath": null,
+      "audioPath": "audio/mumble.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "laugh"
       },
       "imagePath": "images/laugh.webp",
-      "audioPath": null,
+      "audioPath": "audio/laugh.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "sigh"
       },
       "imagePath": "images/sigh.webp",
-      "audioPath": null,
+      "audioPath": "audio/sigh.mp3",
       "tags": []
     }
   ]

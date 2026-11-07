@@ -1,7 +1,7 @@
 {
   "id": "pack_00100",
   "topicId": "topic_00018",
-  "version": 1,
+  "version": 2,
   "title": "Media & Arts",
   "description": "Media & Arts vocabulary for Music & Movies practice.",
   "coverImage": "images/cinematography.webp",
@@ -33,7 +33,7 @@
         "en": "cinematography"
       },
       "imagePath": "images/cinematography.webp",
-      "audioPath": null,
+      "audioPath": "audio/cinematography.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "composition"
       },
       "imagePath": "images/composition.webp",
-      "audioPath": null,
+      "audioPath": "audio/composition.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "choreography"
       },
       "imagePath": "images/choreography.webp",
-      "audioPath": null,
+      "audioPath": "audio/choreography.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "adaptation"
       },
       "imagePath": "images/adaptation.webp",
-      "audioPath": null,
+      "audioPath": "audio/adaptation.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "masterpiece"
       },
       "imagePath": "images/masterpiece.webp",
-      "audioPath": null,
+      "audioPath": "audio/masterpiece.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "interpretation"
       },
       "imagePath": "images/interpretation.webp",
-      "audioPath": null,
+      "audioPath": "audio/interpretation.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "broadcast"
       },
       "imagePath": "images/broadcast.webp",
-      "audioPath": null,
+      "audioPath": "audio/broadcast.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "distribution"
       },
       "imagePath": "images/distribution.webp",
-      "audioPath": null,
+      "audioPath": "audio/distribution.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "production"
       },
       "imagePath": "images/production.webp",
-      "audioPath": null,
+      "audioPath": "audio/production.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "soundtrack"
       },
       "imagePath": "images/soundtrack.webp",
-      "audioPath": null,
+      "audioPath": "audio/soundtrack.mp3",
       "tags": []
     }
   ]

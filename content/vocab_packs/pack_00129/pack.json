@@ -1,7 +1,7 @@
 {
   "id": "pack_00129",
   "topicId": "topic_00022",
-  "version": 1,
+  "version": 2,
   "title": "Mechanical Systems",
   "description": "Mechanical Systems vocabulary for Automotive & Mechanic practice.",
   "coverImage": "images/transmission.webp",
@@ -33,7 +33,7 @@
         "en": "transmission"
       },
       "imagePath": "images/transmission.webp",
-      "audioPath": null,
+      "audioPath": "audio/transmission.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "alignment"
       },
       "imagePath": "images/alignment.webp",
-      "audioPath": null,
+      "audioPath": "audio/alignment.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "diagnostics"
       },
       "imagePath": "images/diagnostics.webp",
-      "audioPath": null,
+      "audioPath": "audio/diagnostics.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "lubrication"
       },
       "imagePath": "images/lubrication.webp",
-      "audioPath": null,
+      "audioPath": "audio/lubrication.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "coolant"
       },
       "imagePath": "images/coolant.webp",
-      "audioPath": null,
+      "audioPath": "audio/coolant.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "cylinder"
       },
       "imagePath": "images/cylinder.webp",
-      "audioPath": null,
+      "audioPath": "audio/cylinder.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "engine oil"
       },
       "imagePath": "images/engine_oil.webp",
-      "audioPath": null,
+      "audioPath": "audio/engine_oil.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "fuel injection"
       },
       "imagePath": "images/fuel_injection.webp",
-      "audioPath": null,
+      "audioPath": "audio/fuel_injection.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "repair manual"
       },
       "imagePath": "images/repair_manual.webp",
-      "audioPath": null,
+      "audioPath": "audio/repair_manual.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "inspection"
       },
       "imagePath": "images/inspection.webp",
-      "audioPath": null,
+      "audioPath": "audio/inspection.mp3",
       "tags": []
     }
   ]

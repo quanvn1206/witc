@@ -1,7 +1,7 @@
 {
   "id": "pack_00130",
   "topicId": "topic_00022",
-  "version": 1,
+  "version": 2,
   "title": "Automotive Engineering",
   "description": "Automotive Engineering vocabulary for Automotive & Mechanic practice.",
   "coverImage": "images/efficiency.webp",
@@ -33,7 +33,7 @@
         "en": "efficiency"
       },
       "imagePath": "images/efficiency.webp",
-      "audioPath": null,
+      "audioPath": "audio/efficiency.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "horsepower"
       },
       "imagePath": "images/horsepower.webp",
-      "audioPath": null,
+      "audioPath": "audio/horsepower.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "emission"
       },
       "imagePath": "images/emission.webp",
-      "audioPath": null,
+      "audioPath": "audio/emission.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "combustion"
       },
       "imagePath": "images/combustion.webp",
-      "audioPath": null,
+      "audioPath": "audio/combustion.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "calibration"
       },
       "imagePath": "images/calibration.webp",
-      "audioPath": null,
+      "audioPath": "audio/calibration.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "hybrid vehicle"
       },
       "imagePath": "images/hybrid_vehicle.webp",
-      "audioPath": null,
+      "audioPath": "audio/hybrid_vehicle.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "electric vehicle"
       },
       "imagePath": "images/electric_vehicle.webp",
-      "audioPath": null,
+      "audioPath": "audio/electric_vehicle.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "torque"
       },
       "imagePath": "images/torque.webp",
-      "audioPath": null,
+      "audioPath": "audio/torque.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "preventive maintenance"
       },
       "imagePath": "images/preventive_maintenance.webp",
-      "audioPath": null,
+      "audioPath": "audio/preventive_maintenance.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "troubleshooting"
       },
       "imagePath": "images/troubleshooting.webp",
-      "audioPath": null,
+      "audioPath": "audio/troubleshooting.mp3",
       "tags": []
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "pack_00108",
   "topicId": "topic_00019",
-  "version": 1,
+  "version": 2,
   "title": "Festival Activities",
   "description": "Festival Activities vocabulary for Holidays & Festivals practice.",
   "coverImage": "images/celebrate.webp",
@@ -33,7 +33,7 @@
         "en": "celebrate"
       },
       "imagePath": "images/celebrate.webp",
-      "audioPath": null,
+      "audioPath": "audio/celebrate.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "decorate"
       },
       "imagePath": "images/decorate.webp",
-      "audioPath": null,
+      "audioPath": "audio/decorate.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "invite"
       },
       "imagePath": "images/invite.webp",
-      "audioPath": null,
+      "audioPath": "audio/invite.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "exchange gifts"
       },
       "imagePath": "images/exchange_gifts.webp",
-      "audioPath": null,
+      "audioPath": "audio/exchange_gifts.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "tradition"
       },
       "imagePath": "images/tradition.webp",
-      "audioPath": null,
+      "audioPath": "audio/tradition.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "ceremony"
       },
       "imagePath": "images/ceremony.webp",
-      "audioPath": null,
+      "audioPath": "audio/ceremony.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "carnival"
       },
       "imagePath": "images/carnival.webp",
-      "audioPath": null,
+      "audioPath": "audio/carnival.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "lantern"
       },
       "imagePath": "images/lantern.webp",
-      "audioPath": null,
+      "audioPath": "audio/lantern.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "feast"
       },
       "imagePath": "images/feast.webp",
-      "audioPath": null,
+      "audioPath": "audio/feast.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "costume parade"
       },
       "imagePath": "images/costume_parade.webp",
-      "audioPath": null,
+      "audioPath": "audio/costume_parade.mp3",
       "tags": []
     }
   ]

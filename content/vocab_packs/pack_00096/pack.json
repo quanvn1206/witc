@@ -1,7 +1,7 @@
 {
   "id": "pack_00096",
   "topicId": "topic_00018",
-  "version": 1,
+  "version": 2,
   "title": "Music Basics",
   "description": "Music Basics vocabulary for Music & Movies practice.",
   "coverImage": "images/song.webp",
@@ -33,7 +33,7 @@
         "en": "song"
       },
       "imagePath": "images/song.webp",
-      "audioPath": null,
+      "audioPath": "audio/song.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "singer"
       },
       "imagePath": "images/singer.webp",
-      "audioPath": null,
+      "audioPath": "audio/singer.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "guitar"
       },
       "imagePath": "images/guitar.webp",
-      "audioPath": null,
+      "audioPath": "audio/guitar.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "piano"
       },
       "imagePath": "images/piano.webp",
-      "audioPath": null,
+      "audioPath": "audio/piano.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "drum"
       },
       "imagePath": "images/drum.webp",
-      "audioPath": null,
+      "audioPath": "audio/drum.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "violin"
       },
       "imagePath": "images/violin.webp",
-      "audioPath": null,
+      "audioPath": "audio/violin.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "concert"
       },
       "imagePath": "images/concert.webp",
-      "audioPath": null,
+      "audioPath": "audio/concert.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "album"
       },
       "imagePath": "images/album.webp",
-      "audioPath": null,
+      "audioPath": "audio/album.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "band"
       },
       "imagePath": "images/band.webp",
-      "audioPath": null,
+      "audioPath": "audio/band.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "microphone"
       },
       "imagePath": "images/microphone.webp",
-      "audioPath": null,
+      "audioPath": "audio/microphone.mp3",
       "tags": []
     }
   ]

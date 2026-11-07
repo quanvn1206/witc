@@ -1,7 +1,7 @@
 {
   "id": "pack_00006",
   "topicId": "topic_00001",
-  "version": 1,
+  "version": 2,
   "title": "Egg Terms",
   "description": "Egg Terms vocabulary for Food & Drinks practice.",
   "coverImage": "images/eggshell.webp",
@@ -33,7 +33,7 @@
         "en": "eggshell"
       },
       "imagePath": "images/eggshell.webp",
-      "audioPath": null,
+      "audioPath": "audio/eggshell.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "egg yolk"
       },
       "imagePath": "images/egg_yolk.webp",
-      "audioPath": null,
+      "audioPath": "audio/egg_yolk.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "egg white"
       },
       "imagePath": "images/egg_white.webp",
-      "audioPath": null,
+      "audioPath": "audio/egg_white.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "soft-boiled egg"
       },
       "imagePath": "images/soft_boiled_egg.webp",
-      "audioPath": null,
+      "audioPath": "audio/soft_boiled_egg.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "hard-boiled egg"
       },
       "imagePath": "images/hard_boiled_egg.webp",
-      "audioPath": null,
+      "audioPath": "audio/hard_boiled_egg.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "sunny-side-up egg"
       },
       "imagePath": "images/sunny_side_up_egg.webp",
-      "audioPath": null,
+      "audioPath": "audio/sunny_side_up_egg.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "over-easy egg"
       },
       "imagePath": "images/over_easy_egg.webp",
-      "audioPath": null,
+      "audioPath": "audio/over_easy_egg.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "scrambled egg"
       },
       "imagePath": "images/scrambled_egg.webp",
-      "audioPath": null,
+      "audioPath": "audio/scrambled_egg.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "poached egg"
       },
       "imagePath": "images/poached_egg.webp",
-      "audioPath": null,
+      "audioPath": "audio/poached_egg.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "fried egg"
       },
       "imagePath": "images/fried_egg.webp",
-      "audioPath": null,
+      "audioPath": "audio/fried_egg.mp3",
       "tags": []
     }
   ]

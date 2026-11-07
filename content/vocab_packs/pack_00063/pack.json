@@ -1,7 +1,7 @@
 {
   "id": "pack_00063",
   "topicId": "topic_00012",
-  "version": 1,
+  "version": 2,
   "title": "Academic Skills",
   "description": "Academic Skills vocabulary for School & Study practice.",
   "coverImage": "images/analyze.webp",
@@ -33,7 +33,7 @@
         "en": "analyze"
       },
       "imagePath": "images/analyze.webp",
-      "audioPath": null,
+      "audioPath": "audio/analyze.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "evaluate"
       },
       "imagePath": "images/evaluate.webp",
-      "audioPath": null,
+      "audioPath": "audio/evaluate.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "summarize"
       },
       "imagePath": "images/summarize.webp",
-      "audioPath": null,
+      "audioPath": "audio/summarize.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "interpret"
       },
       "imagePath": "images/interpret.webp",
-      "audioPath": null,
+      "audioPath": "audio/interpret.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "critical thinking"
       },
       "imagePath": "images/crtitical_thinking.webp",
-      "audioPath": null,
+      "audioPath": "audio/critical_thinking.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "hypothesis"
       },
       "imagePath": "images/hypothesis.webp",
-      "audioPath": null,
+      "audioPath": "audio/hypothesis.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "methodology"
       },
       "imagePath": "images/methodology.webp",
-      "audioPath": null,
+      "audioPath": "audio/methodology.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "citation"
       },
       "imagePath": "images/citation.webp",
-      "audioPath": null,
+      "audioPath": "audio/citation.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "plagiarism"
       },
       "imagePath": "images/plagiarism.webp",
-      "audioPath": null,
+      "audioPath": "audio/plagiarism.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "academic writing"
       },
       "imagePath": "images/academic_writing.webp",
-      "audioPath": null,
+      "audioPath": "audio/academic_writing.mp3",
       "tags": []
     }
   ]

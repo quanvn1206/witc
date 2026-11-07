@@ -1,7 +1,7 @@
 {
   "id": "pack_00145",
   "topicId": "topic_00027",
-  "version": 1,
+  "version": 2,
   "title": "Construction Management",
   "description": "Construction Management vocabulary for Construction & Tools practice.",
   "coverImage": "images/architecture.webp",
@@ -33,7 +33,7 @@
         "en": "architecture"
       },
       "imagePath": "images/architecture.webp",
-      "audioPath": null,
+      "audioPath": "audio/architecture.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "inspection"
       },
       "imagePath": "images/inspection.webp",
-      "audioPath": null,
+      "audioPath": "audio/inspection.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "renovation"
       },
       "imagePath": "images/renovation.webp",
-      "audioPath": null,
+      "audioPath": "audio/renovation.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "maintenance"
       },
       "imagePath": "images/maintenance.webp",
-      "audioPath": null,
+      "audioPath": "audio/maintenance.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "engineering"
       },
       "imagePath": "images/engineering.webp",
-      "audioPath": null,
+      "audioPath": "audio/engineering.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "structural support"
       },
       "imagePath": "images/structural_support.webp",
-      "audioPath": null,
+      "audioPath": "audio/structural_support.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "building permit"
       },
       "imagePath": "images/building_permit.webp",
-      "audioPath": null,
+      "audioPath": "audio/building_permit.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "site supervisor"
       },
       "imagePath": "images/site_supervisor.webp",
-      "audioPath": null,
+      "audioPath": "audio/site_supervisor.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "safety regulation"
       },
       "imagePath": "images/safety_regulation.webp",
-      "audioPath": null,
+      "audioPath": "audio/safety_regulation.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "project management"
       },
       "imagePath": "images/project_management.webp",
-      "audioPath": null,
+      "audioPath": "audio/project_management.mp3",
       "tags": []
     }
   ]

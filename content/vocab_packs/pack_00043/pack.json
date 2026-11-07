@@ -1,7 +1,7 @@
 {
   "id": "pack_00043",
   "topicId": "topic_00008",
-  "version": 1,
+  "version": 2,
   "title": "Fashion Verbs",
   "description": "Fashion Verbs vocabulary for Clothes & Fashion practice.",
   "coverImage": "images/wear.webp",
@@ -33,7 +33,7 @@
         "en": "wear"
       },
       "imagePath": "images/wear.webp",
-      "audioPath": null,
+      "audioPath": "audio/wear.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "try on"
       },
       "imagePath": "images/try_on.webp",
-      "audioPath": null,
+      "audioPath": "audio/try_on.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "fit"
       },
       "imagePath": "images/fit.webp",
-      "audioPath": null,
+      "audioPath": "audio/fit.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "match"
       },
       "imagePath": "images/match.webp",
-      "audioPath": null,
+      "audioPath": "audio/match.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "button"
       },
       "imagePath": "images/button.webp",
-      "audioPath": null,
+      "audioPath": "audio/button.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "zip"
       },
       "imagePath": "images/zip.webp",
-      "audioPath": null,
+      "audioPath": "audio/zip.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "fold"
       },
       "imagePath": "images/fold.webp",
-      "audioPath": null,
+      "audioPath": "audio/fold.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "hang"
       },
       "imagePath": "images/hang.webp",
-      "audioPath": null,
+      "audioPath": "audio/hang.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "dress"
       },
       "imagePath": "images/dress.webp",
-      "audioPath": null,
+      "audioPath": "audio/dress.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "undress"
       },
       "imagePath": "images/undress.webp",
-      "audioPath": null,
+      "audioPath": "audio/undress.mp3",
       "tags": []
     }
   ]

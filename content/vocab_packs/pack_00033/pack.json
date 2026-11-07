@@ -1,7 +1,7 @@
 {
   "id": "pack_00033",
   "topicId": "topic_00005",
-  "version": 1,
+  "version": 2,
   "title": "Office Supplies",
   "description": "Office Supplies vocabulary for Household Tools practice.",
   "coverImage": "images/scissors.webp",
@@ -33,7 +33,7 @@
         "en": "scissors"
       },
       "imagePath": "images/scissors.webp",
-      "audioPath": null,
+      "audioPath": "audio/scissors.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "stapler"
       },
       "imagePath": "images/stapler.webp",
-      "audioPath": null,
+      "audioPath": "audio/stapler.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "ruler"
       },
       "imagePath": "images/ruler.webp",
-      "audioPath": null,
+      "audioPath": "audio/ruler.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "glue"
       },
       "imagePath": "images/glue.webp",
-      "audioPath": null,
+      "audioPath": "audio/glue.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "tape"
       },
       "imagePath": "images/tape.webp",
-      "audioPath": null,
+      "audioPath": "audio/tape.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "marker"
       },
       "imagePath": "images/marker.webp",
-      "audioPath": null,
+      "audioPath": "audio/marker.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "notebook"
       },
       "imagePath": "images/notebook.webp",
-      "audioPath": null,
+      "audioPath": "audio/notebook.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "paper clip"
       },
       "imagePath": "images/paper_clip.webp",
-      "audioPath": null,
+      "audioPath": "audio/paper_clip.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "envelope"
       },
       "imagePath": "images/envelope.webp",
-      "audioPath": null,
+      "audioPath": "audio/envelope.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "calculator"
       },
       "imagePath": "images/calculator.webp",
-      "audioPath": null,
+      "audioPath": "audio/calculator.mp3",
       "tags": []
     }
   ]

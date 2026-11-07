@@ -1,7 +1,7 @@
 {
   "id": "pack_00113",
   "topicId": "topic_00021",
-  "version": 1,
+  "version": 2,
   "title": "Historic Sites",
   "description": "Historic Sites vocabulary for World Landmarks practice.",
   "coverImage": "images/fortress.webp",
@@ -33,7 +33,7 @@
         "en": "fortress"
       },
       "imagePath": "images/fortress.webp",
-      "audioPath": null,
+      "audioPath": "audio/fortress.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "ruins"
       },
       "imagePath": "images/ruins.webp",
-      "audioPath": null,
+      "audioPath": "audio/ruins.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "cathedral"
       },
       "imagePath": "images/cathedral.webp",
-      "audioPath": null,
+      "audioPath": "audio/cathedral.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "arch"
       },
       "imagePath": "images/arch.webp",
-      "audioPath": null,
+      "audioPath": "audio/arch.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "heritage site"
       },
       "imagePath": "images/heritage_site.webp",
-      "audioPath": null,
+      "audioPath": "audio/heritage_site.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "fortress wall"
       },
       "imagePath": "images/fortress_wall.webp",
-      "audioPath": null,
+      "audioPath": "audio/fortress_wall.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "observatory"
       },
       "imagePath": "images/observatory.webp",
-      "audioPath": null,
+      "audioPath": "audio/observatory.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "cliff"
       },
       "imagePath": "images/cliff.webp",
-      "audioPath": null,
+      "audioPath": "audio/cliff.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "cave"
       },
       "imagePath": "images/cave.webp",
-      "audioPath": null,
+      "audioPath": "audio/cave.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "memorial"
       },
       "imagePath": "images/memorial.webp",
-      "audioPath": null,
+      "audioPath": "audio/memorial.mp3",
       "tags": []
     }
   ]

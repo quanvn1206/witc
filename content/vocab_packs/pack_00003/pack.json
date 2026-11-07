@@ -1,7 +1,7 @@
 {
   "id": "pack_00003",
   "topicId": "topic_00001",
-  "version": 1,
+  "version": 2,
   "title": "Drinks",
   "description": "Drinks vocabulary for Food & Drinks practice.",
   "coverImage": "images/water.webp",
@@ -33,7 +33,7 @@
         "en": "water"
       },
       "imagePath": "images/water.webp",
-      "audioPath": null,
+      "audioPath": "audio/water.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "milk"
       },
       "imagePath": "images/milk.webp",
-      "audioPath": null,
+      "audioPath": "audio/milk.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "juice"
       },
       "imagePath": "images/juice.webp",
-      "audioPath": null,
+      "audioPath": "audio/juice.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "coffee"
       },
       "imagePath": "images/coffee.webp",
-      "audioPath": null,
+      "audioPath": "audio/coffee.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "tea"
       },
       "imagePath": "images/tea.webp",
-      "audioPath": null,
+      "audioPath": "audio/tea.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "soda"
       },
       "imagePath": "images/soda.webp",
-      "audioPath": null,
+      "audioPath": "audio/soda.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "lemonade"
       },
       "imagePath": "images/lemonade.webp",
-      "audioPath": null,
+      "audioPath": "audio/lemonade.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "smoothie"
       },
       "imagePath": "images/smoothie.webp",
-      "audioPath": null,
+      "audioPath": "audio/smoothie.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "hot chocolate"
       },
       "imagePath": "images/hot_chocolate.webp",
-      "audioPath": null,
+      "audioPath": "audio/hot_chocolate.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "coconut water"
       },
       "imagePath": "images/coconut_water.webp",
-      "audioPath": null,
+      "audioPath": "audio/coconut_water.mp3",
       "tags": []
     }
   ]

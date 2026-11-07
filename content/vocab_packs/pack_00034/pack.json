@@ -1,7 +1,7 @@
 {
   "id": "pack_00034",
   "topicId": "topic_00007",
-  "version": 1,
+  "version": 2,
   "title": "Body Parts",
   "description": "Body Parts vocabulary for Body Parts & Health practice.",
   "coverImage": "images/head.webp",
@@ -33,7 +33,7 @@
         "en": "head"
       },
       "imagePath": "images/head.webp",
-      "audioPath": null,
+      "audioPath": "audio/head.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "arm"
       },
       "imagePath": "images/arm.webp",
-      "audioPath": null,
+      "audioPath": "audio/arm.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "hand"
       },
       "imagePath": "images/hand.webp",
-      "audioPath": null,
+      "audioPath": "audio/hand.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "leg"
       },
       "imagePath": "images/leg.webp",
-      "audioPath": null,
+      "audioPath": "audio/leg.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "foot"
       },
       "imagePath": "images/foot.webp",
-      "audioPath": null,
+      "audioPath": "audio/foot.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "eye"
       },
       "imagePath": "images/eye.webp",
-      "audioPath": null,
+      "audioPath": "audio/eye.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "ear"
       },
       "imagePath": "images/ear.webp",
-      "audioPath": null,
+      "audioPath": "audio/ear.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "nose"
       },
       "imagePath": "images/nose.webp",
-      "audioPath": null,
+      "audioPath": "audio/nose.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "mouth"
       },
       "imagePath": "images/mouth.webp",
-      "audioPath": null,
+      "audioPath": "audio/mouth.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "back"
       },
       "imagePath": "images/back.webp",
-      "audioPath": null,
+      "audioPath": "audio/back.mp3",
       "tags": []
     }
   ]

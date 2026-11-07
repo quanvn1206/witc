@@ -1,7 +1,7 @@
 {
   "id": "pack_00018",
   "topicId": "topic_00004",
-  "version": 1,
+  "version": 2,
   "title": "Cutting Actions",
   "description": "Cutting Actions vocabulary for Tricky Words practice.",
   "coverImage": "images/cut.webp",
@@ -33,7 +33,7 @@
         "en": "cut"
       },
       "imagePath": "images/cut.webp",
-      "audioPath": null,
+      "audioPath": "audio/cut.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "slice"
       },
       "imagePath": "images/slice.webp",
-      "audioPath": null,
+      "audioPath": "audio/slice.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "chop"
       },
       "imagePath": "images/chop.webp",
-      "audioPath": null,
+      "audioPath": "audio/chop.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "peel"
       },
       "imagePath": "images/peel.webp",
-      "audioPath": null,
+      "audioPath": "audio/peel.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "trim"
       },
       "imagePath": "images/trim.webp",
-      "audioPath": null,
+      "audioPath": "audio/trim.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "carve"
       },
       "imagePath": "images/carve.webp",
-      "audioPath": null,
+      "audioPath": "audio/carve.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "dice"
       },
       "imagePath": "images/dice.webp",
-      "audioPath": null,
+      "audioPath": "audio/dice.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "mince"
       },
       "imagePath": "images/mince.webp",
-      "audioPath": null,
+      "audioPath": "audio/mince.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "shred"
       },
       "imagePath": "images/shred.webp",
-      "audioPath": null,
+      "audioPath": "audio/shred.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "grate"
       },
       "imagePath": "images/grate.webp",
-      "audioPath": null,
+      "audioPath": "audio/grate.mp3",
       "tags": []
     }
   ]

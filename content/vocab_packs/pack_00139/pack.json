@@ -1,7 +1,7 @@
 {
   "id": "pack_00139",
   "topicId": "topic_00029",
-  "version": 1,
+  "version": 2,
   "title": "Urban Transport",
   "description": "Urban Transport vocabulary for City & Traffic practice.",
   "coverImage": "images/commute.webp",
@@ -33,7 +33,7 @@
         "en": "commute"
       },
       "imagePath": "images/commute.webp",
-      "audioPath": null,
+      "audioPath": "audio/commute.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "public transport"
       },
       "imagePath": "images/public_transport.webp",
-      "audioPath": null,
+      "audioPath": "audio/public_transport.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "congestion"
       },
       "imagePath": "images/congestion.webp",
-      "audioPath": null,
+      "audioPath": "audio/congestion.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "railway"
       },
       "imagePath": "images/railway.webp",
-      "audioPath": null,
+      "audioPath": "audio/railway.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "pedestrian crossing"
       },
       "imagePath": "images/pedestrian_crossing.webp",
-      "audioPath": null,
+      "audioPath": "audio/pedestrian_crossing.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "rush hour"
       },
       "imagePath": "images/rush_hour.webp",
-      "audioPath": null,
+      "audioPath": "audio/rush_hour.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "overpass"
       },
       "imagePath": "images/overpass.webp",
-      "audioPath": null,
+      "audioPath": "audio/overpass.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "underpass"
       },
       "imagePath": "images/underpass.webp",
-      "audioPath": null,
+      "audioPath": "audio/underpass.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "traffic flow"
       },
       "imagePath": "images/traffic_flow.webp",
-      "audioPath": null,
+      "audioPath": "audio/traffic_flow.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "road safety"
       },
       "imagePath": "images/road_safety.webp",
-      "audioPath": null,
+      "audioPath": "audio/road_safety.mp3",
       "tags": []
     }
   ]

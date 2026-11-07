@@ -1,7 +1,7 @@
 {
   "id": "pack_00016",
   "topicId": "topic_00003",
-  "version": 1,
+  "version": 2,
   "title": "Face Expressions",
   "description": "Face Expressions vocabulary for Emotions & Feelings practice.",
   "coverImage": "images/smiling.webp",
@@ -33,7 +33,7 @@
         "en": "smiling"
       },
       "imagePath": "images/smiling.webp",
-      "audioPath": null,
+      "audioPath": "audio/smiling.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "crying"
       },
       "imagePath": "images/crying.webp",
-      "audioPath": null,
+      "audioPath": "audio/crying.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "laughing"
       },
       "imagePath": "images/laughing.webp",
-      "audioPath": null,
+      "audioPath": "audio/laughing.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "frowning"
       },
       "imagePath": "images/frowning.webp",
-      "audioPath": null,
+      "audioPath": "audio/frowning.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "yawning"
       },
       "imagePath": "images/yawning.webp",
-      "audioPath": null,
+      "audioPath": "audio/yawning.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "blushing"
       },
       "imagePath": "images/blushing.webp",
-      "audioPath": null,
+      "audioPath": "audio/blushing.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "winking"
       },
       "imagePath": "images/winking.webp",
-      "audioPath": null,
+      "audioPath": "audio/winking.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "pouting"
       },
       "imagePath": "images/pouting.webp",
-      "audioPath": null,
+      "audioPath": "audio/pouting.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "gasping"
       },
       "imagePath": "images/gasping.webp",
-      "audioPath": null,
+      "audioPath": "audio/gasping.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "grinning"
       },
       "imagePath": "images/grinning.webp",
-      "audioPath": null,
+      "audioPath": "audio/grinning.mp3",
       "tags": []
     }
   ]

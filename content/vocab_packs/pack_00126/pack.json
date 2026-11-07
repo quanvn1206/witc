@@ -1,7 +1,7 @@
 {
   "id": "pack_00126",
   "topicId": "topic_00022",
-  "version": 1,
+  "version": 2,
   "title": "Vehicle Parts",
   "description": "Vehicle Parts vocabulary for Automotive & Mechanic practice.",
   "coverImage": "images/car.webp",
@@ -33,7 +33,7 @@
         "en": "car"
       },
       "imagePath": "images/car.webp",
-      "audioPath": null,
+      "audioPath": "audio/car.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "wheel"
       },
       "imagePath": "images/wheel.webp",
-      "audioPath": null,
+      "audioPath": "audio/wheel.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "tire"
       },
       "imagePath": "images/tire.webp",
-      "audioPath": null,
+      "audioPath": "audio/tire.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "engine"
       },
       "imagePath": "images/engine.webp",
-      "audioPath": null,
+      "audioPath": "audio/engine.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "door"
       },
       "imagePath": "images/door.webp",
-      "audioPath": null,
+      "audioPath": "audio/door.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "window"
       },
       "imagePath": "images/window.webp",
-      "audioPath": null,
+      "audioPath": "audio/window.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "mirror"
       },
       "imagePath": "images/mirror.webp",
-      "audioPath": null,
+      "audioPath": "audio/mirror.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "seat"
       },
       "imagePath": "images/seat.webp",
-      "audioPath": null,
+      "audioPath": "audio/seat.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "brake"
       },
       "imagePath": "images/brake.webp",
-      "audioPath": null,
+      "audioPath": "audio/brake.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "steering wheel"
       },
       "imagePath": "images/steering_wheel.webp",
-      "audioPath": null,
+      "audioPath": "audio/steering_wheel.mp3",
       "tags": []
     }
   ]

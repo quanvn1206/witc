@@ -1,7 +1,7 @@
 {
   "id": "pack_00163",
   "topicId": "topic_00032",
-  "version": 1,
+  "version": 2,
   "title": "Ending \"-ight\"",
   "description": "Ending \"-ight\" vocabulary for Word Completion practice.",
   "coverImage": "images/light.webp",
@@ -33,7 +33,7 @@
         "en": "light"
       },
       "imagePath": "images/light.webp",
-      "audioPath": null,
+      "audioPath": "audio/light.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "night"
       },
       "imagePath": "images/night.webp",
-      "audioPath": null,
+      "audioPath": "audio/night.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "right"
       },
       "imagePath": "images/right.webp",
-      "audioPath": null,
+      "audioPath": "audio/right.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "fight"
       },
       "imagePath": "images/fight.webp",
-      "audioPath": null,
+      "audioPath": "audio/fight.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "bright"
       },
       "imagePath": "images/bright.webp",
-      "audioPath": null,
+      "audioPath": "audio/bright.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "flight"
       },
       "imagePath": "images/flight.webp",
-      "audioPath": null,
+      "audioPath": "audio/flight.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "sight"
       },
       "imagePath": "images/sight.webp",
-      "audioPath": null,
+      "audioPath": "audio/sight.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "weight"
       },
       "imagePath": "images/weight.webp",
-      "audioPath": null,
+      "audioPath": "audio/weight.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "height"
       },
       "imagePath": "images/height.webp",
-      "audioPath": null,
+      "audioPath": "audio/height.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "delight"
       },
       "imagePath": "images/delight.webp",
-      "audioPath": null,
+      "audioPath": "audio/delight.mp3",
       "tags": []
     }
   ]

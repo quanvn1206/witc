@@ -1,7 +1,7 @@
 {
   "id": "pack_00089",
   "topicId": "topic_00016",
-  "version": 1,
+  "version": 2,
   "title": "Video Games",
   "description": "Video Games vocabulary for Hobbies & Games practice.",
   "coverImage": "images/console.webp",
@@ -33,7 +33,7 @@
         "en": "console"
       },
       "imagePath": "images/console.webp",
-      "audioPath": null,
+      "audioPath": "audio/console.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "controller"
       },
       "imagePath": "images/controller.webp",
-      "audioPath": null,
+      "audioPath": "audio/controller.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "multiplayer"
       },
       "imagePath": "images/multiplayer.webp",
-      "audioPath": null,
+      "audioPath": "audio/multiplayer.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "mission"
       },
       "imagePath": "images/mission.webp",
-      "audioPath": null,
+      "audioPath": "audio/mission.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "level"
       },
       "imagePath": "images/level.webp",
-      "audioPath": null,
+      "audioPath": "audio/level.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "character"
       },
       "imagePath": "images/character.webp",
-      "audioPath": null,
+      "audioPath": "audio/character.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "adventure"
       },
       "imagePath": "images/adventure.webp",
-      "audioPath": null,
+      "audioPath": "audio/adventure.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "strategy"
       },
       "imagePath": "images/strategy.webp",
-      "audioPath": null,
+      "audioPath": "audio/strategy.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "inventory"
       },
       "imagePath": "images/inventory.webp",
-      "audioPath": null,
+      "audioPath": "audio/inventory.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "achievement"
       },
       "imagePath": "images/achievement.webp",
-      "audioPath": null,
+      "audioPath": "audio/achievement.mp3",
       "tags": []
     }
   ]

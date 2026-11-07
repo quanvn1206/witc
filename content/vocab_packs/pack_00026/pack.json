@@ -1,7 +1,7 @@
 {
   "id": "pack_00026",
   "topicId": "topic_00006",
-  "version": 1,
+  "version": 2,
   "title": "Kitchen Items",
   "description": "Kitchen Items vocabulary for Home & Furniture practice.",
   "coverImage": "images/stove.webp",
@@ -33,7 +33,7 @@
         "en": "stove"
       },
       "imagePath": "images/stove.webp",
-      "audioPath": null,
+      "audioPath": "audio/stove.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "refrigerator"
       },
       "imagePath": "images/refrigerator.webp",
-      "audioPath": null,
+      "audioPath": "audio/refrigerator.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "sink"
       },
       "imagePath": "images/sink.webp",
-      "audioPath": null,
+      "audioPath": "audio/sink.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "oven"
       },
       "imagePath": "images/oven.webp",
-      "audioPath": null,
+      "audioPath": "audio/oven.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "microwave"
       },
       "imagePath": "images/microwave.webp",
-      "audioPath": null,
+      "audioPath": "audio/microwave.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "pot"
       },
       "imagePath": "images/pot.webp",
-      "audioPath": null,
+      "audioPath": "audio/pot.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "pan"
       },
       "imagePath": "images/pan.webp",
-      "audioPath": null,
+      "audioPath": "audio/pan.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "kettle"
       },
       "imagePath": "images/kettle.webp",
-      "audioPath": null,
+      "audioPath": "audio/kettle.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "cutting board"
       },
       "imagePath": "images/cutting_board.webp",
-      "audioPath": null,
+      "audioPath": "audio/cutting_board.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "dish"
       },
       "imagePath": "images/dish.webp",
-      "audioPath": null,
+      "audioPath": "audio/dish.mp3",
       "tags": []
     }
   ]

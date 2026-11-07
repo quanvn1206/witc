@@ -1,7 +1,7 @@
 {
   "id": "pack_00081",
   "topicId": "topic_00015",
-  "version": 1,
+  "version": 2,
   "title": "Basic Sports",
   "description": "Basic Sports vocabulary for Sports & Fitness practice.",
   "coverImage": "images/football.webp",
@@ -33,7 +33,7 @@
         "en": "football"
       },
       "imagePath": "images/football.webp",
-      "audioPath": null,
+      "audioPath": "audio/football.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "basketball"
       },
       "imagePath": "images/basketball.webp",
-      "audioPath": null,
+      "audioPath": "audio/basketball.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "tennis"
       },
       "imagePath": "images/tennis.webp",
-      "audioPath": null,
+      "audioPath": "audio/tennis.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "volleyball"
       },
       "imagePath": "images/volleyball.webp",
-      "audioPath": null,
+      "audioPath": "audio/volleyball.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "swimming"
       },
       "imagePath": "images/swimming.webp",
-      "audioPath": null,
+      "audioPath": "audio/swimming.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "running"
       },
       "imagePath": "images/running.webp",
-      "audioPath": null,
+      "audioPath": "audio/running.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "cycling"
       },
       "imagePath": "images/cycling.webp",
-      "audioPath": null,
+      "audioPath": "audio/cycling.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "badminton"
       },
       "imagePath": "images/badminton.webp",
-      "audioPath": null,
+      "audioPath": "audio/badminton.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "baseball"
       },
       "imagePath": "images/baseball.webp",
-      "audioPath": null,
+      "audioPath": "audio/baseball.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "golf"
       },
       "imagePath": "images/golf.webp",
-      "audioPath": null,
+      "audioPath": "audio/golf.mp3",
       "tags": []
     }
   ]

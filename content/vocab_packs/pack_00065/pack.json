@@ -1,7 +1,7 @@
 {
   "id": "pack_00065",
   "topicId": "topic_00013",
-  "version": 1,
+  "version": 2,
   "title": "Vertical Tricolor Flags",
   "description": "Vertical Tricolor Flags vocabulary for Countries & Flags practice.",
   "coverImage": "images/ireland.webp",
@@ -33,7 +33,7 @@
         "en": "Ireland"
       },
       "imagePath": "images/ireland.webp",
-      "audioPath": null,
+      "audioPath": "audio/ireland.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "Ivory Coast"
       },
       "imagePath": "images/ivory_coast.webp",
-      "audioPath": null,
+      "audioPath": "audio/ivory_coast.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "Romania"
       },
       "imagePath": "images/romania.webp",
-      "audioPath": null,
+      "audioPath": "audio/romania.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "Chad"
       },
       "imagePath": "images/chad.webp",
-      "audioPath": null,
+      "audioPath": "audio/chad.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "Italy"
       },
       "imagePath": "images/italy.webp",
-      "audioPath": null,
+      "audioPath": "audio/italy.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "Mexico"
       },
       "imagePath": "images/mexico.webp",
-      "audioPath": null,
+      "audioPath": "audio/mexico.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "Belgium"
       },
       "imagePath": "images/belgium.webp",
-      "audioPath": null,
+      "audioPath": "audio/belgium.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "Mali"
       },
       "imagePath": "images/mali.webp",
-      "audioPath": null,
+      "audioPath": "audio/mali.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "Guinea"
       },
       "imagePath": "images/guinea.webp",
-      "audioPath": null,
+      "audioPath": "audio/guinea.mp3",
       "tags": []
     }
   ]

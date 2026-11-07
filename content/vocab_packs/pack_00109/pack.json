@@ -1,7 +1,7 @@
 {
   "id": "pack_00109",
   "topicId": "topic_00019",
-  "version": 1,
+  "version": 2,
   "title": "Cultural Festivals",
   "description": "Cultural Festivals vocabulary for Holidays & Festivals practice.",
   "coverImage": "images/harvest.webp",
@@ -33,7 +33,7 @@
         "en": "harvest"
       },
       "imagePath": "images/harvest.webp",
-      "audioPath": null,
+      "audioPath": "audio/harvest.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "ancestor"
       },
       "imagePath": "images/ancestor.webp",
-      "audioPath": null,
+      "audioPath": "audio/ancestor.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "parade float"
       },
       "imagePath": "images/parade_float.webp",
-      "audioPath": null,
+      "audioPath": "audio/parade_float.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "ritual"
       },
       "imagePath": "images/ritual.webp",
-      "audioPath": null,
+      "audioPath": "audio/ritual.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "anniversary"
       },
       "imagePath": "images/anniversary.webp",
-      "audioPath": null,
+      "audioPath": "audio/anniversary.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "cultural event"
       },
       "imagePath": "images/cultural_event.webp",
-      "audioPath": null,
+      "audioPath": "audio/cultural_event.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "memorial"
       },
       "imagePath": "images/memorial.webp",
-      "audioPath": null,
+      "audioPath": "audio/memorial.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "pilgrimage"
       },
       "imagePath": "images/pilgrimage.webp",
-      "audioPath": null,
+      "audioPath": "audio/pilgrimage.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "folklore"
       },
       "imagePath": "images/folklore.webp",
-      "audioPath": null,
+      "audioPath": "audio/folklore.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "procession"
       },
       "imagePath": "images/procession.webp",
-      "audioPath": null,
+      "audioPath": "audio/procession.mp3",
       "tags": []
     }
   ]

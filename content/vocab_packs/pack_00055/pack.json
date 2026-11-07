@@ -1,7 +1,7 @@
 {
   "id": "pack_00055",
   "topicId": "topic_00011",
-  "version": 1,
+  "version": 2,
   "title": "Public Transport",
   "description": "Public Transport vocabulary for Transportation practice.",
   "coverImage": "images/station.webp",
@@ -33,7 +33,7 @@
         "en": "station"
       },
       "imagePath": "images/station.webp",
-      "audioPath": null,
+      "audioPath": "audio/station.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "platform"
       },
       "imagePath": "images/platform.webp",
-      "audioPath": null,
+      "audioPath": "audio/platform.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "ticket"
       },
       "imagePath": "images/ticket.webp",
-      "audioPath": null,
+      "audioPath": "audio/ticket.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "passenger"
       },
       "imagePath": "images/passenger.webp",
-      "audioPath": null,
+      "audioPath": "audio/passenger.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "driver"
       },
       "imagePath": "images/driver.webp",
-      "audioPath": null,
+      "audioPath": "audio/driver.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "stop"
       },
       "imagePath": "images/stop.webp",
-      "audioPath": null,
+      "audioPath": "audio/stop.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "route"
       },
       "imagePath": "images/route.webp",
-      "audioPath": null,
+      "audioPath": "audio/route.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "subway"
       },
       "imagePath": "images/subway.webp",
-      "audioPath": null,
+      "audioPath": "audio/subway.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "tram"
       },
       "imagePath": "images/tram.webp",
-      "audioPath": null,
+      "audioPath": "audio/tram.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "ferry"
       },
       "imagePath": "images/ferry.webp",
-      "audioPath": null,
+      "audioPath": "audio/ferry.mp3",
       "tags": []
     }
   ]

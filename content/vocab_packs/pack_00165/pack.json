@@ -1,7 +1,7 @@
 {
   "id": "pack_00165",
   "topicId": "topic_00032",
-  "version": 1,
+  "version": 2,
   "title": "Starting \"le-\"",
   "description": "Starting \"le-\" vocabulary for Word Completion practice.",
   "coverImage": "images/lemon.webp",
@@ -33,7 +33,7 @@
         "en": "lemon"
       },
       "imagePath": "images/lemon.webp",
-      "audioPath": null,
+      "audioPath": "audio/lemon.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "leaf"
       },
       "imagePath": "images/leaf.webp",
-      "audioPath": null,
+      "audioPath": "audio/leaf.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "learn"
       },
       "imagePath": "images/learn.webp",
-      "audioPath": null,
+      "audioPath": "audio/learn.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "lei"
       },
       "imagePath": "images/lei.webp",
-      "audioPath": null,
+      "audioPath": "audio/lei.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "leader"
       },
       "imagePath": "images/leader.webp",
-      "audioPath": null,
+      "audioPath": "audio/leader.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "leg"
       },
       "imagePath": "images/leg.webp",
-      "audioPath": null,
+      "audioPath": "audio/leg.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "leather"
       },
       "imagePath": "images/leather.webp",
-      "audioPath": null,
+      "audioPath": "audio/leather.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "let"
       },
       "imagePath": "images/let.webp",
-      "audioPath": null,
+      "audioPath": "audio/let.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "letter"
       },
       "imagePath": "images/letter.webp",
-      "audioPath": null,
+      "audioPath": "audio/letter.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "leopard"
       },
       "imagePath": "images/leopard.webp",
-      "audioPath": null,
+      "audioPath": "audio/leopard.mp3",
       "tags": []
     }
   ]

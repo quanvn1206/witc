@@ -1,7 +1,7 @@
 {
   "id": "pack_00047",
   "topicId": "topic_00009",
-  "version": 1,
+  "version": 2,
   "title": "Personal Traits",
   "description": "Personal Traits vocabulary for Family & People practice.",
   "coverImage": "images/kind.webp",
@@ -33,7 +33,7 @@
         "en": "kind"
       },
       "imagePath": "images/kind.webp",
-      "audioPath": null,
+      "audioPath": "audio/kind.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "honest"
       },
       "imagePath": "images/honest.webp",
-      "audioPath": null,
+      "audioPath": "audio/honest.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "brave"
       },
       "imagePath": "images/brave.webp",
-      "audioPath": null,
+      "audioPath": "audio/brave.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "polite"
       },
       "imagePath": "images/polite.webp",
-      "audioPath": null,
+      "audioPath": "audio/polite.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "patient"
       },
       "imagePath": "images/patient.webp",
-      "audioPath": null,
+      "audioPath": "audio/patient.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "helpful"
       },
       "imagePath": "images/helpful.webp",
-      "audioPath": null,
+      "audioPath": "audio/helpful.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "funny"
       },
       "imagePath": "images/funny.webp",
-      "audioPath": null,
+      "audioPath": "audio/funny.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "quiet"
       },
       "imagePath": "images/quiet.webp",
-      "audioPath": null,
+      "audioPath": "audio/quiet.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "generous"
       },
       "imagePath": "images/generous.webp",
-      "audioPath": null,
+      "audioPath": "audio/generous.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "creative"
       },
       "imagePath": "images/creative.webp",
-      "audioPath": null,
+      "audioPath": "audio/creative.mp3",
       "tags": []
     }
   ]

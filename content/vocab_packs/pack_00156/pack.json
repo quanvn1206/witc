@@ -1,7 +1,7 @@
 {
   "id": "pack_00156",
   "topicId": "topic_00031",
-  "version": 1,
+  "version": 2,
   "title": "Farm Animals",
   "description": "Farm Animals vocabulary for Farming & Agriculture practice.",
   "coverImage": "images/cow.webp",
@@ -33,7 +33,7 @@
         "en": "cow"
       },
       "imagePath": "images/cow.webp",
-      "audioPath": null,
+      "audioPath": "audio/cow.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "pig"
       },
       "imagePath": "images/pig.webp",
-      "audioPath": null,
+      "audioPath": "audio/pig.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "sheep"
       },
       "imagePath": "images/sheep.webp",
-      "audioPath": null,
+      "audioPath": "audio/sheep.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "goat"
       },
       "imagePath": "images/goat.webp",
-      "audioPath": null,
+      "audioPath": "audio/goat.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "horse"
       },
       "imagePath": "images/horse.webp",
-      "audioPath": null,
+      "audioPath": "audio/horse.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "chicken"
       },
       "imagePath": "images/chicken.webp",
-      "audioPath": null,
+      "audioPath": "audio/chicken.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "duck"
       },
       "imagePath": "images/duck.webp",
-      "audioPath": null,
+      "audioPath": "audio/duck.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "turkey"
       },
       "imagePath": "images/turkey.webp",
-      "audioPath": null,
+      "audioPath": "audio/turkey.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "rabbit"
       },
       "imagePath": "images/rabbit.webp",
-      "audioPath": null,
+      "audioPath": "audio/rabbit.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "donkey"
       },
       "imagePath": "images/donkey.webp",
-      "audioPath": null,
+      "audioPath": "audio/donkey.mp3",
       "tags": []
     }
   ]

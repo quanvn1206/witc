@@ -1,7 +1,7 @@
 {
   "id": "pack_00160",
   "topicId": "topic_00031",
-  "version": 1,
+  "version": 2,
   "title": "Sustainable Farming",
   "description": "Sustainable Farming vocabulary for Farming & Agriculture practice.",
   "coverImage": "images/agriculture.webp",
@@ -33,7 +33,7 @@
         "en": "agriculture"
       },
       "imagePath": "images/agriculture.webp",
-      "audioPath": null,
+      "audioPath": "audio/agriculture.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "biodiversity"
       },
       "imagePath": "images/biodiversity.webp",
-      "audioPath": null,
+      "audioPath": "audio/biodiversity.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "cultivation"
       },
       "imagePath": "images/cultivation.webp",
-      "audioPath": null,
+      "audioPath": "audio/cultivation.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "organic farming"
       },
       "imagePath": "images/organic_farming.webp",
-      "audioPath": null,
+      "audioPath": "audio/organic_farming.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "sustainability"
       },
       "imagePath": "images/sustainability.webp",
-      "audioPath": null,
+      "audioPath": "audio/sustainability.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "conservation"
       },
       "imagePath": "images/conservation.webp",
-      "audioPath": null,
+      "audioPath": "audio/conservation.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "ecosystem"
       },
       "imagePath": "images/ecosystem.webp",
-      "audioPath": null,
+      "audioPath": "audio/ecosystem.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "productivity"
       },
       "imagePath": "images/productivity.webp",
-      "audioPath": null,
+      "audioPath": "audio/productivity.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "renewable resources"
       },
       "imagePath": "images/renewable_resources.webp",
-      "audioPath": null,
+      "audioPath": "audio/renewable_resources.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "food security"
       },
       "imagePath": "images/food_security.webp",
-      "audioPath": null,
+      "audioPath": "audio/food_security.mp3",
       "tags": []
     }
   ]

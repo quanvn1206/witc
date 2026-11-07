@@ -1,7 +1,7 @@
 {
   "id": "pack_00069",
   "topicId": "topic_00013",
-  "version": 1,
+  "version": 2,
   "title": "Government & Identity",
   "description": "Government & Identity vocabulary for Countries & Flags practice.",
   "coverImage": "images/citizen.webp",
@@ -33,7 +33,7 @@
         "en": "citizen"
       },
       "imagePath": "images/citizen.webp",
-      "audioPath": null,
+      "audioPath": "audio/citizen.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "passport"
       },
       "imagePath": "images/passport.webp",
-      "audioPath": null,
+      "audioPath": "audio/passport.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "embassy"
       },
       "imagePath": "images/embassy.webp",
-      "audioPath": null,
+      "audioPath": "audio/embassy.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "nationality"
       },
       "imagePath": "images/nationality.webp",
-      "audioPath": null,
+      "audioPath": "audio/nationality.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "government"
       },
       "imagePath": "images/government.webp",
-      "audioPath": null,
+      "audioPath": "audio/government.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "republic"
       },
       "imagePath": "images/republic.webp",
-      "audioPath": null,
+      "audioPath": "audio/republic.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "kingdom"
       },
       "imagePath": "images/kingdom.webp",
-      "audioPath": null,
+      "audioPath": "audio/kingdom.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "independence"
       },
       "imagePath": "images/independence.webp",
-      "audioPath": null,
+      "audioPath": "audio/independence.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "official language"
       },
       "imagePath": "images/official_language.webp",
-      "audioPath": null,
+      "audioPath": "audio/official_language.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "immigration"
       },
       "imagePath": "images/immigration.webp",
-      "audioPath": null,
+      "audioPath": "audio/immigration.mp3",
       "tags": []
     }
   ]

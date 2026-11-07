@@ -1,7 +1,7 @@
 {
   "id": "pack_00030",
   "topicId": "topic_00005",
-  "version": 1,
+  "version": 2,
   "title": "Kitchen Tools",
   "description": "Kitchen Tools vocabulary for Household Tools practice.",
   "coverImage": "images/knife.webp",
@@ -33,7 +33,7 @@
         "en": "knife"
       },
       "imagePath": "images/knife.webp",
-      "audioPath": null,
+      "audioPath": "audio/knife.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "fork"
       },
       "imagePath": "images/fork.webp",
-      "audioPath": null,
+      "audioPath": "audio/fork.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "spoon"
       },
       "imagePath": "images/spoon.webp",
-      "audioPath": null,
+      "audioPath": "audio/spoon.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "plate"
       },
       "imagePath": "images/plate.webp",
-      "audioPath": null,
+      "audioPath": "audio/plate.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "bowl"
       },
       "imagePath": "images/bowl.webp",
-      "audioPath": null,
+      "audioPath": "audio/bowl.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "cup"
       },
       "imagePath": "images/cup.webp",
-      "audioPath": null,
+      "audioPath": "audio/cup.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "frying pan"
       },
       "imagePath": "images/frying_pan.webp",
-      "audioPath": null,
+      "audioPath": "audio/frying_pan.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "saucepan"
       },
       "imagePath": "images/saucepan.webp",
-      "audioPath": null,
+      "audioPath": "audio/saucepan.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "whisk"
       },
       "imagePath": "images/whisk.webp",
-      "audioPath": null,
+      "audioPath": "audio/whisk.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "strainer"
       },
       "imagePath": "images/strainer.webp",
-      "audioPath": null,
+      "audioPath": "audio/strainer.mp3",
       "tags": []
     }
   ]

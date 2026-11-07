@@ -1,7 +1,7 @@
 {
   "id": "pack_00014",
   "topicId": "topic_00003",
-  "version": 1,
+  "version": 2,
   "title": "Positive Feelings",
   "description": "Positive Feelings vocabulary for Emotions & Feelings practice.",
   "coverImage": "images/proud.webp",
@@ -33,7 +33,7 @@
         "en": "proud"
       },
       "imagePath": "images/proud.webp",
-      "audioPath": null,
+      "audioPath": "audio/proud.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "confident"
       },
       "imagePath": "images/confident.webp",
-      "audioPath": null,
+      "audioPath": "audio/confident.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "relaxed"
       },
       "imagePath": "images/relaxed.webp",
-      "audioPath": null,
+      "audioPath": "audio/relaxed.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "cheerful"
       },
       "imagePath": "images/cheerful.webp",
-      "audioPath": null,
+      "audioPath": "audio/cheerful.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "grateful"
       },
       "imagePath": "images/grateful.webp",
-      "audioPath": null,
+      "audioPath": "audio/grateful.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "hopeful"
       },
       "imagePath": "images/hopeful.webp",
-      "audioPath": null,
+      "audioPath": "audio/hopeful.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "content"
       },
       "imagePath": "images/content.webp",
-      "audioPath": null,
+      "audioPath": "audio/content.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "amused"
       },
       "imagePath": "images/amused.webp",
-      "audioPath": null,
+      "audioPath": "audio/amused.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "thrilled"
       },
       "imagePath": "images/thrilled.webp",
-      "audioPath": null,
+      "audioPath": "audio/thrilled.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "satisfied"
       },
       "imagePath": "images/satisfied.webp",
-      "audioPath": null,
+      "audioPath": "audio/satisfied.mp3",
       "tags": []
     }
   ]

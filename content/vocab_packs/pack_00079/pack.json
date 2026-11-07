@@ -1,7 +1,7 @@
 {
   "id": "pack_00079",
   "topicId": "topic_00024",
-  "version": 1,
+  "version": 2,
   "title": "International Travel",
   "description": "International Travel vocabulary for Travel & Places practice.",
   "coverImage": "images/customs.webp",
@@ -33,7 +33,7 @@
         "en": "customs"
       },
       "imagePath": "images/customs.webp",
-      "audioPath": null,
+      "audioPath": "audio/customs.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "visa"
       },
       "imagePath": "images/visa.webp",
-      "audioPath": null,
+      "audioPath": "audio/visa.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "immigration"
       },
       "imagePath": "images/immigration.webp",
-      "audioPath": null,
+      "audioPath": "audio/immigration.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "currency exchange"
       },
       "imagePath": "images/currency_exchange.webp",
-      "audioPath": null,
+      "audioPath": "audio/currency_exchange.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "departure"
       },
       "imagePath": "images/departure.webp",
-      "audioPath": null,
+      "audioPath": "audio/departure.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "arrival"
       },
       "imagePath": "images/arrival.webp",
-      "audioPath": null,
+      "audioPath": "audio/arrival.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "accommodation"
       },
       "imagePath": "images/accommodation.webp",
-      "audioPath": null,
+      "audioPath": "audio/accommodation.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "excursion"
       },
       "imagePath": "images/excursion.webp",
-      "audioPath": null,
+      "audioPath": "audio/excursion.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "travel insurance"
       },
       "imagePath": "images/travel_insurance.webp",
-      "audioPath": null,
+      "audioPath": "audio/travel_insurance.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "boarding pass"
       },
       "imagePath": "images/boarding_pass.webp",
-      "audioPath": null,
+      "audioPath": "audio/boarding_pass.mp3",
       "tags": []
     }
   ]

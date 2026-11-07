@@ -1,7 +1,7 @@
 {
   "id": "pack_00135",
   "topicId": "topic_00025",
-  "version": 1,
+  "version": 2,
   "title": "Healthcare System",
   "description": "Healthcare System vocabulary for Medical & Healthcare practice.",
   "coverImage": "images/healthcare.webp",
@@ -33,7 +33,7 @@
         "en": "healthcare"
       },
       "imagePath": "images/healthcare.webp",
-      "audioPath": null,
+      "audioPath": "audio/healthcare.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "prevention"
       },
       "imagePath": "images/prevention.webp",
-      "audioPath": null,
+      "audioPath": "audio/prevention.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "rehabilitation"
       },
       "imagePath": "images/rehabilitation.webp",
-      "audioPath": null,
+      "audioPath": "audio/rehabilitation.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "chronic disease"
       },
       "imagePath": "images/chronic_disease.webp",
-      "audioPath": null,
+      "audioPath": "audio/chronic_disease.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "medical record"
       },
       "imagePath": "images/medical_record.webp",
-      "audioPath": null,
+      "audioPath": "audio/medical_record.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "laboratory"
       },
       "imagePath": "images/laboratory.webp",
-      "audioPath": null,
+      "audioPath": "audio/laboratory.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "insurance"
       },
       "imagePath": "images/insurance.webp",
-      "audioPath": null,
+      "audioPath": "audio/insurance.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "mental health"
       },
       "imagePath": "images/mental_health.webp",
-      "audioPath": null,
+      "audioPath": "audio/mental_health.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "public health"
       },
       "imagePath": "images/public_health.webp",
-      "audioPath": null,
+      "audioPath": "audio/public_health.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "outpatient"
       },
       "imagePath": "images/outpatient.webp",
-      "audioPath": null,
+      "audioPath": "audio/outpatient.mp3",
       "tags": []
     }
   ]

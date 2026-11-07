@@ -1,7 +1,7 @@
 {
   "id": "pack_00044",
   "topicId": "topic_00009",
-  "version": 1,
+  "version": 2,
   "title": "Family Members",
   "description": "Family Members vocabulary for Family & People practice.",
   "coverImage": "images/mother.webp",
@@ -33,7 +33,7 @@
         "en": "mother"
       },
       "imagePath": "images/mother.webp",
-      "audioPath": null,
+      "audioPath": "audio/mother.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "father"
       },
       "imagePath": "images/father.webp",
-      "audioPath": null,
+      "audioPath": "audio/father.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "sister"
       },
       "imagePath": "images/sister.webp",
-      "audioPath": null,
+      "audioPath": "audio/sister.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "brother"
       },
       "imagePath": "images/brother.webp",
-      "audioPath": null,
+      "audioPath": "audio/brother.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "grandmother"
       },
       "imagePath": "images/grandmother.webp",
-      "audioPath": null,
+      "audioPath": "audio/grandmother.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "grandfather"
       },
       "imagePath": "images/grandfather.webp",
-      "audioPath": null,
+      "audioPath": "audio/grandfather.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "aunt"
       },
       "imagePath": "images/aunt.webp",
-      "audioPath": null,
+      "audioPath": "audio/aunt.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "uncle"
       },
       "imagePath": "images/uncle.webp",
-      "audioPath": null,
+      "audioPath": "audio/uncle.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "cousin"
       },
       "imagePath": "images/cousin.webp",
-      "audioPath": null,
+      "audioPath": "audio/cousin.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "baby"
       },
       "imagePath": "images/baby.webp",
-      "audioPath": null,
+      "audioPath": "audio/baby.mp3",
       "tags": []
     }
   ]

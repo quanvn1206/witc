@@ -1,7 +1,7 @@
 {
   "id": "pack_00162",
   "topicId": "topic_00032",
-  "version": 1,
+  "version": 2,
   "title": "Ending \"-ove\"",
   "description": "Ending \"-ove\" vocabulary for Word Completion practice.",
   "coverImage": "images/love.webp",
@@ -33,7 +33,7 @@
         "en": "love"
       },
       "imagePath": "images/love.webp",
-      "audioPath": null,
+      "audioPath": "audio/love.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "glove"
       },
       "imagePath": "images/glove.webp",
-      "audioPath": null,
+      "audioPath": "audio/glove.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "dove"
       },
       "imagePath": "images/dove.webp",
-      "audioPath": null,
+      "audioPath": "audio/dove.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "shove"
       },
       "imagePath": "images/shove.webp",
-      "audioPath": null,
+      "audioPath": "audio/shove.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "stove"
       },
       "imagePath": "images/stove.webp",
-      "audioPath": null,
+      "audioPath": "audio/stove.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "above"
       },
       "imagePath": "images/above.webp",
-      "audioPath": null,
+      "audioPath": "audio/above.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "improve"
       },
       "imagePath": "images/improve.webp",
-      "audioPath": null,
+      "audioPath": "audio/improve.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "remove"
       },
       "imagePath": "images/remove.webp",
-      "audioPath": null,
+      "audioPath": "audio/remove.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "approve"
       },
       "imagePath": "images/approve.webp",
-      "audioPath": null,
+      "audioPath": "audio/approve.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "cove"
       },
       "imagePath": "images/cove.webp",
-      "audioPath": null,
+      "audioPath": "audio/cove.mp3",
       "tags": []
     }
   ]

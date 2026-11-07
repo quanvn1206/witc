@@ -1,7 +1,7 @@
 {
   "id": "pack_00112",
   "topicId": "topic_00021",
-  "version": 1,
+  "version": 2,
   "title": "Tourist Places",
   "description": "Tourist Places vocabulary for World Landmarks practice.",
   "coverImage": "images/museum.webp",
@@ -33,7 +33,7 @@
         "en": "museum"
       },
       "imagePath": "images/museum.webp",
-      "audioPath": null,
+      "audioPath": "audio/museum.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "palace"
       },
       "imagePath": "images/palace.webp",
-      "audioPath": null,
+      "audioPath": "audio/palace.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "temple"
       },
       "imagePath": "images/temple.webp",
-      "audioPath": null,
+      "audioPath": "audio/temple.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "tower"
       },
       "imagePath": "images/tower.webp",
-      "audioPath": null,
+      "audioPath": "audio/tower.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "monument"
       },
       "imagePath": "images/monument.webp",
-      "audioPath": null,
+      "audioPath": "audio/monument.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "garden"
       },
       "imagePath": "images/garden.webp",
-      "audioPath": null,
+      "audioPath": "audio/garden.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "square"
       },
       "imagePath": "images/square.webp",
-      "audioPath": null,
+      "audioPath": "audio/square.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "fountain"
       },
       "imagePath": "images/fountain.webp",
-      "audioPath": null,
+      "audioPath": "audio/fountain.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "church"
       },
       "imagePath": "images/church.webp",
-      "audioPath": null,
+      "audioPath": "audio/church.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "park"
       },
       "imagePath": "images/park.webp",
-      "audioPath": null,
+      "audioPath": "audio/park.mp3",
       "tags": []
     }
   ]

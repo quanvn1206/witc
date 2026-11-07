@@ -1,7 +1,7 @@
 {
   "id": "pack_00152",
   "topicId": "topic_00030",
-  "version": 1,
+  "version": 2,
   "title": "Kitchen Appliances",
   "description": "Kitchen Appliances vocabulary for Restaurant & Kitchen practice.",
   "coverImage": "images/stove.webp",
@@ -33,7 +33,7 @@
         "en": "stove"
       },
       "imagePath": "images/stove.webp",
-      "audioPath": null,
+      "audioPath": "audio/stove.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "oven"
       },
       "imagePath": "images/oven.webp",
-      "audioPath": null,
+      "audioPath": "audio/oven.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "refrigerator"
       },
       "imagePath": "images/refrigerator.webp",
-      "audioPath": null,
+      "audioPath": "audio/refrigerator.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "microwave"
       },
       "imagePath": "images/microwave.webp",
-      "audioPath": null,
+      "audioPath": "audio/microwave.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "blender"
       },
       "imagePath": "images/blender.webp",
-      "audioPath": null,
+      "audioPath": "audio/blender.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "toaster"
       },
       "imagePath": "images/toaster.webp",
-      "audioPath": null,
+      "audioPath": "audio/toaster.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "freezer"
       },
       "imagePath": "images/freezer.webp",
-      "audioPath": null,
+      "audioPath": "audio/freezer.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "sink"
       },
       "imagePath": "images/sink.webp",
-      "audioPath": null,
+      "audioPath": "audio/sink.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "dishwasher"
       },
       "imagePath": "images/dishwasher.webp",
-      "audioPath": null,
+      "audioPath": "audio/dishwasher.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "rice cooker"
       },
       "imagePath": "images/rice_cooker.webp",
-      "audioPath": null,
+      "audioPath": "audio/rice_cooker.mp3",
       "tags": []
     }
   ]

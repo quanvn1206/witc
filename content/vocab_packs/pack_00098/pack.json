@@ -1,7 +1,7 @@
 {
   "id": "pack_00098",
   "topicId": "topic_00018",
-  "version": 1,
+  "version": 2,
   "title": "Entertainment",
   "description": "Entertainment vocabulary for Music & Movies practice.",
   "coverImage": "images/audience.webp",
@@ -33,7 +33,7 @@
         "en": "audience"
       },
       "imagePath": "images/audience.webp",
-      "audioPath": null,
+      "audioPath": "audio/audience.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "director"
       },
       "imagePath": "images/director.webp",
-      "audioPath": null,
+      "audioPath": "audio/director.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "musician"
       },
       "imagePath": "images/musician.webp",
-      "audioPath": null,
+      "audioPath": "audio/musician.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "melody"
       },
       "imagePath": "images/melody.webp",
-      "audioPath": null,
+      "audioPath": "audio/melody.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "rhythm"
       },
       "imagePath": "images/rhythm.webp",
-      "audioPath": null,
+      "audioPath": "audio/rhythm.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "subtitle"
       },
       "imagePath": "images/subtitle.webp",
-      "audioPath": null,
+      "audioPath": "audio/subtitle.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "soundtrack"
       },
       "imagePath": "images/soundtrack.webp",
-      "audioPath": null,
+      "audioPath": "audio/soundtrack.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "performance"
       },
       "imagePath": "images/performance.webp",
-      "audioPath": null,
+      "audioPath": "audio/performance.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "festival"
       },
       "imagePath": "images/festival.webp",
-      "audioPath": null,
+      "audioPath": "audio/festival.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "trailer"
       },
       "imagePath": "images/trailer.webp",
-      "audioPath": null,
+      "audioPath": "audio/trailer.mp3",
       "tags": []
     }
   ]

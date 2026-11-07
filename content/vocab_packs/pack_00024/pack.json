@@ -1,7 +1,7 @@
 {
   "id": "pack_00024",
   "topicId": "topic_00006",
-  "version": 1,
+  "version": 2,
   "title": "Living Room Furniture",
   "description": "Living Room Furniture vocabulary for Home & Furniture practice.",
   "coverImage": "images/sofa.webp",
@@ -33,7 +33,7 @@
         "en": "sofa"
       },
       "imagePath": "images/sofa.webp",
-      "audioPath": null,
+      "audioPath": "audio/sofa.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "armchair"
       },
       "imagePath": "images/armchair.webp",
-      "audioPath": null,
+      "audioPath": "audio/armchair.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "coffee table"
       },
       "imagePath": "images/coffee_table.webp",
-      "audioPath": null,
+      "audioPath": "audio/coffee_table.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "bookshelf"
       },
       "imagePath": "images/bookshelf.webp",
-      "audioPath": null,
+      "audioPath": "audio/bookshelf.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "TV stand"
       },
       "imagePath": "images/tv_stand.webp",
-      "audioPath": null,
+      "audioPath": "audio/tv_stand.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "cushion"
       },
       "imagePath": "images/cushion.webp",
-      "audioPath": null,
+      "audioPath": "audio/cushion.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "rug"
       },
       "imagePath": "images/rug.webp",
-      "audioPath": null,
+      "audioPath": "audio/rug.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "curtain"
       },
       "imagePath": "images/curtain.webp",
-      "audioPath": null,
+      "audioPath": "audio/curtain.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "lamp"
       },
       "imagePath": "images/lamp.webp",
-      "audioPath": null,
+      "audioPath": "audio/lamp.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "wall clock"
       },
       "imagePath": "images/wall_clock.webp",
-      "audioPath": null,
+      "audioPath": "audio/wall_clock.mp3",
       "tags": []
     }
   ]

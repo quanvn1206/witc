@@ -1,7 +1,7 @@
 {
   "id": "pack_00011",
   "topicId": "topic_00002",
-  "version": 1,
+  "version": 2,
   "title": "Insects & Bugs",
   "description": "Insects & Bugs vocabulary for Animals & Pets practice.",
   "coverImage": "images/bee.webp",
@@ -33,7 +33,7 @@
         "en": "bee"
       },
       "imagePath": "images/bee.webp",
-      "audioPath": null,
+      "audioPath": "audio/bee.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "butterfly"
       },
       "imagePath": "images/butterfly.webp",
-      "audioPath": null,
+      "audioPath": "audio/butterfly.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "ant"
       },
       "imagePath": "images/ant.webp",
-      "audioPath": null,
+      "audioPath": "audio/ant.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "spider"
       },
       "imagePath": "images/spider.webp",
-      "audioPath": null,
+      "audioPath": "audio/spider.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "ladybug"
       },
       "imagePath": "images/ladybug.webp",
-      "audioPath": null,
+      "audioPath": "audio/ladybug.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "mosquito"
       },
       "imagePath": "images/mosquito.webp",
-      "audioPath": null,
+      "audioPath": "audio/mosquito.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "dragonfly"
       },
       "imagePath": "images/dragonfly.webp",
-      "audioPath": null,
+      "audioPath": "audio/dragonfly.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "grasshopper"
       },
       "imagePath": "images/grasshopper.webp",
-      "audioPath": null,
+      "audioPath": "audio/grasshopper.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "snail"
       },
       "imagePath": "images/snail.webp",
-      "audioPath": null,
+      "audioPath": "audio/snail.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "caterpillar"
       },
       "imagePath": "images/caterpillar.webp",
-      "audioPath": null,
+      "audioPath": "audio/caterpillar.mp3",
       "tags": []
     }
   ]

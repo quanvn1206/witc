@@ -1,7 +1,7 @@
 {
   "id": "pack_00153",
   "topicId": "topic_00030",
-  "version": 1,
+  "version": 2,
   "title": "Cooking Actions",
   "description": "Cooking Actions vocabulary for Restaurant & Kitchen practice.",
   "coverImage": "images/boil.webp",
@@ -33,7 +33,7 @@
         "en": "boil"
       },
       "imagePath": "images/boil.webp",
-      "audioPath": null,
+      "audioPath": "audio/boil.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "fry"
       },
       "imagePath": "images/fry.webp",
-      "audioPath": null,
+      "audioPath": "audio/fry.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "bake"
       },
       "imagePath": "images/bake.webp",
-      "audioPath": null,
+      "audioPath": "audio/bake.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "grill"
       },
       "imagePath": "images/grill.webp",
-      "audioPath": null,
+      "audioPath": "audio/grill.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "roast"
       },
       "imagePath": "images/roast.webp",
-      "audioPath": null,
+      "audioPath": "audio/roast.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "steam"
       },
       "imagePath": "images/steam.webp",
-      "audioPath": null,
+      "audioPath": "audio/steam.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "chop"
       },
       "imagePath": "images/chop.webp",
-      "audioPath": null,
+      "audioPath": "audio/chop.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "slice"
       },
       "imagePath": "images/slice.webp",
-      "audioPath": null,
+      "audioPath": "audio/slice.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "stir"
       },
       "imagePath": "images/stir.webp",
-      "audioPath": null,
+      "audioPath": "audio/stir.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "mix"
       },
       "imagePath": "images/mix.webp",
-      "audioPath": null,
+      "audioPath": "audio/mix.mp3",
       "tags": []
     }
   ]

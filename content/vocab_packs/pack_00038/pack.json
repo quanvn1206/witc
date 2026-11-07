@@ -1,7 +1,7 @@
 {
   "id": "pack_00038",
   "topicId": "topic_00007",
-  "version": 1,
+  "version": 2,
   "title": "At the Doctor",
   "description": "At the Doctor vocabulary for Body Parts & Health practice.",
   "coverImage": "images/patient.webp",
@@ -33,7 +33,7 @@
         "en": "patient"
       },
       "imagePath": "images/patient.webp",
-      "audioPath": null,
+      "audioPath": "audio/patient.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "nurse"
       },
       "imagePath": "images/nurse.webp",
-      "audioPath": null,
+      "audioPath": "audio/nurse.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "doctor"
       },
       "imagePath": "images/doctor.webp",
-      "audioPath": null,
+      "audioPath": "audio/doctor.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "medicine"
       },
       "imagePath": "images/medicine.webp",
-      "audioPath": null,
+      "audioPath": "audio/medicine.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "prescription"
       },
       "imagePath": "images/prescription.webp",
-      "audioPath": null,
+      "audioPath": "audio/prescription.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "appointment"
       },
       "imagePath": "images/appointment.webp",
-      "audioPath": null,
+      "audioPath": "audio/appointment.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "clinic"
       },
       "imagePath": "images/clinic.webp",
-      "audioPath": null,
+      "audioPath": "audio/clinic.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "injection"
       },
       "imagePath": "images/injection.webp",
-      "audioPath": null,
+      "audioPath": "audio/injection.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "thermometer"
       },
       "imagePath": "images/thermometer.webp",
-      "audioPath": null,
+      "audioPath": "audio/thermometer.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "treatment"
       },
       "imagePath": "images/treatment.webp",
-      "audioPath": null,
+      "audioPath": "audio/treatment.mp3",
       "tags": []
     }
   ]

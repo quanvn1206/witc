@@ -1,7 +1,7 @@
 {
   "id": "pack_00050",
   "topicId": "topic_00010",
-  "version": 1,
+  "version": 2,
   "title": "Seasons",
   "description": "Seasons vocabulary for Weather & Seasons practice.",
   "coverImage": "images/spring.webp",
@@ -33,7 +33,7 @@
         "en": "spring"
       },
       "imagePath": "images/spring.webp",
-      "audioPath": null,
+      "audioPath": "audio/spring.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "summer"
       },
       "imagePath": "images/summer.webp",
-      "audioPath": null,
+      "audioPath": "audio/summer.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "autumn"
       },
       "imagePath": "images/autumn.webp",
-      "audioPath": null,
+      "audioPath": "audio/autumn.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "winter"
       },
       "imagePath": "images/winter.webp",
-      "audioPath": null,
+      "audioPath": "audio/winter.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "season"
       },
       "imagePath": "images/season.webp",
-      "audioPath": null,
+      "audioPath": "audio/season.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "sunshine"
       },
       "imagePath": "images/sunshine.webp",
-      "audioPath": null,
+      "audioPath": "audio/sunshine.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "rainfall"
       },
       "imagePath": "images/rainfall.webp",
-      "audioPath": null,
+      "audioPath": "audio/rainfall.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "temperature"
       },
       "imagePath": "images/temperature.webp",
-      "audioPath": null,
+      "audioPath": "audio/temperature.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "breeze"
       },
       "imagePath": "images/breeze.webp",
-      "audioPath": null,
+      "audioPath": "audio/breeze.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "climate"
       },
       "imagePath": "images/climate.webp",
-      "audioPath": null,
+      "audioPath": "audio/climate.mp3",
       "tags": []
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "pack_00027",
   "topicId": "topic_00006",
-  "version": 1,
+  "version": 2,
   "title": "Bathroom Items",
   "description": "Bathroom Items vocabulary for Home & Furniture practice.",
   "coverImage": "images/bathtub.webp",
@@ -33,7 +33,7 @@
         "en": "bathtub"
       },
       "imagePath": "images/bathtub.webp",
-      "audioPath": null,
+      "audioPath": "audio/bathtub.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "shower"
       },
       "imagePath": "images/shower.webp",
-      "audioPath": null,
+      "audioPath": "audio/shower.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "toilet"
       },
       "imagePath": "images/toilet.webp",
-      "audioPath": null,
+      "audioPath": "audio/toilet.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "sink"
       },
       "imagePath": "images/sink.webp",
-      "audioPath": null,
+      "audioPath": "audio/sink.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "towel"
       },
       "imagePath": "images/towel.webp",
-      "audioPath": null,
+      "audioPath": "audio/towel.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "toothbrush"
       },
       "imagePath": "images/toothbrush.webp",
-      "audioPath": null,
+      "audioPath": "audio/toothbrush.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "soap"
       },
       "imagePath": "images/soap.webp",
-      "audioPath": null,
+      "audioPath": "audio/soap.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "mirror"
       },
       "imagePath": "images/mirror.webp",
-      "audioPath": null,
+      "audioPath": "audio/mirror.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "bath mat"
       },
       "imagePath": "images/bath_mat.webp",
-      "audioPath": null,
+      "audioPath": "audio/bath_mat.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "shampoo bottle"
       },
       "imagePath": "images/shampoo_bottle.webp",
-      "audioPath": null,
+      "audioPath": "audio/shampoo_bottle.mp3",
       "tags": []
     }
   ]

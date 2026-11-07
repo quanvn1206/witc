@@ -1,7 +1,7 @@
 {
   "id": "pack_00013",
   "topicId": "topic_00003",
-  "version": 1,
+  "version": 2,
   "title": "Basic Emotions",
   "description": "Basic Emotions vocabulary for Emotions & Feelings practice.",
   "coverImage": "images/happy.webp",
@@ -33,7 +33,7 @@
         "en": "happy"
       },
       "imagePath": "images/happy.webp",
-      "audioPath": null,
+      "audioPath": "audio/happy.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "sad"
       },
       "imagePath": "images/sad.webp",
-      "audioPath": null,
+      "audioPath": "audio/sad.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "angry"
       },
       "imagePath": "images/angry.webp",
-      "audioPath": null,
+      "audioPath": "audio/angry.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "scared"
       },
       "imagePath": "images/scared.webp",
-      "audioPath": null,
+      "audioPath": "audio/scared.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "excited"
       },
       "imagePath": "images/excited.webp",
-      "audioPath": null,
+      "audioPath": "audio/excited.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "surprised"
       },
       "imagePath": "images/surprised.webp",
-      "audioPath": null,
+      "audioPath": "audio/surprised.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "bored"
       },
       "imagePath": "images/bored.webp",
-      "audioPath": null,
+      "audioPath": "audio/bored.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "calm"
       },
       "imagePath": "images/calm.webp",
-      "audioPath": null,
+      "audioPath": "audio/calm.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "nervous"
       },
       "imagePath": "images/nervous.webp",
-      "audioPath": null,
+      "audioPath": "audio/nervous.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "worried"
       },
       "imagePath": "images/worried.webp",
-      "audioPath": null,
+      "audioPath": "audio/worried.mp3",
       "tags": []
     }
   ]

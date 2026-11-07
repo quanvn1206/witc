@@ -1,7 +1,7 @@
 {
   "id": "pack_00099",
   "topicId": "topic_00018",
-  "version": 1,
+  "version": 2,
   "title": "Film Production",
   "description": "Film Production vocabulary for Music & Movies practice.",
   "coverImage": "images/screenplay.webp",
@@ -33,7 +33,7 @@
         "en": "screenplay"
       },
       "imagePath": "images/screenplay.webp",
-      "audioPath": null,
+      "audioPath": "audio/screenplay.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "producer"
       },
       "imagePath": "images/producer.webp",
-      "audioPath": null,
+      "audioPath": "audio/producer.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "documentary"
       },
       "imagePath": "images/documentary.webp",
-      "audioPath": null,
+      "audioPath": "audio/documentary.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "animation"
       },
       "imagePath": "images/animation.webp",
-      "audioPath": null,
+      "audioPath": "audio/animation.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "rehearsal"
       },
       "imagePath": "images/rehearsal.webp",
-      "audioPath": null,
+      "audioPath": "audio/rehearsal.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "premiere"
       },
       "imagePath": "images/premiere.webp",
-      "audioPath": null,
+      "audioPath": "audio/premiere.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "genre"
       },
       "imagePath": "images/genre.webp",
-      "audioPath": null,
+      "audioPath": "audio/genre.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "orchestra"
       },
       "imagePath": "images/orchestra.webp",
-      "audioPath": null,
+      "audioPath": "audio/orchestra.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "recording"
       },
       "imagePath": "images/recording.webp",
-      "audioPath": null,
+      "audioPath": "audio/recording.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "dialogue"
       },
       "imagePath": "images/dialogue.webp",
-      "audioPath": null,
+      "audioPath": "audio/dialogue.mp3",
       "tags": []
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "pack_00023",
   "topicId": "topic_00004",
-  "version": 1,
+  "version": 2,
   "title": "Money",
   "description": "Money vocabulary for Tricky Words practice.",
   "coverImage": "images/cash.webp",
@@ -33,7 +33,7 @@
         "en": "cash"
       },
       "imagePath": "images/cash.webp",
-      "audioPath": null,
+      "audioPath": "audio/cash.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "coin"
       },
       "imagePath": "images/coin.webp",
-      "audioPath": null,
+      "audioPath": "audio/coin.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "check"
       },
       "imagePath": "images/check.webp",
-      "audioPath": null,
+      "audioPath": "audio/check.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "debit card"
       },
       "imagePath": "images/debit_card.webp",
-      "audioPath": null,
+      "audioPath": "audio/debit_card.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "credit card"
       },
       "imagePath": "images/credit_card.webp",
-      "audioPath": null,
+      "audioPath": "audio/credit_card.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "bank transfer"
       },
       "imagePath": "images/bank_transfer.webp",
-      "audioPath": null,
+      "audioPath": "audio/bank_transfer.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "QR code"
       },
       "imagePath": "images/qr_code.webp",
-      "audioPath": null,
+      "audioPath": "audio/qr_code.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "mobile payment"
       },
       "imagePath": "images/mobile_payment.webp",
-      "audioPath": null,
+      "audioPath": "audio/mobile_payment.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "receipt"
       },
       "imagePath": "images/receipt.webp",
-      "audioPath": null,
+      "audioPath": "audio/receipt.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "change"
       },
       "imagePath": "images/change.webp",
-      "audioPath": null,
+      "audioPath": "audio/change.mp3",
       "tags": []
     }
   ]

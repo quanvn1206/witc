@@ -1,7 +1,7 @@
 {
   "id": "pack_00036",
   "topicId": "topic_00007",
-  "version": 1,
+  "version": 2,
   "title": "Common Illnesses",
   "description": "Common Illnesses vocabulary for Body Parts & Health practice.",
   "coverImage": "images/cold.webp",
@@ -33,7 +33,7 @@
         "en": "cold"
       },
       "imagePath": "images/cold.webp",
-      "audioPath": null,
+      "audioPath": "audio/cold.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "cough"
       },
       "imagePath": "images/cough.webp",
-      "audioPath": null,
+      "audioPath": "audio/cough.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "fever"
       },
       "imagePath": "images/fever.webp",
-      "audioPath": null,
+      "audioPath": "audio/fever.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "headache"
       },
       "imagePath": "images/headache.webp",
-      "audioPath": null,
+      "audioPath": "audio/headache.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "stomachache"
       },
       "imagePath": "images/stomachache.webp",
-      "audioPath": null,
+      "audioPath": "audio/stomachache.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "toothache"
       },
       "imagePath": "images/toothache.webp",
-      "audioPath": null,
+      "audioPath": "audio/toothache.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "sore throat"
       },
       "imagePath": "images/sore_throat.webp",
-      "audioPath": null,
+      "audioPath": "audio/sore_throat.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "flu"
       },
       "imagePath": "images/flu.webp",
-      "audioPath": null,
+      "audioPath": "audio/flu.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "runny nose"
       },
       "imagePath": "images/runny_nose.webp",
-      "audioPath": null,
+      "audioPath": "audio/runny_nose.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "allergy"
       },
       "imagePath": "images/allergy.webp",
-      "audioPath": null,
+      "audioPath": "audio/allergy.mp3",
       "tags": []
     }
   ]

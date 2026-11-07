@@ -1,7 +1,7 @@
 {
   "id": "pack_00128",
   "topicId": "topic_00022",
-  "version": 1,
+  "version": 2,
   "title": "Repairs",
   "description": "Repairs vocabulary for Automotive & Mechanic practice.",
   "coverImage": "images/replace.webp",
@@ -33,7 +33,7 @@
         "en": "replace"
       },
       "imagePath": "images/replace.webp",
-      "audioPath": null,
+      "audioPath": "audio/replace.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "inspect"
       },
       "imagePath": "images/inspect.webp",
-      "audioPath": null,
+      "audioPath": "audio/inspect.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "radiator"
       },
       "imagePath": "images/radiator.webp",
-      "audioPath": null,
+      "audioPath": "audio/radiator.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "gearbox"
       },
       "imagePath": "images/gearbox.webp",
-      "audioPath": null,
+      "audioPath": "audio/gearbox.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "clutch"
       },
       "imagePath": "images/clutch.webp",
-      "audioPath": null,
+      "audioPath": "audio/clutch.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "spark plug"
       },
       "imagePath": "images/spark_plug.webp",
-      "audioPath": null,
+      "audioPath": "audio/spark_plug.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "windshield"
       },
       "imagePath": "images/windshield.webp",
-      "audioPath": null,
+      "audioPath": "audio/windshield.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "suspension"
       },
       "imagePath": "images/suspension.webp",
-      "audioPath": null,
+      "audioPath": "audio/suspension.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "exhaust"
       },
       "imagePath": "images/exhaust.webp",
-      "audioPath": null,
+      "audioPath": "audio/exhaust.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "maintenance"
       },
       "imagePath": "images/maintenance.webp",
-      "audioPath": null,
+      "audioPath": "audio/maintenance.mp3",
       "tags": []
     }
   ]

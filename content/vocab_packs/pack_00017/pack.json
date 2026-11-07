@@ -1,7 +1,7 @@
 {
   "id": "pack_00017",
   "topicId": "topic_00003",
-  "version": 1,
+  "version": 2,
   "title": "Physical States",
   "description": "Physical States vocabulary for Emotions & Feelings practice.",
   "coverImage": "images/hungry.webp",
@@ -33,7 +33,7 @@
         "en": "hungry"
       },
       "imagePath": "images/hungry.webp",
-      "audioPath": null,
+      "audioPath": "audio/hungry.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "thirsty"
       },
       "imagePath": "images/thirsty.webp",
-      "audioPath": null,
+      "audioPath": "audio/thirsty.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "sleepy"
       },
       "imagePath": "images/sleepy.webp",
-      "audioPath": null,
+      "audioPath": "audio/sleepy.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "dizzy"
       },
       "imagePath": "images/dizzy.webp",
-      "audioPath": null,
+      "audioPath": "audio/dizzy.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "sick"
       },
       "imagePath": "images/sick.webp",
-      "audioPath": null,
+      "audioPath": "audio/sick.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "exhausted"
       },
       "imagePath": "images/exhausted.webp",
-      "audioPath": null,
+      "audioPath": "audio/exhausted.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "cold"
       },
       "imagePath": "images/cold.webp",
-      "audioPath": null,
+      "audioPath": "audio/cold.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "hot"
       },
       "imagePath": "images/hot.webp",
-      "audioPath": null,
+      "audioPath": "audio/hot.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "sweaty"
       },
       "imagePath": "images/sweaty.webp",
-      "audioPath": null,
+      "audioPath": "audio/sweaty.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "shivering"
       },
       "imagePath": "images/shivering.webp",
-      "audioPath": null,
+      "audioPath": "audio/shivering.mp3",
       "tags": []
     }
   ]

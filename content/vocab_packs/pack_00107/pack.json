@@ -1,7 +1,7 @@
 {
   "id": "pack_00107",
   "topicId": "topic_00019",
-  "version": 1,
+  "version": 2,
   "title": "Celebrations",
   "description": "Celebrations vocabulary for Holidays & Festivals practice.",
   "coverImage": "images/parade.webp",
@@ -33,7 +33,7 @@
         "en": "parade"
       },
       "imagePath": "images/parade.webp",
-      "audioPath": null,
+      "audioPath": "audio/parade.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "fireworks"
       },
       "imagePath": "images/fireworks.webp",
-      "audioPath": null,
+      "audioPath": "audio/fireworks.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "costume"
       },
       "imagePath": "images/costume.webp",
-      "audioPath": null,
+      "audioPath": "audio/costume.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "invitation"
       },
       "imagePath": "images/invitation.webp",
-      "audioPath": null,
+      "audioPath": "audio/invitation.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "decoration"
       },
       "imagePath": "images/decoration.webp",
-      "audioPath": null,
+      "audioPath": "audio/decoration.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "balloon"
       },
       "imagePath": "images/balloon.webp",
-      "audioPath": null,
+      "audioPath": "audio/balloon.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "picnic"
       },
       "imagePath": "images/picnic.webp",
-      "audioPath": null,
+      "audioPath": "audio/picnic.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "family reunion"
       },
       "imagePath": "images/family_reunion.webp",
-      "audioPath": null,
+      "audioPath": "audio/family_reunion.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "dance"
       },
       "imagePath": "images/dance.webp",
-      "audioPath": null,
+      "audioPath": "audio/dance.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "music"
       },
       "imagePath": "images/music.webp",
-      "audioPath": null,
+      "audioPath": "audio/music.mp3",
       "tags": []
     }
   ]

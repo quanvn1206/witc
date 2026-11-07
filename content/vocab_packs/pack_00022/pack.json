@@ -1,7 +1,7 @@
 {
   "id": "pack_00022",
   "topicId": "topic_00004",
-  "version": 1,
+  "version": 2,
   "title": "Walking & Moving Actions",
   "description": "Walking & Moving Actions vocabulary for Tricky Words practice.",
   "coverImage": "images/walk.webp",
@@ -33,7 +33,7 @@
         "en": "walk"
       },
       "imagePath": "images/walk.webp",
-      "audioPath": null,
+      "audioPath": "audio/walk.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "run"
       },
       "imagePath": "images/run.webp",
-      "audioPath": null,
+      "audioPath": "audio/run.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "jump"
       },
       "imagePath": "images/jump.webp",
-      "audioPath": null,
+      "audioPath": "audio/jump.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "crawl"
       },
       "imagePath": "images/crawl.webp",
-      "audioPath": null,
+      "audioPath": "audio/crawl.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "climb"
       },
       "imagePath": "images/climb.webp",
-      "audioPath": null,
+      "audioPath": "audio/climb.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "jog"
       },
       "imagePath": "images/jog.webp",
-      "audioPath": null,
+      "audioPath": "audio/jog.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "hop"
       },
       "imagePath": "images/hop.webp",
-      "audioPath": null,
+      "audioPath": "audio/hop.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "skip"
       },
       "imagePath": "images/skip.webp",
-      "audioPath": null,
+      "audioPath": "audio/skip.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "march"
       },
       "imagePath": "images/march.webp",
-      "audioPath": null,
+      "audioPath": "audio/march.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "tiptoe"
       },
       "imagePath": "images/tiptoe.webp",
-      "audioPath": null,
+      "audioPath": "audio/tiptoe.mp3",
       "tags": []
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "pack_00051",
   "topicId": "topic_00010",
-  "version": 1,
+  "version": 2,
   "title": "Outdoor Conditions",
   "description": "Outdoor Conditions vocabulary for Weather & Seasons practice.",
   "coverImage": "images/thunder.webp",
@@ -33,7 +33,7 @@
         "en": "thunder"
       },
       "imagePath": "images/thunder.webp",
-      "audioPath": null,
+      "audioPath": "audio/thunder.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "lightning"
       },
       "imagePath": "images/lightning.webp",
-      "audioPath": null,
+      "audioPath": "audio/lightning.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "rainbow"
       },
       "imagePath": "images/rainbow.webp",
-      "audioPath": null,
+      "audioPath": "audio/rainbow.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "frost"
       },
       "imagePath": "images/frost.webp",
-      "audioPath": null,
+      "audioPath": "audio/frost.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "ice"
       },
       "imagePath": "images/ice.webp",
-      "audioPath": null,
+      "audioPath": "audio/ice.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "puddle"
       },
       "imagePath": "images/puddle.webp",
-      "audioPath": null,
+      "audioPath": "audio/puddle.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "shadow"
       },
       "imagePath": "images/shadow.webp",
-      "audioPath": null,
+      "audioPath": "audio/shadow.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "sunshine"
       },
       "imagePath": "images/sunshine.webp",
-      "audioPath": null,
+      "audioPath": "audio/sunshine.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "humidity"
       },
       "imagePath": "images/humidity.webp",
-      "audioPath": null,
+      "audioPath": "audio/humidity.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "forecast"
       },
       "imagePath": "images/forecast.webp",
-      "audioPath": null,
+      "audioPath": "audio/forecast.mp3",
       "tags": []
     }
   ]

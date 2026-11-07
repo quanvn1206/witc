@@ -1,7 +1,7 @@
 {
   "id": "pack_00093",
   "topicId": "topic_00017",
-  "version": 1,
+  "version": 2,
   "title": "Daily Work",
   "description": "Daily Work vocabulary for Office & Business practice.",
   "coverImage": "images/meeting.webp",
@@ -33,7 +33,7 @@
         "en": "meeting"
       },
       "imagePath": "images/meeting.webp",
-      "audioPath": null,
+      "audioPath": "audio/meeting.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "schedule"
       },
       "imagePath": "images/schedule.webp",
-      "audioPath": null,
+      "audioPath": "audio/schedule.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "email"
       },
       "imagePath": "images/email.webp",
-      "audioPath": null,
+      "audioPath": "audio/email.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "report"
       },
       "imagePath": "images/report.webp",
-      "audioPath": null,
+      "audioPath": "audio/report.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "document"
       },
       "imagePath": "images/document.webp",
-      "audioPath": null,
+      "audioPath": "audio/document.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "deadline"
       },
       "imagePath": "images/deadline.webp",
-      "audioPath": null,
+      "audioPath": "audio/deadline.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "salary"
       },
       "imagePath": "images/salary.webp",
-      "audioPath": null,
+      "audioPath": "audio/salary.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "interview"
       },
       "imagePath": "images/interview.webp",
-      "audioPath": null,
+      "audioPath": "audio/interview.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "project"
       },
       "imagePath": "images/project.webp",
-      "audioPath": null,
+      "audioPath": "audio/project.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "presentation"
       },
       "imagePath": "images/presentation.webp",
-      "audioPath": null,
+      "audioPath": "audio/presentation.mp3",
       "tags": []
     }
   ]

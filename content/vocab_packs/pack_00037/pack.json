@@ -1,7 +1,7 @@
 {
   "id": "pack_00037",
   "topicId": "topic_00007",
-  "version": 1,
+  "version": 2,
   "title": "Health Actions",
   "description": "Health Actions vocabulary for Body Parts & Health practice.",
   "coverImage": "images/exercise.webp",
@@ -33,7 +33,7 @@
         "en": "exercise"
       },
       "imagePath": "images/exercise.webp",
-      "audioPath": null,
+      "audioPath": "audio/exercise.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "stretch"
       },
       "imagePath": "images/stretch.webp",
-      "audioPath": null,
+      "audioPath": "audio/stretch.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "rest"
       },
       "imagePath": "images/rest.webp",
-      "audioPath": null,
+      "audioPath": "audio/rest.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "breathe"
       },
       "imagePath": "images/breathe.webp",
-      "audioPath": null,
+      "audioPath": "audio/breathe.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "wash"
       },
       "imagePath": "images/wash.webp",
-      "audioPath": null,
+      "audioPath": "audio/wash.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "brush"
       },
       "imagePath": "images/brush.webp",
-      "audioPath": null,
+      "audioPath": "audio/brush.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "bandage"
       },
       "imagePath": "images/bandage.webp",
-      "audioPath": null,
+      "audioPath": "audio/bandage.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "recover"
       },
       "imagePath": "images/recover.webp",
-      "audioPath": null,
+      "audioPath": "audio/recover.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "sneeze"
       },
       "imagePath": "images/sneeze.webp",
-      "audioPath": null,
+      "audioPath": "audio/sneeze.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "cough"
       },
       "imagePath": "images/cough.webp",
-      "audioPath": null,
+      "audioPath": "audio/cough.mp3",
       "tags": []
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "pack_00115",
   "topicId": "topic_00021",
-  "version": 1,
+  "version": 2,
   "title": "Cultural Heritage",
   "description": "Cultural Heritage vocabulary for World Landmarks practice.",
   "coverImage": "images/preservation.webp",
@@ -33,7 +33,7 @@
         "en": "preservation"
       },
       "imagePath": "images/preservation.webp",
-      "audioPath": null,
+      "audioPath": "audio/preservation.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "UNESCO"
       },
       "imagePath": "images/unesco.webp",
-      "audioPath": null,
+      "audioPath": "audio/unesco.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "civilization"
       },
       "imagePath": "images/civilization.webp",
-      "audioPath": null,
+      "audioPath": "audio/civilization.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "pilgrimage site"
       },
       "imagePath": "images/pilgrimage_site.webp",
-      "audioPath": null,
+      "audioPath": "audio/pilgrimage_site.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "historical significance"
       },
       "imagePath": "images/historical_significance.webp",
-      "audioPath": null,
+      "audioPath": "audio/historical_significance.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "cultural identity"
       },
       "imagePath": "images/cultural_identity.webp",
-      "audioPath": null,
+      "audioPath": "audio/cultural_identity.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "tourism industry"
       },
       "imagePath": "images/tourism_industry.webp",
-      "audioPath": null,
+      "audioPath": "audio/tourism_industry.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "restoration project"
       },
       "imagePath": "images/restoration_project.webp",
-      "audioPath": null,
+      "audioPath": "audio/restoration_project.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "heritage conservation"
       },
       "imagePath": "images/heritage_conservation.webp",
-      "audioPath": null,
+      "audioPath": "audio/heritage_conservation.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "iconic landmark"
       },
       "imagePath": "images/iconic_landmark.webp",
-      "audioPath": null,
+      "audioPath": "audio/iconic_landmark.mp3",
       "tags": []
     }
   ]

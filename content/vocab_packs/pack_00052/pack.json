@@ -1,7 +1,7 @@
 {
   "id": "pack_00052",
   "topicId": "topic_00010",
-  "version": 1,
+  "version": 2,
   "title": "Weather Verbs",
   "description": "Weather Verbs vocabulary for Weather & Seasons practice.",
   "coverImage": "images/rain.webp",
@@ -33,7 +33,7 @@
         "en": "rain"
       },
       "imagePath": "images/rain.webp",
-      "audioPath": null,
+      "audioPath": "audio/rain.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "snow"
       },
       "imagePath": "images/snow.webp",
-      "audioPath": null,
+      "audioPath": "audio/snow.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "freeze"
       },
       "imagePath": "images/freeze.webp",
-      "audioPath": null,
+      "audioPath": "audio/freeze.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "melt"
       },
       "imagePath": "images/melt.webp",
-      "audioPath": null,
+      "audioPath": "audio/melt.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "shine"
       },
       "imagePath": "images/shine.webp",
-      "audioPath": null,
+      "audioPath": "audio/shine.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "blow"
       },
       "imagePath": "images/blow.webp",
-      "audioPath": null,
+      "audioPath": "audio/blow.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "pour"
       },
       "imagePath": "images/pour.webp",
-      "audioPath": null,
+      "audioPath": "audio/pour.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "clear"
       },
       "imagePath": "images/clear.webp",
-      "audioPath": null,
+      "audioPath": "audio/clear.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "warm up"
       },
       "imagePath": "images/warm_up.webp",
-      "audioPath": null,
+      "audioPath": "audio/warm_up.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "cool down"
       },
       "imagePath": "images/cool_down.webp",
-      "audioPath": null,
+      "audioPath": "audio/cool_down.mp3",
       "tags": []
     }
   ]

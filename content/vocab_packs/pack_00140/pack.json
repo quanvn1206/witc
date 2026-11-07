@@ -1,7 +1,7 @@
 {
   "id": "pack_00140",
   "topicId": "topic_00029",
-  "version": 1,
+  "version": 2,
   "title": "City Development",
   "description": "City Development vocabulary for City & Traffic practice.",
   "coverImage": "images/infrastructure.webp",
@@ -33,7 +33,7 @@
         "en": "infrastructure"
       },
       "imagePath": "images/infrastructure.webp",
-      "audioPath": null,
+      "audioPath": "audio/infrastructure.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "urbanization"
       },
       "imagePath": "images/urbanization.webp",
-      "audioPath": null,
+      "audioPath": "audio/urbanization.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "municipality"
       },
       "imagePath": "images/municipality.webp",
-      "audioPath": null,
+      "audioPath": "audio/municipality.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "residential area"
       },
       "imagePath": "images/residential_area.webp",
-      "audioPath": null,
+      "audioPath": "audio/residential_area.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "commercial district"
       },
       "imagePath": "images/commercial_district.webp",
-      "audioPath": null,
+      "audioPath": "audio/commercial_district.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "transportation network"
       },
       "imagePath": "images/transportation_network.webp",
-      "audioPath": null,
+      "audioPath": "audio/transportation_network.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "city planning"
       },
       "imagePath": "images/city_planning.webp",
-      "audioPath": null,
+      "audioPath": "audio/city_planning.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "sustainability"
       },
       "imagePath": "images/sustainability.webp",
-      "audioPath": null,
+      "audioPath": "audio/sustainability.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "accessibility"
       },
       "imagePath": "images/accessibility.webp",
-      "audioPath": null,
+      "audioPath": "audio/accessibility.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "population density"
       },
       "imagePath": "images/population_density.webp",
-      "audioPath": null,
+      "audioPath": "audio/population_density.mp3",
       "tags": []
     }
   ]

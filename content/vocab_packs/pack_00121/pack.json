@@ -1,7 +1,7 @@
 {
   "id": "pack_00121",
   "topicId": "topic_00023",
-  "version": 1,
+  "version": 2,
   "title": "Beauty Products",
   "description": "Beauty Products vocabulary for Beauty & Salon practice.",
   "coverImage": "images/shampoo.webp",
@@ -33,7 +33,7 @@
         "en": "shampoo"
       },
       "imagePath": "images/shampoo.webp",
-      "audioPath": null,
+      "audioPath": "audio/shampoo.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "soap"
       },
       "imagePath": "images/soap.webp",
-      "audioPath": null,
+      "audioPath": "audio/soap.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "comb"
       },
       "imagePath": "images/comb.webp",
-      "audioPath": null,
+      "audioPath": "audio/comb.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "brush"
       },
       "imagePath": "images/brush.webp",
-      "audioPath": null,
+      "audioPath": "audio/brush.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "mirror"
       },
       "imagePath": "images/mirror.webp",
-      "audioPath": null,
+      "audioPath": "audio/mirror.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "towel"
       },
       "imagePath": "images/towel.webp",
-      "audioPath": null,
+      "audioPath": "audio/towel.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "perfume"
       },
       "imagePath": "images/perfume.webp",
-      "audioPath": null,
+      "audioPath": "audio/perfume.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "lotion"
       },
       "imagePath": "images/lotion.webp",
-      "audioPath": null,
+      "audioPath": "audio/lotion.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "lipstick"
       },
       "imagePath": "images/lipstick.webp",
-      "audioPath": null,
+      "audioPath": "audio/lipstick.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "cream"
       },
       "imagePath": "images/cream.webp",
-      "audioPath": null,
+      "audioPath": "audio/cream.mp3",
       "tags": []
     }
   ]

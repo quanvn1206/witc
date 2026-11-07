@@ -1,7 +1,7 @@
 {
   "id": "pack_00070",
   "topicId": "topic_00013",
-  "version": 1,
+  "version": 2,
   "title": "International Relations",
   "description": "International Relations vocabulary for Countries & Flags practice.",
   "coverImage": "images/diplomacy.webp",
@@ -33,7 +33,7 @@
         "en": "diplomacy"
       },
       "imagePath": "images/diplomacy.webp",
-      "audioPath": null,
+      "audioPath": "audio/diplomacy.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "alliance"
       },
       "imagePath": "images/alliance.webp",
-      "audioPath": null,
+      "audioPath": "audio/alliance.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "sovereignty"
       },
       "imagePath": "images/sovereignty.webp",
-      "audioPath": null,
+      "audioPath": "audio/sovereignty.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "federation"
       },
       "imagePath": "images/federation.webp",
-      "audioPath": null,
+      "audioPath": "audio/federation.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "multicultural"
       },
       "imagePath": "images/multicultural.webp",
-      "audioPath": null,
+      "audioPath": "audio/multicultural.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "treaty"
       },
       "imagePath": "images/treaty.webp",
-      "audioPath": null,
+      "audioPath": "audio/treaty.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "territory"
       },
       "imagePath": "images/territory.webp",
-      "audioPath": null,
+      "audioPath": "audio/territory.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "globalisation"
       },
       "imagePath": "images/globalisation.webp",
-      "audioPath": null,
+      "audioPath": "audio/globalisation.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "migration"
       },
       "imagePath": "images/migration.webp",
-      "audioPath": null,
+      "audioPath": "audio/migration.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "international organization"
       },
       "imagePath": "images/international_organization.webp",
-      "audioPath": null,
+      "audioPath": "audio/international_organization.mp3",
       "tags": []
     }
   ]

@@ -1,7 +1,7 @@
 {
   "id": "pack_00060",
   "topicId": "topic_00012",
-  "version": 1,
+  "version": 2,
   "title": "School Subjects",
   "description": "School Subjects vocabulary for School & Study practice.",
   "coverImage": "images/math.webp",
@@ -33,7 +33,7 @@
         "en": "math"
       },
       "imagePath": "images/math.webp",
-      "audioPath": null,
+      "audioPath": "audio/math.mp3",
       "tags": []
     },
     {
@@ -59,7 +59,7 @@
         "en": "English"
       },
       "imagePath": "images/english.webp",
-      "audioPath": null,
+      "audioPath": "audio/english.mp3",
       "tags": []
     },
     {
@@ -85,7 +85,7 @@
         "en": "science"
       },
       "imagePath": "images/science.webp",
-      "audioPath": null,
+      "audioPath": "audio/science.mp3",
       "tags": []
     },
     {
@@ -111,7 +111,7 @@
         "en": "history"
       },
       "imagePath": "images/history.webp",
-      "audioPath": null,
+      "audioPath": "audio/history.mp3",
       "tags": []
     },
     {
@@ -137,7 +137,7 @@
         "en": "geography"
       },
       "imagePath": "images/geography.webp",
-      "audioPath": null,
+      "audioPath": "audio/geography.mp3",
       "tags": []
     },
     {
@@ -163,7 +163,7 @@
         "en": "music"
       },
       "imagePath": "images/music.webp",
-      "audioPath": null,
+      "audioPath": "audio/music.mp3",
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
         "en": "art"
       },
       "imagePath": "images/art.webp",
-      "audioPath": null,
+      "audioPath": "audio/art.mp3",
       "tags": []
     },
     {
@@ -215,7 +215,7 @@
         "en": "biology"
       },
       "imagePath": "images/biology.webp",
-      "audioPath": null,
+      "audioPath": "audio/biology.mp3",
       "tags": []
     },
     {
@@ -241,7 +241,7 @@
         "en": "chemistry"
       },
       "imagePath": "images/chemistry.webp",
-      "audioPath": null,
+      "audioPath": "audio/chemistry.mp3",
       "tags": []
     },
     {
@@ -267,7 +267,7 @@
         "en": "physics"
       },
       "imagePath": "images/physics.webp",
-      "audioPath": null,
+      "audioPath": "audio/physics.mp3",
       "tags": []
     }
   ]
