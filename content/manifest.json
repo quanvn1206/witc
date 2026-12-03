@@ -1,5 +1,5 @@
 {
-  "manifestVersion": 6,
+  "manifestVersion": 7,
   "trendingTopicIds": [],
   "topics": [
     {
@@ -124,6 +124,26 @@
     }
   ],
   "vocabPacks": [
+    {
+      "id": "pack_00166",
+      "version": 2
+    },
+    {
+      "id": "pack_00167",
+      "version": 2
+    },
+    {
+      "id": "pack_00168",
+      "version": 2
+    },
+    {
+      "id": "pack_00169",
+      "version": 2
+    },
+    {
+      "id": "pack_00170",
+      "version": 2
+    },
     {
       "id": "pack_00001",
       "version": 2
@@ -702,26 +722,6 @@
     },
     {
       "id": "pack_00165",
-      "version": 2
-    },
-    {
-      "id": "pack_00166",
-      "version": 2
-    },
-    {
-      "id": "pack_00167",
-      "version": 2
-    },
-    {
-      "id": "pack_00168",
-      "version": 2
-    },
-    {
-      "id": "pack_00169",
-      "version": 2
-    },
-    {
-      "id": "pack_00170",
       "version": 2
     }
   ]
