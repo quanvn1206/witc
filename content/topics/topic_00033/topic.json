@@ -1,0 +1,19 @@
+{
+  "id": "topic_00033",
+  "version": 2,
+  "title": "Christmas",
+  "description": "Decorations, characters, gifts, and holiday treats.",
+  "coverImage": "images/cover.webp",
+  "packIds": [
+    "pack_00166",
+    "pack_00167",
+    "pack_00168",
+    "pack_00169",
+    "pack_00170"
+  ],
+  "tags": [
+    "beginner",
+    "holidays",
+    "seasonal"
+  ]
+}
