@@ -10,15 +10,18 @@
         "color": "#FFFEFA",
         "showDefaultDoodles": false,
         "pattern": {
-          "size": 3,
-          "opacity": 0.45,
+          "size": 5,
+          "opacity": 0.65,
           "seed": 2026,
-          "spacing": 46,
+          "spacing": 120,
+          "sizeMin": 4,
+          "sizeMax": 7,
           "preset": "dots",
           "colors": [
-            "#D9E3D5",
-            "#EDD3CC",
-            "#E7DEBD"
+            "#B9DFA9",
+            "#F0A5AB",
+            "#A8D9EE",
+            "#F0CE99"
           ]
         }
       },
