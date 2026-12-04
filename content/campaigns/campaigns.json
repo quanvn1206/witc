@@ -3,7 +3,7 @@
   "campaigns": [
     {
       "id": "christmas_2026",
-      "version": 1,
+      "version": 2,
       "startAt": "2026-12-01T00:00:00",
       "endAt": "2027-02-01T00:00:00",
       "homeBackground": {
