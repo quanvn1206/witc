@@ -1,4 +1,27 @@
 {
   "schemaVersion": 1,
-  "campaigns": []
+  "campaigns": [
+    {
+      "id": "christmas_2026",
+      "version": 1,
+      "startAt": "2026-12-01T00:00:00",
+      "endAt": "2027-02-01T00:00:00",
+      "homeBackground": {
+        "color": "#FFFEFA",
+        "showDefaultDoodles": false,
+        "overlay": "christmas_2026/background.webp"
+      },
+      "heroBanner": {
+        "image": "christmas_2026/banner.webp",
+        "titleColor": "#FFFFFF",
+        "subtitleColor": "#F6F6F6",
+        "buttonColor": "#FFCB1F",
+        "buttonTextColor": "#FFF7CD",
+        "action": {
+          "type": "topic",
+          "id": "topic_00033"
+        }
+      }
+    }
+  ]
 }
