@@ -3,13 +3,24 @@
   "campaigns": [
     {
       "id": "christmas_2026",
-      "version": 2,
+      "version": 3,
       "startAt": "2026-12-01T00:00:00",
       "endAt": "2027-02-01T00:00:00",
       "homeBackground": {
         "color": "#FFFEFA",
         "showDefaultDoodles": false,
-        "overlay": "christmas_2026/background.webp"
+        "pattern": {
+          "size": 3,
+          "opacity": 0.45,
+          "seed": 2026,
+          "spacing": 46,
+          "preset": "dots",
+          "colors": [
+            "#D9E3D5",
+            "#EDD3CC",
+            "#E7DEBD"
+          ]
+        }
       },
       "heroBanner": {
         "image": "christmas_2026/banner.webp",
